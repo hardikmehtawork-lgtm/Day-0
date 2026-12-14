@@ -1,230 +1,140 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#11151b">
+<meta name="description" content="DAYZERO: a focused daily briefing for clearer thinking, better decisions, evidence-led training and thoughtful creation.">
 <title>DAYZERO | Mind, Psychology & Performance</title>
 <style>
-:root {
-  --bg: #0d1117;
-  --panel: #151b24;
-  --panel2: #19212c;
-  --line: #293342;
-  --text: #edf2f8;
-  --muted: #9aa8b8;
-  --blue: #79a9ff;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: radial-gradient(ellipse at 85% -10%, #1d2d45 0, transparent 36%), var(--bg);
-  color: var(--text);
-  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-.wrap { max-width: 760px; margin: auto; padding: 24px 18px 56px; }
-.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
-.brand { font-size: 13px; letter-spacing: .24em; font-weight: 800; }
-.brand span { color: var(--blue); }
-.date { font-size: 12px; color: var(--muted); }
-.eyebrow { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--blue); font-weight: 700; }
-h1 { font-size: clamp(30px, 7vw, 44px); line-height: 1.08; letter-spacing: -.04em; margin: 8px 0 10px; }
-.intro { color: var(--muted); max-width: 560px; margin: 0 0 24px; }
-.status { display: flex; gap: 9px; align-items: center; color: var(--muted); font-size: 12px; margin-bottom: 24px; }
-.dot { width: 7px; height: 7px; border-radius: 50%; background: #8bd3b0; box-shadow: 0 0 12px #8bd3b055; }
-.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.card { background: linear-gradient(145deg, var(--panel2), var(--panel)); border: 1px solid var(--line); border-radius: 17px; padding: 17px; min-width: 0; }
-.card.wide { grid-column: 1 / -1; }
-.cardhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.num { font-size: 11px; color: var(--muted); letter-spacing: .12em; }
-.tag { font-size: 10px; color: #b8d1ff; border: 1px solid #3a5275; border-radius: 20px; padding: 3px 8px; white-space: nowrap; }
-h2 { font-size: 17px; letter-spacing: -.02em; margin: 0 0 7px; }
-p { margin: 0; color: var(--muted); font-size: 13px; }
-details { border-top: 1px solid var(--line); padding: 11px 0 0; margin-top: 12px; }
-summary { cursor: pointer; list-style: none; font-size: 12px; color: #c8d6e8; }
-summary::-webkit-details-marker { display: none; }
-summary:after { content: "＋"; float: right; color: var(--blue); }
-details[open] summary:after { content: "−"; }
-.footer { margin-top: 18px; color: #718095; font-size: 11px; text-align: center; }
-.nav { display: flex; gap: 8px; overflow: auto; margin: 0 0 16px; padding-bottom: 4px; }
-.nav button { border: 1px solid var(--line); background: #121923; color: var(--muted); padding: 8px 12px; border-radius: 30px; font-size: 11px; white-space: nowrap; }
-.nav button.active { background: #203652; color: #d9e8ff; border-color: #42628c; }
-@media (max-width: 520px) {
-  .wrap { padding: 19px 14px 42px; }
-  .grid { grid-template-columns: 1fr; }
-  .card.wide { grid-column: auto; }
-  .card { padding: 15px; }
-  .top { margin-bottom: 25px; }
-}
+:root{--bg:#0d1117;--panel:#151b24;--panel2:#19212c;--line:#293342;--text:#edf2f8;--muted:#9aa8b8;--blue:#79a9ff;--green:#8bd3b0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:radial-gradient(ellipse at 85% -10%,#1d2d45 0,transparent 36%),var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{max-width:760px;margin:auto;padding:24px 18px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;gap:12px}
+.brand{font-size:13px;letter-spacing:.24em;font-weight:800}.brand span{color:var(--blue)}
+.date{font-size:11px;color:var(--muted);text-align:right}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-weight:700}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.08;letter-spacing:-.04em;margin:8px 0 10px}
+.intro{color:var(--muted);max-width:560px;margin:0 0 24px}
+.status{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:12px;margin-bottom:24px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px #8bd3b055;flex:none}
+.nav{display:flex;gap:8px;overflow:auto;margin:0 0 16px;padding-bottom:5px;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav button{border:1px solid var(--line);background:#121923;color:var(--muted);padding:8px 12px;border-radius:30px;font-size:11px;white-space:nowrap;cursor:pointer}
+.nav button.active{background:#203652;color:#d9e8ff;border-color:#42628c}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0;scroll-margin-top:16px}
+.card.wide{grid-column:1/-1}
+.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.num{font-size:10px;color:var(--muted);letter-spacing:.1em}
+.tag{font-size:10px;color:#b8d1ff;border:1px solid #3a5275;border-radius:20px;padding:3px 8px;white-space:nowrap}
+h2{font-size:17px;letter-spacing:-.02em;margin:0 0 7px}
+p{margin:0;color:var(--muted);font-size:13px}
+.detail{margin-top:12px;border-top:1px solid var(--line);padding-top:11px}
+.detail p+p{margin-top:8px}
+summary{cursor:pointer;list-style:none;font-size:12px;color:#c8d6e8}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";float:right;color:var(--blue)}
+details[open] summary:after{content:"−"}
+a{color:#a9c8ff;text-decoration:none;border-bottom:1px solid #456184}
+a:hover{color:#dce9ff}
+.source{font-size:11px!important;margin-top:10px!important;color:#8395aa!important}
+.source a{margin-right:8px}
+.kicker{color:#dce8f7;font-weight:650}
+.footer{margin-top:18px;color:#718095;font-size:11px;text-align:center}
+@media(max-width:520px){.wrap{padding:19px 14px 42px}.grid{grid-template-columns:1fr}.card.wide{grid-column:auto}.card{padding:15px}.top{margin-bottom:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <main class="wrap">
-
-  <header class="top">
-    <div class="brand">DAY<span>ZERO</span></div>
-    <div class="date" id="today">YOUR DAILY EDITION</div>
-  </header>
-
-  <div class="eyebrow">Your personal intelligence system</div>
-  <h1>Make today<br>count.</h1>
-
-  <p class="intro">
-    A focused daily space for sharper thinking, better decisions,
-    stronger habits and a stronger body.
-  </p>
-
-  <div class="status">
-    <i class="dot"></i>
-    <span>Sunday edition · Five ideas to put into practice</span>
-  </div>
-
-  <nav class="nav" aria-label="Dashboard sections">
-    <button class="active" data-target="mind">Mind</button>
-    <button data-target="psych">Psychology</button>
-    <button data-target="edge">Intellect</button>
-    <button data-target="fitness">Fitness</button>
-    <button data-target="creator">Creator</button>
-  </nav>
-
-  <section class="grid">
-
-    <article class="card" id="mind">
-      <div class="cardhead">
-        <span class="num">01 / MIND & PHILOSOPHY</span>
-        <span class="tag">Daily idea</span>
-      </div>
-      <h2>Think beyond the obvious</h2>
-      <p>
-        One philosophical concept, its central idea and a small
-        experiment to apply it in real life.
-      </p>
-      <details>
-        <summary>Explore the concept</summary>
-        <div class="insight" style="margin-top:12px">
-          <p><strong>Today's concept: The obstacle is the practice.</strong></p>
-          <p style="margin-top:8px">The Stoic idea is not that every setback is good. It is that a difficulty can become material for patience, creativity or better judgement when you choose your response.</p>
-          <p style="margin-top:8px"><strong>In real life:</strong> A delayed project can expose a weak hand-off. A missed workout can reveal that your plan has no fallback.</p>
-          <p style="margin-top:8px"><strong>Try this:</strong> Write down one frustration. Separate the facts from your interpretation, then identify the next useful action within your control.</p>
-          <p style="margin-top:8px"><strong>Reflection:</strong> What would this situation ask you to practise?</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="card" id="psych">
-      <div class="cardhead">
-        <span class="num">02 / PSYCHOLOGY</span>
-        <span class="tag">People & influence</span>
-      </div>
-      <h2>Read the human layer</h2>
-      <p>
-        Dark psychology, persuasion, cognitive biases and manipulation
-        patterns, with an emphasis on spotting tactics and responding intelligently.
-      </p>
-      <details>
-        <summary>Explore the psychology</summary>
-        <div style="margin-top:12px">
-          <p><strong>Today's pattern: False urgency.</strong></p>
-          <p style="margin-top:8px">A person creates pressure to make you decide before you can evaluate the facts. Urgency can narrow attention and make a weak offer feel unavoidable.</p>
-          <p style="margin-top:8px"><strong>Watch for:</strong> “You must decide right now”, shifting explanations, or resistance to a reasonable pause.</p>
-          <p style="margin-top:8px"><strong>Respond:</strong> “If this is a sound decision, it will withstand a little scrutiny. Send me the details and I'll review them.”</p>
-          <p style="margin-top:8px"><strong>Boundary:</strong> A deadline is information, not an instruction to abandon judgement.</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="card" id="edge">
-      <div class="cardhead">
-        <span class="num">03 / INTELLECTUAL EDGE</span>
-        <span class="tag">Sharper thinking</span>
-      </div>
-      <h2>Upgrade your mental toolkit</h2>
-      <p>
-        Mental models, probability, critical thinking, memory and
-        decision-making, taught through practical examples.
-      </p>
-      <details>
-        <summary>Explore the mental model</summary>
-        <div style="margin-top:12px">
-          <p><strong>Today's model: Inversion.</strong></p>
-          <p style="margin-top:8px">Instead of asking only “How do I succeed?”, ask “What would almost guarantee failure?” Then remove those failure conditions.</p>
-          <p style="margin-top:8px"><strong>Example:</strong> To deliver a project reliably, identify what causes delays: unclear ownership, late decisions and untested dependencies. Build safeguards around them.</p>
-          <p style="margin-top:8px"><strong>Use it today:</strong> Before an important decision, list three ways it could go wrong and one prevention step for each.</p>
-          <p style="margin-top:8px"><strong>Question:</strong> What avoidable mistake is hiding in plain sight?</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="card" id="fitness">
-      <div class="cardhead">
-        <span class="num">04 / FITNESS INTELLIGENCE</span>
-        <span class="tag">Evidence-led</span>
-      </div>
-      <h2>Build a stronger system</h2>
-      <p>
-        A concise training, nutrition or recovery insight that you
-        can apply to your next workout or week.
-      </p>
-      <details>
-        <summary>Explore the science</summary>
-        <div style="margin-top:12px">
-          <p><strong>Today's principle: Progressive overload.</strong></p>
-          <p style="margin-top:8px">Muscle and strength adapt when training provides a repeatable challenge and recovery supports adaptation. Progress does not mean adding weight every session.</p>
-          <p style="margin-top:8px"><strong>Track:</strong> Exercise, load, reps, sets and how hard the final set felt. Aim to improve one variable while keeping technique controlled.</p>
-          <p style="margin-top:8px"><strong>Try this:</strong> Pick one main lift this week. Keep the setup consistent and add a rep before adding load when the target range and form allow it.</p>
-          <p style="margin-top:8px"><strong>Reminder:</strong> Sharp pain is not a progression signal. Stop or modify the movement if pain appears.</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="card wide" id="creator">
-      <div class="cardhead">
-        <span class="num">05 / CREATOR CORNER</span>
-        <span class="tag">When useful</span>
-      </div>
-      <h2>An idea worth sharing</h2>
-      <p><strong>Today's reel concept: “Your workout log is a mirror.”</strong></p>
-      <p style="margin-top:8px"><strong>Hook:</strong> “If you can't tell whether you're progressing, you're probably guessing.”</p>
-      <p style="margin-top:8px"><strong>Story:</strong> Show the same exercise across two sessions. Point out how reps, load and technique tell a clearer story than how exhausted you felt.</p>
-      <p style="margin-top:8px"><strong>Takeaway:</strong> Track the work. Let the trend, not one workout, judge your progress.</p>
-      <p style="margin-top:8px"><strong>CTA:</strong> “Save this and start logging your next session.”</p>
-    </article>
-
-  </section>
-
-  <div class="footer">
-    DAYZERO · Less noise. Better decisions. Consistent progress.
-  </div>
-
+<header class="top"><div class="brand">DAY<span>ZERO</span></div><div class="date" id="today">MONDAY · 14 DEC 2026</div></header>
+<div class="eyebrow">Your personal intelligence system</div>
+<h1>Make today<br>count.</h1>
+<p class="intro">Five compact prompts for sharper judgement, stronger habits, better training and more original work. Read the idea, then run the experiment.</p>
+<div class="status"><i class="dot"></i><span>Monday edition · Evidence first, action next</span></div>
+<nav class="nav" aria-label="Dashboard sections">
+<button class="active" data-target="mind">Mind</button><button data-target="psych">Psychology</button><button data-target="edge">Intellect</button><button data-target="fitness">Fitness</button><button data-target="creator">Creator</button>
+</nav>
+<section class="grid">
+<article class="card" id="mind">
+<div class="cardhead"><span class="num">01 / MIND & PHILOSOPHY</span><span class="tag">Agency</span></div>
+<h2>Own the response, not the weather</h2>
+<p>Stoic practice starts by separating what is yours to govern from what is merely yours to encounter.</p>
+<details><summary>Turn the idea into practice</summary><div class="detail">
+<p><span class="kicker">The distinction:</span> Your preparation, attention, effort and next decision are yours. Other people's reactions, yesterday's outcome and the timing of events are not fully yours.</p>
+<p><span class="kicker">The trap:</span> “I control the result” creates needless anxiety. “Nothing is in my control” creates passivity. The useful middle is responsibility for your inputs without pretending to command every output.</p>
+<p><span class="kicker">Two-column reset:</span> Write the situation in one line. Under it, list “my move” and “not mine to command”. Choose one action from the first column and stop spending energy trying to negotiate with the second.</p>
+<p><span class="kicker">Today's question:</span> Where are you confusing influence with control?</p>
+<p class="source">Further reading: <a href="https://classics.mit.edu/Epictetus/enchiridion.html" target="_blank" rel="noopener">Epictetus, Enchiridion</a></p>
+</div></details>
+</article>
+<article class="card" id="psych">
+<div class="cardhead"><span class="num">02 / PSYCHOLOGY</span><span class="tag">Behaviour change</span></div>
+<h2>Motivation is only phase one</h2>
+<p>A 2026 review by Voelkel, Milkman and Duckworth organises behaviour change into motivation, follow-through and durable habit formation.</p>
+<details><summary>Use the three-phase map</summary><div class="detail">
+<p><span class="kicker">1. Build motivation:</span> Make the outcome personally meaningful. A vague “get fit” is weaker than “be able to perform ten clean pull-ups”.</p>
+<p><span class="kicker">2. Engineer follow-through:</span> Decide when, where and how the action happens. Reduce friction, prepare the environment and write an if-then plan: “If I finish dinner, then I pack tomorrow's gym kit.”</p>
+<p><span class="kicker">3. Make it durable:</span> Repeat in a stable context, review obstacles and design a minimum version for difficult days. Consistency is easier when the habit has a floor, not just an ideal.</p>
+<p><span class="kicker">Evidence note:</span> This is a research synthesis, not a guarantee that one technique works equally for everyone. The review draws especially on stronger behavioural evidence, including randomised trials with objective outcomes.</p>
+<p class="source">Source: <a href="https://doi.org/10.1146/annurev-psych-031626-111545" target="_blank" rel="noopener">Annual Review of Psychology, posted 7 Aug 2026</a></p>
+</div></details>
+</article>
+<article class="card" id="edge">
+<div class="cardhead"><span class="num">03 / INTELLECTUAL EDGE</span><span class="tag">Decision science</span></div>
+<h2>Think in base rates before stories</h2>
+<p>A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations.</p>
+<details><summary>Run a quick forecast</summary><div class="detail">
+<p><span class="kicker">The model:</span> Start with the reference class. Before judging this particular project, candidate, investment or plan, ask what usually happens to similar cases.</p>
+<p><span class="kicker">Example:</span> A launch is behind schedule and the team says a final sprint will recover it. First ask: in comparable launches, how often does a late recovery actually happen? Then adjust for what is genuinely different here.</p>
+<p><span class="kicker">Three-step check:</span> (1) Name the reference class. (2) Estimate the outside-view probability. (3) List the specific evidence that should move your estimate up or down.</p>
+<p><span class="kicker">Calibration drill:</span> Make one prediction today with a probability, such as 70%. Record the outcome later. Over many forecasts, check whether events assigned 70% probability happen roughly seven times in ten.</p>
+<p><span class="kicker">Remember:</span> A base rate is a starting point, not a verdict. Good judgement combines the outside view with relevant case-specific evidence.</p>
+<p class="source">Further reading: <a href="https://www.lesswrong.com/tag/outside-view" target="_blank" rel="noopener">Outside view and reference classes</a></p>
+</div></details>
+</article>
+<article class="card" id="fitness">
+<div class="cardhead"><span class="num">04 / FITNESS INTELLIGENCE</span><span class="tag">2026 evidence update</span></div>
+<h2>Train hard. Failure is optional.</h2>
+<p>The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants.</p>
+<details><summary>What the evidence says</summary><div class="detail">
+<p><span class="kicker">For muscle growth:</span> Higher weekly set volumes, around 10 or more sets per muscle group, tended to support greater hypertrophy. This is a population-level finding, not a mandatory starting target for every lifter.</p>
+<p><span class="kicker">For strength:</span> Heavier loads (80%+ of one-repetition maximum), full range of motion, 2–3 sets and training at least twice weekly were among the variables associated with stronger gains.</p>
+<p><span class="kicker">Important correction:</span> Taking every set to momentary failure did not consistently improve outcomes. Near-failure work can provide a strong stimulus without making every set a survival test.</p>
+<p><span class="kicker">Apply it:</span> Choose a manageable weekly volume, keep technique repeatable and log load, reps and sets. Add work gradually only when recovery and performance support it. If a movement causes sharp pain, stop and modify it.</p>
+<p><span class="kicker">Evidence boundary:</span> The review's search data ran through October 2024, even though the position stand was published in 2026. Treat its conclusions as a broad synthesis, not a claim that every programming detail is settled.</p>
+<p class="source">Primary source: <a href="https://pubmed.ncbi.nlm.nih.gov/41843416/" target="_blank" rel="noopener">ACSM Position Stand, published 1 Apr 2026</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/" target="_blank" rel="noopener">Free full text</a></p>
+</div></details>
+</article>
+<article class="card wide" id="creator">
+<div class="cardhead"><span class="num">05 / CREATOR CORNER</span><span class="tag">Platform update · Dec 2026</span></div>
+<h2>Originality and disclosure are now distribution decisions</h2>
+<p>Two platform signals matter if you publish short-form video: Meta's updated AI transparency approach and YouTube's renewed emphasis on original Shorts.</p>
+<details open><summary>Build today's creator play</summary><div class="detail">
+<p><span class="kicker">Instagram / Facebook:</span> Meta announced on 2 December 2026 that it will begin making some undisclosed realistic AI-generated content, and in some cases profiles posting it, ineligible for recommendations. Creators may be notified when reach is limited and can self-disclose or request a review where appropriate.</p>
+<p><span class="kicker">YouTube Shorts:</span> TeamYouTube said on 1 October 2026 that recommendation systems would further prioritise original content and reduce distribution of reuploads that add little or no original value. Commentary, storytelling or a genuinely distinctive edit matters more than cosmetic changes.</p>
+<p><span class="kicker">Your production rule:</span> Use AI as a production tool, not a substitute for a point of view. If a realistic scene, person or event has been meaningfully generated or altered, check the platform's current disclosure requirements before publishing. A label is not a substitute for rights, consent or factual accuracy.</p>
+<p><span class="kicker">Today's reel blueprint:</span> “Three things I stopped doing to make my training more productive.” Open with the mistake, show one concrete example, explain the evidence-based correction, then give viewers one action to test. Film original demonstrations and add your own explanation rather than stitching together recycled clips.</p>
+<p><span class="kicker">30-minute execution:</span> 5 min outline; 10 min film three short takes; 10 min edit for clarity; 5 min verify claims, rights and disclosures. Judge the result by whether the viewer learns something, not by how many effects you used.</p>
+<p class="source">Platform sources: <a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/" target="_blank" rel="noopener">Meta update, 2 Dec 2026</a> · <a href="https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en-IN" target="_blank" rel="noopener">YouTube, 1 Oct 2026</a> · <a href="https://support.google.com/youtube/answer/14328491?hl=en-IN" target="_blank" rel="noopener">YouTube AI disclosure guidance</a></p>
+</div></details>
+</article>
+</section>
+<div class="footer">DAYZERO · Less noise. Better decisions. Consistent progress.<br>Research links are provided so you can inspect the evidence, not just the takeaway.</div>
 </main>
-
 <script>
 const date = new Date();
-
-document.getElementById("today").textContent =
-  date.toLocaleDateString("en-IN", {
-    weekday: "long",
-    day: "2-digit",
-    month: "short",
-    year: "numeric"
-  }).toUpperCase();
-
-document.querySelectorAll(".nav button").forEach(button => {
-  button.addEventListener("click", () => {
-    document.querySelectorAll(".nav button").forEach(item => {
-      item.classList.remove("active");
-    });
-
-    button.classList.add("active");
-
-    document.getElementById(button.dataset.target).scrollIntoView({
-      behavior: "smooth",
-      block: "center"
-    });
-  });
+document.getElementById("today").textContent = date.toLocaleDateString("en-IN",{weekday:"long",day:"2-digit",month:"short",year:"numeric"}).toUpperCase();
+document.querySelectorAll(".nav button").forEach(button=>{
+button.addEventListener("click",()=>{
+document.querySelectorAll(".nav button").forEach(item=>item.classList.remove("active"));
+button.classList.add("active");
+document.getElementById(button.dataset.target).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});
+});
 });
 </script>
-
 </body>
 </html>
