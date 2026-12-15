@@ -22,8 +22,7 @@
           "url": "https://classics.mit.edu/Epictetus/enchiridion.html",
           "publishedDate": null,
           "publisher": "MIT Internet Classics Archive",
-          "type": "Primary philosophical text",
-          "accessedDate": "2026-12-15"
+          "type": "Primary philosophical text"
         }
       ]
     },
@@ -45,8 +44,7 @@
           "url": "https://doi.org/10.1146/annurev-psych-031626-111545",
           "publishedDate": "2026-08-07",
           "publisher": "Annual Reviews",
-          "type": "Research review",
-          "accessedDate": "2026-12-15"
+          "type": "Research review"
         }
       ]
     },
@@ -69,8 +67,7 @@
           "url": "https://www.lesswrong.com/tag/outside-view",
           "publishedDate": null,
           "publisher": "LessWrong",
-          "type": "Further reading",
-          "accessedDate": "2026-12-15"
+          "type": "Further reading"
         }
       ]
     },
@@ -93,16 +90,14 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
           "publishedDate": "2026-04-01",
           "publisher": "American College of Sports Medicine",
-          "type": "Position stand",
-          "accessedDate": "2026-12-15"
+          "type": "Position stand"
         },
         {
           "title": "Free full text",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
           "publishedDate": null,
           "publisher": "PubMed Central",
-          "type": "Full text",
-          "accessedDate": "2026-12-15"
+          "type": "Full text"
         }
       ]
     },
@@ -123,26 +118,24 @@
         {
           "title": "Meta update, 2 Dec 2026",
           "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
-          "publishedDate": "2026-12-02",
+          "publishedDate": null,
           "publisher": "Meta",
           "type": "Platform announcement",
-          "accessedDate": "2026-12-15"
+          "dateNote": "The original edition attributed this link to 2 Dec 2026, but the URL path contains /2024/04/. The historical publication date is therefore left unverified rather than repeated as fact."
         },
         {
           "title": "YouTube, 1 Oct 2026",
           "url": "https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en-IN",
           "publishedDate": "2026-10-01",
           "publisher": "YouTube",
-          "type": "Platform update",
-          "accessedDate": "2026-12-15"
+          "type": "Platform update"
         },
         {
           "title": "YouTube AI disclosure guidance",
           "url": "https://support.google.com/youtube/answer/14328491?hl=en-IN",
           "publishedDate": null,
           "publisher": "YouTube Help",
-          "type": "Platform policy",
-          "accessedDate": "2026-12-15"
+          "type": "Platform policy"
         }
       ]
     }
