@@ -10,21 +10,15 @@
       "tag": "Agency",
       "title": "Own the response, not the weather",
       "summary": "Stoic practice separates what is yours to govern from what is yours to encounter.",
-      "content": [
-        "The distinction: Your preparation, attention, effort and next decision are yours. Other people's reactions, yesterday's outcome and the timing of events are not fully yours.",
-        "The trap: “I control the result” creates needless anxiety. “Nothing is in my control” creates passivity. Take responsibility for inputs without pretending to command every output.",
-        "Two-column reset: Write the situation in one line. List “my move” and “not mine to command”. Choose one action from the first column.",
-        "Today's question: Where are you confusing influence with control?"
-      ],
+      "content": [],
       "sources": [
         {
           "title": "Epictetus, Enchiridion",
           "url": "https://classics.mit.edu/Epictetus/enchiridion.html",
-          "publishedDate": null,
-          "publisher": "MIT Internet Classics Archive",
-          "type": "Primary philosophical text"
+          "type": "Link preserved from original published HTML"
         }
-      ]
+      ],
+      "legacyHtml": "<article class=\"card\" id=\"mind\">\n<div class=\"cardhead\"><span class=\"num\">01 / MIND & PHILOSOPHY</span><span class=\"tag\">Agency</span></div>\n<h2>Own the response, not the weather</h2>\n<p>Stoic practice starts by separating what is yours to govern from what is merely yours to encounter.</p>\n<details><summary>Turn the idea into practice</summary><div class=\"detail\">\n<p><span class=\"kicker\">The distinction:</span> Your preparation, attention, effort and next decision are yours. Other people's reactions, yesterday's outcome and the timing of events are not fully yours.</p>\n<p><span class=\"kicker\">The trap:</span> “I control the result” creates needless anxiety. “Nothing is in my control” creates passivity. The useful middle is responsibility for your inputs without pretending to command every output.</p>\n<p><span class=\"kicker\">Two-column reset:</span> Write the situation in one line. Under it, list “my move” and “not mine to command”. Choose one action from the first column and stop spending energy trying to negotiate with the second.</p>\n<p><span class=\"kicker\">Today's question:</span> Where are you confusing influence with control?</p>\n<p class=\"source\">Further reading: <a href=\"https://classics.mit.edu/Epictetus/enchiridion.html\" target=\"_blank\" rel=\"noopener\">Epictetus, Enchiridion</a></p>\n</div></details>\n</article>"
     },
     {
       "id": "psych",
@@ -32,21 +26,15 @@
       "tag": "Behaviour change",
       "title": "Motivation is only phase one",
       "summary": "A 2026 review organises behaviour change into motivation, follow-through and durable habit formation.",
-      "content": [
-        "1. Build motivation: Make the outcome personally meaningful. A vague “get fit” is weaker than “perform ten clean pull-ups”.",
-        "2. Engineer follow-through: Decide when, where and how the action happens. Reduce friction, prepare the environment and write an if-then plan.",
-        "3. Make it durable: Repeat in a stable context, review obstacles and design a minimum version for difficult days.",
-        "Evidence note: This is a research synthesis, not a guarantee that one technique works equally for everyone."
-      ],
+      "content": [],
       "sources": [
         {
-          "title": "Annual Review of Psychology review, posted 7 Aug 2026",
+          "title": "Annual Review of Psychology, posted 7 Aug 2026",
           "url": "https://doi.org/10.1146/annurev-psych-031626-111545",
-          "publishedDate": "2026-08-07",
-          "publisher": "Annual Reviews",
-          "type": "Research review"
+          "type": "Link preserved from original published HTML"
         }
-      ]
+      ],
+      "legacyHtml": "<article class=\"card\" id=\"psych\">\n<div class=\"cardhead\"><span class=\"num\">02 / PSYCHOLOGY</span><span class=\"tag\">Behaviour change</span></div>\n<h2>Motivation is only phase one</h2>\n<p>A 2026 review by Voelkel, Milkman and Duckworth organises behaviour change into motivation, follow-through and durable habit formation.</p>\n<details><summary>Use the three-phase map</summary><div class=\"detail\">\n<p><span class=\"kicker\">1. Build motivation:</span> Make the outcome personally meaningful. A vague “get fit” is weaker than “be able to perform ten clean pull-ups”.</p>\n<p><span class=\"kicker\">2. Engineer follow-through:</span> Decide when, where and how the action happens. Reduce friction, prepare the environment and write an if-then plan: “If I finish dinner, then I pack tomorrow's gym kit.”</p>\n<p><span class=\"kicker\">3. Make it durable:</span> Repeat in a stable context, review obstacles and design a minimum version for difficult days. Consistency is easier when the habit has a floor, not just an ideal.</p>\n<p><span class=\"kicker\">Evidence note:</span> This is a research synthesis, not a guarantee that one technique works equally for everyone. The review draws especially on stronger behavioural evidence, including randomised trials with objective outcomes.</p>\n<p class=\"source\">Source: <a href=\"https://doi.org/10.1146/annurev-psych-031626-111545\" target=\"_blank\" rel=\"noopener\">Annual Review of Psychology, posted 7 Aug 2026</a></p>\n</div></details>\n</article>"
     },
     {
       "id": "edge",
@@ -54,22 +42,15 @@
       "tag": "Decision science",
       "title": "Think in base rates before stories",
       "summary": "A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations.",
-      "content": [
-        "The model: Start with the reference class. Before judging a project, candidate, investment or plan, ask what usually happens to similar cases.",
-        "Example: A launch is behind schedule and the team says a final sprint will recover it. Ask how often comparable late launches recover, then adjust for genuine differences.",
-        "Three-step check: Name the reference class; estimate the outside-view probability; list evidence that should move the estimate.",
-        "Calibration drill: Make one prediction with a probability, record the outcome and review calibration over many forecasts.",
-        "Remember: A base rate is a starting point, not a verdict. Combine it with relevant case-specific evidence."
-      ],
+      "content": [],
       "sources": [
         {
           "title": "Outside view and reference classes",
           "url": "https://www.lesswrong.com/tag/outside-view",
-          "publishedDate": null,
-          "publisher": "LessWrong",
-          "type": "Further reading"
+          "type": "Link preserved from original published HTML"
         }
-      ]
+      ],
+      "legacyHtml": "<article class=\"card\" id=\"edge\">\n<div class=\"cardhead\"><span class=\"num\">03 / INTELLECTUAL EDGE</span><span class=\"tag\">Decision science</span></div>\n<h2>Think in base rates before stories</h2>\n<p>A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations.</p>\n<details><summary>Run a quick forecast</summary><div class=\"detail\">\n<p><span class=\"kicker\">The model:</span> Start with the reference class. Before judging this particular project, candidate, investment or plan, ask what usually happens to similar cases.</p>\n<p><span class=\"kicker\">Example:</span> A launch is behind schedule and the team says a final sprint will recover it. First ask: in comparable launches, how often does a late recovery actually happen? Then adjust for what is genuinely different here.</p>\n<p><span class=\"kicker\">Three-step check:</span> (1) Name the reference class. (2) Estimate the outside-view probability. (3) List the specific evidence that should move your estimate up or down.</p>\n<p><span class=\"kicker\">Calibration drill:</span> Make one prediction today with a probability, such as 70%. Record the outcome later. Over many forecasts, check whether events assigned 70% probability happen roughly seven times in ten.</p>\n<p><span class=\"kicker\">Remember:</span> A base rate is a starting point, not a verdict. Good judgement combines the outside view with relevant case-specific evidence.</p>\n<p class=\"source\">Further reading: <a href=\"https://www.lesswrong.com/tag/outside-view\" target=\"_blank\" rel=\"noopener\">Outside view and reference classes</a></p>\n</div></details>\n</article>"
     },
     {
       "id": "fitness",
@@ -77,29 +58,20 @@
       "tag": "2026 evidence update",
       "title": "Train hard. Failure is optional.",
       "summary": "The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants.",
-      "content": [
-        "For muscle growth: Higher weekly set volumes, around 10 or more sets per muscle group, tended to support greater hypertrophy. This is not a mandatory starting target for every lifter.",
-        "For strength: Heavier loads (80%+ 1RM), full range of motion, 2–3 sets and training at least twice weekly were among variables associated with stronger gains.",
-        "Important correction: Taking every set to momentary failure did not consistently improve outcomes. Near-failure work can provide a strong stimulus.",
-        "Apply it: Choose manageable weekly volume, keep technique repeatable and log load, reps and sets. Add work gradually when recovery supports it.",
-        "Evidence boundary: Review search data ran through October 2024. Treat conclusions as a broad synthesis, not a claim that every programming detail is settled."
-      ],
+      "content": [],
       "sources": [
         {
           "title": "ACSM Position Stand, published 1 Apr 2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
-          "publishedDate": "2026-04-01",
-          "publisher": "American College of Sports Medicine",
-          "type": "Position stand"
+          "type": "Link preserved from original published HTML"
         },
         {
           "title": "Free full text",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
-          "publishedDate": null,
-          "publisher": "PubMed Central",
-          "type": "Full text"
+          "type": "Link preserved from original published HTML"
         }
-      ]
+      ],
+      "legacyHtml": "<article class=\"card\" id=\"fitness\">\n<div class=\"cardhead\"><span class=\"num\">04 / FITNESS INTELLIGENCE</span><span class=\"tag\">2026 evidence update</span></div>\n<h2>Train hard. Failure is optional.</h2>\n<p>The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants.</p>\n<details><summary>What the evidence says</summary><div class=\"detail\">\n<p><span class=\"kicker\">For muscle growth:</span> Higher weekly set volumes, around 10 or more sets per muscle group, tended to support greater hypertrophy. This is a population-level finding, not a mandatory starting target for every lifter.</p>\n<p><span class=\"kicker\">For strength:</span> Heavier loads (80%+ of one-repetition maximum), full range of motion, 2–3 sets and training at least twice weekly were among the variables associated with stronger gains.</p>\n<p><span class=\"kicker\">Important correction:</span> Taking every set to momentary failure did not consistently improve outcomes. Near-failure work can provide a strong stimulus without making every set a survival test.</p>\n<p><span class=\"kicker\">Apply it:</span> Choose a manageable weekly volume, keep technique repeatable and log load, reps and sets. Add work gradually only when recovery and performance support it. If a movement causes sharp pain, stop and modify it.</p>\n<p><span class=\"kicker\">Evidence boundary:</span> The review's search data ran through October 2024, even though the position stand was published in 2026. Treat its conclusions as a broad synthesis, not a claim that every programming detail is settled.</p>\n<p class=\"source\">Primary source: <a href=\"https://pubmed.ncbi.nlm.nih.gov/41843416/\" target=\"_blank\" rel=\"noopener\">ACSM Position Stand, published 1 Apr 2026</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/\" target=\"_blank\" rel=\"noopener\">Free full text</a></p>\n</div></details>\n</article>"
     },
     {
       "id": "creator",
@@ -107,37 +79,25 @@
       "tag": "Platform update · Dec 2026",
       "title": "Originality and disclosure are now distribution decisions",
       "summary": "Meta's AI transparency approach and YouTube's renewed emphasis on original Shorts matter for short-form video.",
-      "content": [
-        "Instagram / Facebook: Meta announced on 2 December 2026 that some undisclosed realistic AI-generated content, and in some cases profiles posting it, may become ineligible for recommendations.",
-        "YouTube Shorts: TeamYouTube said on 1 October 2026 that recommendations would further prioritise original content and reduce distribution of reuploads adding little or no original value.",
-        "Your production rule: Use AI as a production tool, not a substitute for a point of view. Check disclosure requirements, rights, consent and factual accuracy.",
-        "Today's reel blueprint: “Three things I stopped doing to make my training more productive.” Show one mistake, an evidence-based correction and one action to test.",
-        "30-minute execution: 5 min outline; 10 min film; 10 min edit; 5 min verify claims, rights and disclosures."
-      ],
+      "content": [],
       "sources": [
         {
-          "title": "Meta AI labelling policy background (legacy link)",
+          "title": "Meta update, 2 Dec 2026",
           "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
-          "publishedDate": null,
-          "publisher": "Meta",
-          "type": "Platform announcement",
-          "dateNote": "The original edition attributed this link to 2 Dec 2026, but the URL path contains /2024/04/. The historical publication date is therefore left unverified rather than repeated as fact."
+          "type": "Link preserved from original published HTML"
         },
         {
           "title": "YouTube, 1 Oct 2026",
           "url": "https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en-IN",
-          "publishedDate": "2026-10-01",
-          "publisher": "YouTube",
-          "type": "Platform update"
+          "type": "Link preserved from original published HTML"
         },
         {
           "title": "YouTube AI disclosure guidance",
           "url": "https://support.google.com/youtube/answer/14328491?hl=en-IN",
-          "publishedDate": null,
-          "publisher": "YouTube Help",
-          "type": "Platform policy"
+          "type": "Link preserved from original published HTML"
         }
-      ]
+      ],
+      "legacyHtml": "<article class=\"card wide\" id=\"creator\">\n<div class=\"cardhead\"><span class=\"num\">05 / CREATOR CORNER</span><span class=\"tag\">Platform update · Dec 2026</span></div>\n<h2>Originality and disclosure are now distribution decisions</h2>\n<p>Two platform signals matter if you publish short-form video: Meta's updated AI transparency approach and YouTube's renewed emphasis on original Shorts.</p>\n<details open><summary>Build today's creator play</summary><div class=\"detail\">\n<p><span class=\"kicker\">Instagram / Facebook:</span> Meta announced on 2 December 2026 that it will begin making some undisclosed realistic AI-generated content, and in some cases profiles posting it, ineligible for recommendations. Creators may be notified when reach is limited and can self-disclose or request a review where appropriate.</p>\n<p><span class=\"kicker\">YouTube Shorts:</span> TeamYouTube said on 1 October 2026 that recommendation systems would further prioritise original content and reduce distribution of reuploads that add little or no original value. Commentary, storytelling or a genuinely distinctive edit matters more than cosmetic changes.</p>\n<p><span class=\"kicker\">Your production rule:</span> Use AI as a production tool, not a substitute for a point of view. If a realistic scene, person or event has been meaningfully generated or altered, check the platform's current disclosure requirements before publishing. A label is not a substitute for rights, consent or factual accuracy.</p>\n<p><span class=\"kicker\">Today's reel blueprint:</span> “Three things I stopped doing to make my training more productive.” Open with the mistake, show one concrete example, explain the evidence-based correction, then give viewers one action to test. Film original demonstrations and add your own explanation rather than stitching together recycled clips.</p>\n<p><span class=\"kicker\">30-minute execution:</span> 5 min outline; 10 min film three short takes; 10 min edit for clarity; 5 min verify claims, rights and disclosures. Judge the result by whether the viewer learns something, not by how many effects you used.</p>\n<p class=\"source\">Platform sources: <a href=\"https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/\" target=\"_blank\" rel=\"noopener\">Meta update, 2 Dec 2026</a> · <a href=\"https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en-IN\" target=\"_blank\" rel=\"noopener\">YouTube, 1 Oct 2026</a> · <a href=\"https://support.google.com/youtube/answer/14328491?hl=en-IN\" target=\"_blank\" rel=\"noopener\">YouTube AI disclosure guidance</a></p>\n</div></details>\n</article>"
     }
   ]
 }
