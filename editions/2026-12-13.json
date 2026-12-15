@@ -10,13 +10,9 @@
       "tag": "Daily idea",
       "title": "Think beyond the obvious",
       "summary": "One philosophical concept and a small real-life experiment.",
-      "content": [
-        "Today's concept: The obstacle is the practice. The Stoic idea is not that every setback is good. A difficulty can become material for patience, creativity or better judgement when you choose your response.",
-        "In real life: A delayed project can expose a weak hand-off. A missed workout can reveal that your plan has no fallback.",
-        "Try this: Write down one frustration. Separate facts from interpretation, then identify the next useful action within your control.",
-        "Reflection: What would this situation ask you to practise?"
-      ],
-      "sources": []
+      "content": [],
+      "sources": [],
+      "legacyHtml": "<article class=\"card\" id=\"mind\">\n      <div class=\"cardhead\">\n        <span class=\"num\">01 / MIND & PHILOSOPHY</span>\n        <span class=\"tag\">Daily idea</span>\n      </div>\n      <h2>Think beyond the obvious</h2>\n      <p>\n        One philosophical concept, its central idea and a small\n        experiment to apply it in real life.\n      </p>\n      <details>\n        <summary>Explore the concept</summary>\n        <div class=\"insight\" style=\"margin-top:12px\">\n          <p><strong>Today's concept: The obstacle is the practice.</strong></p>\n          <p style=\"margin-top:8px\">The Stoic idea is not that every setback is good. It is that a difficulty can become material for patience, creativity or better judgement when you choose your response.</p>\n          <p style=\"margin-top:8px\"><strong>In real life:</strong> A delayed project can expose a weak hand-off. A missed workout can reveal that your plan has no fallback.</p>\n          <p style=\"margin-top:8px\"><strong>Try this:</strong> Write down one frustration. Separate the facts from your interpretation, then identify the next useful action within your control.</p>\n          <p style=\"margin-top:8px\"><strong>Reflection:</strong> What would this situation ask you to practise?</p>\n        </div>\n      </details>\n    </article>"
     },
     {
       "id": "psych",
@@ -24,13 +20,9 @@
       "tag": "People & influence",
       "title": "Read the human layer",
       "summary": "Persuasion, cognitive biases and manipulation patterns, with an emphasis on spotting tactics and responding intelligently.",
-      "content": [
-        "Today's pattern: False urgency. A person creates pressure to make you decide before you can evaluate the facts. Urgency can narrow attention and make a weak offer feel unavoidable.",
-        "Watch for: “You must decide right now”, shifting explanations, or resistance to a reasonable pause.",
-        "Respond: “If this is a sound decision, it will withstand a little scrutiny. Send me the details and I'll review them.”",
-        "Boundary: A deadline is information, not an instruction to abandon judgement."
-      ],
-      "sources": []
+      "content": [],
+      "sources": [],
+      "legacyHtml": "<article class=\"card\" id=\"psych\">\n      <div class=\"cardhead\">\n        <span class=\"num\">02 / PSYCHOLOGY</span>\n        <span class=\"tag\">People & influence</span>\n      </div>\n      <h2>Read the human layer</h2>\n      <p>\n        Dark psychology, persuasion, cognitive biases and manipulation\n        patterns, with an emphasis on spotting tactics and responding intelligently.\n      </p>\n      <details>\n        <summary>Explore the psychology</summary>\n        <div style=\"margin-top:12px\">\n          <p><strong>Today's pattern: False urgency.</strong></p>\n          <p style=\"margin-top:8px\">A person creates pressure to make you decide before you can evaluate the facts. Urgency can narrow attention and make a weak offer feel unavoidable.</p>\n          <p style=\"margin-top:8px\"><strong>Watch for:</strong> “You must decide right now”, shifting explanations, or resistance to a reasonable pause.</p>\n          <p style=\"margin-top:8px\"><strong>Respond:</strong> “If this is a sound decision, it will withstand a little scrutiny. Send me the details and I'll review them.”</p>\n          <p style=\"margin-top:8px\"><strong>Boundary:</strong> A deadline is information, not an instruction to abandon judgement.</p>\n        </div>\n      </details>\n    </article>"
     },
     {
       "id": "edge",
@@ -38,13 +30,9 @@
       "tag": "Sharper thinking",
       "title": "Upgrade your mental toolkit",
       "summary": "Mental models, probability, critical thinking, memory and decision-making through practical examples.",
-      "content": [
-        "Today's model: Inversion. Instead of asking only “How do I succeed?”, ask “What would almost guarantee failure?” Then remove those failure conditions.",
-        "Example: Identify project delays such as unclear ownership, late decisions and untested dependencies. Build safeguards around them.",
-        "Use it today: Before an important decision, list three ways it could go wrong and one prevention step for each.",
-        "Question: What avoidable mistake is hiding in plain sight?"
-      ],
-      "sources": []
+      "content": [],
+      "sources": [],
+      "legacyHtml": "<article class=\"card\" id=\"edge\">\n      <div class=\"cardhead\">\n        <span class=\"num\">03 / INTELLECTUAL EDGE</span>\n        <span class=\"tag\">Sharper thinking</span>\n      </div>\n      <h2>Upgrade your mental toolkit</h2>\n      <p>\n        Mental models, probability, critical thinking, memory and\n        decision-making, taught through practical examples.\n      </p>\n      <details>\n        <summary>Explore the mental model</summary>\n        <div style=\"margin-top:12px\">\n          <p><strong>Today's model: Inversion.</strong></p>\n          <p style=\"margin-top:8px\">Instead of asking only “How do I succeed?”, ask “What would almost guarantee failure?” Then remove those failure conditions.</p>\n          <p style=\"margin-top:8px\"><strong>Example:</strong> To deliver a project reliably, identify what causes delays: unclear ownership, late decisions and untested dependencies. Build safeguards around them.</p>\n          <p style=\"margin-top:8px\"><strong>Use it today:</strong> Before an important decision, list three ways it could go wrong and one prevention step for each.</p>\n          <p style=\"margin-top:8px\"><strong>Question:</strong> What avoidable mistake is hiding in plain sight?</p>\n        </div>\n      </details>\n    </article>"
     },
     {
       "id": "fitness",
@@ -52,13 +40,9 @@
       "tag": "Evidence-led",
       "title": "Build a stronger system",
       "summary": "A concise training, nutrition or recovery insight for your next workout or week.",
-      "content": [
-        "Today's principle: Progressive overload. Muscle and strength adapt when training provides a repeatable challenge and recovery supports adaptation. Progress does not mean adding weight every session.",
-        "Track: Exercise, load, reps, sets and how hard the final set felt. Improve one variable while keeping technique controlled.",
-        "Try this: Pick one main lift this week. Keep the setup consistent and add a rep before adding load when target range and form allow it.",
-        "Reminder: Sharp pain is not a progression signal. Stop or modify the movement if pain appears."
-      ],
-      "sources": []
+      "content": [],
+      "sources": [],
+      "legacyHtml": "<article class=\"card\" id=\"fitness\">\n      <div class=\"cardhead\">\n        <span class=\"num\">04 / FITNESS INTELLIGENCE</span>\n        <span class=\"tag\">Evidence-led</span>\n      </div>\n      <h2>Build a stronger system</h2>\n      <p>\n        A concise training, nutrition or recovery insight that you\n        can apply to your next workout or week.\n      </p>\n      <details>\n        <summary>Explore the science</summary>\n        <div style=\"margin-top:12px\">\n          <p><strong>Today's principle: Progressive overload.</strong></p>\n          <p style=\"margin-top:8px\">Muscle and strength adapt when training provides a repeatable challenge and recovery supports adaptation. Progress does not mean adding weight every session.</p>\n          <p style=\"margin-top:8px\"><strong>Track:</strong> Exercise, load, reps, sets and how hard the final set felt. Aim to improve one variable while keeping technique controlled.</p>\n          <p style=\"margin-top:8px\"><strong>Try this:</strong> Pick one main lift this week. Keep the setup consistent and add a rep before adding load when the target range and form allow it.</p>\n          <p style=\"margin-top:8px\"><strong>Reminder:</strong> Sharp pain is not a progression signal. Stop or modify the movement if pain appears.</p>\n        </div>\n      </details>\n    </article>"
     },
     {
       "id": "creator",
@@ -66,13 +50,43 @@
       "tag": "When useful",
       "title": "An idea worth sharing",
       "summary": "Today's reel concept: “Your workout log is a mirror.”",
-      "content": [
-        "Hook: “If you can't tell whether you're progressing, you're probably guessing.”",
-        "Story: Show the same exercise across two sessions. Point out how reps, load and technique tell a clearer story than how exhausted you felt.",
-        "Takeaway: Track the work. Let the trend, not one workout, judge your progress.",
-        "CTA: “Save this and start logging your next session.”"
-      ],
-      "sources": []
+      "content": [],
+      "sources": [],
+      "legacyHtml": "<article class=\"card wide\" id=\"creator\">\n      <div class=\"cardhead\">\n        <span class=\"num\">05 / CREATOR CORNER</span>\n        <span class=\"tag\">When useful</span>\n      </div>\n      <h2>An idea worth sharing</h2>\n      <p><strong>Today's reel concept: “Your workout log is a mirror.”</strong></p>\n      <p style=\"margin-top:8px\"><strong>Hook:</strong> “If you can't tell whether you're progressing, you're probably guessing.”</p>\n      <p style=\"margin-top:8px\"><strong>Story:</strong> Show the same exercise across two sessions. Point out how reps, load and technique tell a clearer story than how exhausted you felt.</p>\n      <p style=\"margin-top:8px\"><strong>Takeaway:</strong> Track the work. Let the trend, not one workout, judge your progress.</p>\n      <p style=\"margin-top:8px\"><strong>CTA:</strong> “Save this and start logging your next session.”</p>\n    </article>"
+    }
+  ],
+  "previousPublishedVersions": [
+    {
+      "kind": "initial-same-day-publication",
+      "commit": "6493a0f1acb68a2700bb9e45f6ebdb80ae4e25f2",
+      "commitDate": "2026-12-13T01:34:31+05:30",
+      "sections": [
+        {
+          "id": "mind",
+          "legacyHtml": "<article class=\"card\" id=\"mind\">\n      <div class=\"cardhead\">\n        <span class=\"num\">01 / MIND & PHILOSOPHY</span>\n        <span class=\"tag\">Daily idea</span>\n      </div>\n      <h2>Think beyond the obvious</h2>\n      <p>\n        One philosophical concept, its central idea and a small\n        experiment to apply it in real life.\n      </p>\n      <details>\n        <summary>Explore the concept</summary>\n        <p style=\"margin-top:10px\">\n          Concept → What it means → Where it shows up → One action to test today.\n        </p>\n      </details>\n    </article>",
+          "sourceLinks": []
+        },
+        {
+          "id": "psych",
+          "legacyHtml": "<article class=\"card\" id=\"psych\">\n      <div class=\"cardhead\">\n        <span class=\"num\">02 / PSYCHOLOGY</span>\n        <span class=\"tag\">People & influence</span>\n      </div>\n      <h2>Read the human layer</h2>\n      <p>\n        Dark psychology, persuasion, cognitive biases and manipulation\n        patterns, with an emphasis on spotting tactics and responding intelligently.\n      </p>\n      <details>\n        <summary>Explore the psychology</summary>\n        <p style=\"margin-top:10px\">\n          The tactic → Why it works → Warning signs → A grounded response.\n        </p>\n      </details>\n    </article>",
+          "sourceLinks": []
+        },
+        {
+          "id": "edge",
+          "legacyHtml": "<article class=\"card\" id=\"edge\">\n      <div class=\"cardhead\">\n        <span class=\"num\">03 / INTELLECTUAL EDGE</span>\n        <span class=\"tag\">Sharper thinking</span>\n      </div>\n      <h2>Upgrade your mental toolkit</h2>\n      <p>\n        Mental models, probability, critical thinking, memory and\n        decision-making, taught through practical examples.\n      </p>\n      <details>\n        <summary>Explore the mental model</summary>\n        <p style=\"margin-top:10px\">\n          One model → A real-world example → A question to practise using it.\n        </p>\n      </details>\n    </article>",
+          "sourceLinks": []
+        },
+        {
+          "id": "fitness",
+          "legacyHtml": "<article class=\"card\" id=\"fitness\">\n      <div class=\"cardhead\">\n        <span class=\"num\">04 / FITNESS INTELLIGENCE</span>\n        <span class=\"tag\">Evidence-led</span>\n      </div>\n      <h2>Build a stronger system</h2>\n      <p>\n        A concise training, nutrition or recovery insight that you\n        can apply to your next workout or week.\n      </p>\n      <details>\n        <summary>Explore the science</summary>\n        <p style=\"margin-top:10px\">\n          The principle → What the evidence suggests → One practical adjustment.\n        </p>\n      </details>\n    </article>",
+          "sourceLinks": []
+        },
+        {
+          "id": "creator",
+          "legacyHtml": "<article class=\"card wide\" id=\"creator\">\n      <div class=\"cardhead\">\n        <span class=\"num\">05 / CREATOR CORNER</span>\n        <span class=\"tag\">When useful</span>\n      </div>\n      <h2>An idea worth sharing</h2>\n      <p>\n        A thoughtful fitness or personal-growth reel angle, hook and takeaway.\n        Included when there's a genuinely useful idea, not just to fill space.\n      </p>\n    </article>",
+          "sourceLinks": []
+        }
+      ]
     }
   ]
 }
