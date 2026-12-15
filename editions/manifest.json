@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Kolkata",
+  "latestDate": "2026-12-15",
+  "dates": [
+    {
+      "date": "2026-12-13",
+      "title": "The First DAYZERO Edition",
+      "label": "First edition",
+      "summary": "Original Sunday edition recovered from the first published page.",
+      "file": "2026-12-13.json"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Own the Response",
+      "label": "Own the response",
+      "summary": "Agency, behaviour change, outside-view forecasting, resistance-training evidence and platform authenticity.",
+      "file": "2026-12-14.json"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Forecasts, Feelings & Feedback Loops",
+      "label": "Forecasts & feedback",
+      "summary": "Fresh research on predictive imagination, body-state and choice, learning science, an Indian resistance-training trial, and creator packaging.",
+      "file": "2026-12-15.json"
+    }
+  ]
+}

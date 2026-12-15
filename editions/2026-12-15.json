@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Kolkata",
+  "title": "Forecasts, Feelings & Feedback Loops",
+  "summary": "Fresh research on predictive imagination, body-state and choice, learning science, an Indian resistance-training trial, and creator packaging.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Predictive mind",
+      "title": "Your mental model is a forecast, not the world",
+      "summary": "New Nature Communications research shows the brain builds and updates internal simulations rather than simply replaying reality.",
+      "content": [
+        "The research: A peer-reviewed open-access article published 10 December used an occluded ball-collision task with fMRI and MEG. Researchers identified real-time tracking of the object's evolving state and an earlier predictive signal anticipating collision roughly 700 milliseconds before contact.",
+        "The philosophical point: A prediction is a useful model, not the event itself. Your mind fills gaps with expectations. Confidence can come from a coherent simulation rather than complete evidence.",
+        "Run a model check: When a situation feels obvious, write what you directly observed, what you inferred and what else could explain it. Keep those categories separate before acting.",
+        "Today's question: Which part of your certainty is observation, and which part is a forecast?",
+        "Evidence boundary: This controlled physical-event task does not prove that all human judgement works through the same mechanism or that predictions are always accurate."
+      ],
+      "sources": [
+        {
+          "title": "Dynamic resource allocation orchestrates physical simulation in the human brain",
+          "url": "https://www.nature.com/articles/s41467-026-79835-5",
+          "publishedDate": "2026-12-10",
+          "publisher": "Nature Communications",
+          "type": "Peer-reviewed research article, early access",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Decision neuroscience",
+      "title": "Your body may influence how long you stay with a choice",
+      "summary": "A 11 December computational study from the University of Tokyo models how internal bodily signals can shape switching and persistence under uncertainty.",
+      "content": [
+        "What the study did: Researchers built a computational model linking respiration-inspired internal signals, brain-state modulation and choices in a two-deck Iowa Gambling Task.",
+        "What it proposes: In the model, bodily signals help regulate switching options versus staying with one. Different settings produced advantageous preferences, disadvantageous preferences or sustained switching.",
+        "Practical translation: Before a consequential choice, notice your physical state: rushed breathing, fatigue or high arousal may be part of the context. Pause and inspect evidence rather than treating a strong gut feeling as proof.",
+        "Evidence boundary: This is computational modelling, not a clinical trial showing that breathing exercises improve decisions. The proposed mechanism needs further empirical testing."
+      ],
+      "sources": [
+        {
+          "title": "Internal body-brain-environment coupling organizes distinct decision-making regimes under uncertainty",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1862141/full",
+          "publishedDate": "2026-12-11",
+          "publisher": "Frontiers in Psychology",
+          "type": "Original research, computational model",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Learning science",
+      "title": "Make recall do the heavy lifting",
+      "summary": "A 2026 meta-analysis across real school classrooms quantifies retrieval, spacing and interleaving, while showing that context matters.",
+      "content": [
+        "The evidence: A three-level meta-analysis published 29 October combined 233 effect sizes from 53 studies involving 7,303 learners. Average effects were g=0.37 for testing/retrieval, g=0.20 for spacing and g=0.40 for interleaving.",
+        "What it means: Strategies help on average, but effects depended on knowledge type, assessment format, retention interval and feedback timing. These are not universal multipliers.",
+        "A 20-minute learning loop: Study one concept for 8 minutes; close the material and retrieve for 4; check and correct for 3; mix a related problem for 3. Schedule recall tomorrow and later in the week.",
+        "Make the effort useful: Retrieval should expose gaps you can correct. If you cannot retrieve anything, revisit a worked example, then try again with feedback.",
+        "Boundary: This meta-analysis concerns primary and secondary school classrooms. Exact effect sizes may not transfer unchanged to adult professional learning."
+      ],
+      "sources": [
+        {
+          "title": "A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms",
+          "url": "https://link.springer.com/article/10.1007/s10648-026-10225-5",
+          "publishedDate": "2026-10-29",
+          "publisher": "Educational Psychology Review / Springer Nature",
+          "type": "Three-level meta-analysis",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "India · RCT",
+      "title": "The training mattered more clearly than the whey add-on",
+      "summary": "A December 2026 randomised trial in Asian Indians with prediabetes offers a bounded look at resistance exercise and protein supplementation.",
+      "content": [
+        "The trial: An open-label randomised trial assigned 84 Asian Indian adults with prediabetes to resistance exercise, resistance exercise plus whey, or standard care for 12 weeks. Exercise groups trained under supervision three times weekly; the whey group took 22.5 g after each session.",
+        "The headline result: The abstract reports a significant handgrip-strength improvement for resistance exercise alone versus standard care. It did not report an additional handgrip benefit from whey. An exploratory pooled analysis found improvements in several body-composition and metabolic measures.",
+        "What to take into training: Do not let supplement optimisation distract from a repeatable resistance-training programme. Track attendance, progressive performance and recovery first. Protein is a nutrition tool, not a substitute for training.",
+        "Evidence boundary: This small open-label trial involved people with prediabetes. It does not show whey is useless or establish the best protein dose for healthy lifters or hypertrophy."
+      ],
+      "sources": [
+        {
+          "title": "Resistance exercise and protein supplementation in Asian Indians with prediabetes",
+          "url": "https://www.sciencedirect.com/science/article/pii/S3050624726000409",
+          "publishedDate": "2026-12",
+          "publisher": "The Journal of Nutritional Physiology / Elsevier",
+          "type": "Open-access randomised controlled trial",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "YouTube · 7 Dec 2026",
+      "title": "Test the promise, not just the picture",
+      "summary": "YouTube's December creator coverage explains dynamic thumbnails and audience-segment matching. Make packaging more relevant without breaking the promise.",
+      "content": [
+        "The update: In a 7 December YouTube Insider interview, YouTube's creator liaison, a recommendations product manager and MrBeast's head of virality discussed dynamic thumbnails. The system begins with random distribution and can shift toward thumbnails that work better, including different options for different audience segments.",
+        "The bigger lesson: A thumbnail is not a standalone trick. The interview stresses the combination of thumbnail, title, opening and viewing experience. Optimising only click-through rate can miss whether the video satisfies the viewer.",
+        "Build three honest angles: (1) result-led frame; (2) problem-led frame; (3) curiosity-led frame highlighting a real detail the video explains. Keep the promise identical and truthful.",
+        "Measure the whole journey: Compare retention and watch-time outcomes alongside clicks. Look at opening drop-off and whether each packaging angle attracts viewers who stay.",
+        "Today's 25-minute lab: Choose one video. Write three thumbnail/title pairs for distinct viewer motivations. Ask five people what they expect, then check whether the first 30 seconds deliver."
+      ],
+      "sources": [
+        {
+          "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+          "url": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+          "publishedDate": "2026-12-07",
+          "publisher": "YouTube Insider",
+          "type": "Official platform interview",
+          "accessedDate": "2026-12-15"
+        },
+        {
+          "title": "Video A/B Testing & Dynamic Thumbnails - Made On YouTube",
+          "url": "https://www.youtube.com/watch?v=ImqahdmBXo8",
+          "publishedDate": "2026-09-25",
+          "publisher": "YouTube Insider",
+          "type": "Official product explainer",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

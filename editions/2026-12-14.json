@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Kolkata",
+  "title": "Own the Response",
+  "summary": "Agency, behaviour change, outside-view forecasting, resistance-training evidence and platform authenticity.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Agency",
+      "title": "Own the response, not the weather",
+      "summary": "Stoic practice separates what is yours to govern from what is yours to encounter.",
+      "content": [
+        "The distinction: Your preparation, attention, effort and next decision are yours. Other people's reactions, yesterday's outcome and the timing of events are not fully yours.",
+        "The trap: “I control the result” creates needless anxiety. “Nothing is in my control” creates passivity. Take responsibility for inputs without pretending to command every output.",
+        "Two-column reset: Write the situation in one line. List “my move” and “not mine to command”. Choose one action from the first column.",
+        "Today's question: Where are you confusing influence with control?"
+      ],
+      "sources": [
+        {
+          "title": "Epictetus, Enchiridion",
+          "url": "https://classics.mit.edu/Epictetus/enchiridion.html",
+          "publishedDate": null,
+          "publisher": "MIT Internet Classics Archive",
+          "type": "Primary philosophical text",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Behaviour change",
+      "title": "Motivation is only phase one",
+      "summary": "A 2026 review organises behaviour change into motivation, follow-through and durable habit formation.",
+      "content": [
+        "1. Build motivation: Make the outcome personally meaningful. A vague “get fit” is weaker than “perform ten clean pull-ups”.",
+        "2. Engineer follow-through: Decide when, where and how the action happens. Reduce friction, prepare the environment and write an if-then plan.",
+        "3. Make it durable: Repeat in a stable context, review obstacles and design a minimum version for difficult days.",
+        "Evidence note: This is a research synthesis, not a guarantee that one technique works equally for everyone."
+      ],
+      "sources": [
+        {
+          "title": "Annual Review of Psychology review, posted 7 Aug 2026",
+          "url": "https://doi.org/10.1146/annurev-psych-031626-111545",
+          "publishedDate": "2026-08-07",
+          "publisher": "Annual Reviews",
+          "type": "Research review",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Decision science",
+      "title": "Think in base rates before stories",
+      "summary": "A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations.",
+      "content": [
+        "The model: Start with the reference class. Before judging a project, candidate, investment or plan, ask what usually happens to similar cases.",
+        "Example: A launch is behind schedule and the team says a final sprint will recover it. Ask how often comparable late launches recover, then adjust for genuine differences.",
+        "Three-step check: Name the reference class; estimate the outside-view probability; list evidence that should move the estimate.",
+        "Calibration drill: Make one prediction with a probability, record the outcome and review calibration over many forecasts.",
+        "Remember: A base rate is a starting point, not a verdict. Combine it with relevant case-specific evidence."
+      ],
+      "sources": [
+        {
+          "title": "Outside view and reference classes",
+          "url": "https://www.lesswrong.com/tag/outside-view",
+          "publishedDate": null,
+          "publisher": "LessWrong",
+          "type": "Further reading",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "2026 evidence update",
+      "title": "Train hard. Failure is optional.",
+      "summary": "The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants.",
+      "content": [
+        "For muscle growth: Higher weekly set volumes, around 10 or more sets per muscle group, tended to support greater hypertrophy. This is not a mandatory starting target for every lifter.",
+        "For strength: Heavier loads (80%+ 1RM), full range of motion, 2–3 sets and training at least twice weekly were among variables associated with stronger gains.",
+        "Important correction: Taking every set to momentary failure did not consistently improve outcomes. Near-failure work can provide a strong stimulus.",
+        "Apply it: Choose manageable weekly volume, keep technique repeatable and log load, reps and sets. Add work gradually when recovery supports it.",
+        "Evidence boundary: Review search data ran through October 2024. Treat conclusions as a broad synthesis, not a claim that every programming detail is settled."
+      ],
+      "sources": [
+        {
+          "title": "ACSM Position Stand, published 1 Apr 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
+          "publishedDate": "2026-04-01",
+          "publisher": "American College of Sports Medicine",
+          "type": "Position stand",
+          "accessedDate": "2026-12-15"
+        },
+        {
+          "title": "Free full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
+          "publishedDate": null,
+          "publisher": "PubMed Central",
+          "type": "Full text",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Platform update · Dec 2026",
+      "title": "Originality and disclosure are now distribution decisions",
+      "summary": "Meta's AI transparency approach and YouTube's renewed emphasis on original Shorts matter for short-form video.",
+      "content": [
+        "Instagram / Facebook: Meta announced on 2 December 2026 that some undisclosed realistic AI-generated content, and in some cases profiles posting it, may become ineligible for recommendations.",
+        "YouTube Shorts: TeamYouTube said on 1 October 2026 that recommendations would further prioritise original content and reduce distribution of reuploads adding little or no original value.",
+        "Your production rule: Use AI as a production tool, not a substitute for a point of view. Check disclosure requirements, rights, consent and factual accuracy.",
+        "Today's reel blueprint: “Three things I stopped doing to make my training more productive.” Show one mistake, an evidence-based correction and one action to test.",
+        "30-minute execution: 5 min outline; 10 min film; 10 min edit; 5 min verify claims, rights and disclosures."
+      ],
+      "sources": [
+        {
+          "title": "Meta update, 2 Dec 2026",
+          "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+          "publishedDate": "2026-12-02",
+          "publisher": "Meta",
+          "type": "Platform announcement",
+          "accessedDate": "2026-12-15"
+        },
+        {
+          "title": "YouTube, 1 Oct 2026",
+          "url": "https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en-IN",
+          "publishedDate": "2026-10-01",
+          "publisher": "YouTube",
+          "type": "Platform update",
+          "accessedDate": "2026-12-15"
+        },
+        {
+          "title": "YouTube AI disclosure guidance",
+          "url": "https://support.google.com/youtube/answer/14328491?hl=en-IN",
+          "publishedDate": null,
+          "publisher": "YouTube Help",
+          "type": "Platform policy",
+          "accessedDate": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

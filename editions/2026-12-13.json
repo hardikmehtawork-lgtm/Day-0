@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Kolkata",
+  "title": "The First DAYZERO Edition",
+  "summary": "Original Sunday edition recovered from the first published page.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Daily idea",
+      "title": "Think beyond the obvious",
+      "summary": "One philosophical concept and a small real-life experiment.",
+      "content": [
+        "Today's concept: The obstacle is the practice. The Stoic idea is not that every setback is good. A difficulty can become material for patience, creativity or better judgement when you choose your response.",
+        "In real life: A delayed project can expose a weak hand-off. A missed workout can reveal that your plan has no fallback.",
+        "Try this: Write down one frustration. Separate facts from interpretation, then identify the next useful action within your control.",
+        "Reflection: What would this situation ask you to practise?"
+      ],
+      "sources": []
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "People & influence",
+      "title": "Read the human layer",
+      "summary": "Persuasion, cognitive biases and manipulation patterns, with an emphasis on spotting tactics and responding intelligently.",
+      "content": [
+        "Today's pattern: False urgency. A person creates pressure to make you decide before you can evaluate the facts. Urgency can narrow attention and make a weak offer feel unavoidable.",
+        "Watch for: “You must decide right now”, shifting explanations, or resistance to a reasonable pause.",
+        "Respond: “If this is a sound decision, it will withstand a little scrutiny. Send me the details and I'll review them.”",
+        "Boundary: A deadline is information, not an instruction to abandon judgement."
+      ],
+      "sources": []
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Sharper thinking",
+      "title": "Upgrade your mental toolkit",
+      "summary": "Mental models, probability, critical thinking, memory and decision-making through practical examples.",
+      "content": [
+        "Today's model: Inversion. Instead of asking only “How do I succeed?”, ask “What would almost guarantee failure?” Then remove those failure conditions.",
+        "Example: Identify project delays such as unclear ownership, late decisions and untested dependencies. Build safeguards around them.",
+        "Use it today: Before an important decision, list three ways it could go wrong and one prevention step for each.",
+        "Question: What avoidable mistake is hiding in plain sight?"
+      ],
+      "sources": []
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Evidence-led",
+      "title": "Build a stronger system",
+      "summary": "A concise training, nutrition or recovery insight for your next workout or week.",
+      "content": [
+        "Today's principle: Progressive overload. Muscle and strength adapt when training provides a repeatable challenge and recovery supports adaptation. Progress does not mean adding weight every session.",
+        "Track: Exercise, load, reps, sets and how hard the final set felt. Improve one variable while keeping technique controlled.",
+        "Try this: Pick one main lift this week. Keep the setup consistent and add a rep before adding load when target range and form allow it.",
+        "Reminder: Sharp pain is not a progression signal. Stop or modify the movement if pain appears."
+      ],
+      "sources": []
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "When useful",
+      "title": "An idea worth sharing",
+      "summary": "Today's reel concept: “Your workout log is a mirror.”",
+      "content": [
+        "Hook: “If you can't tell whether you're progressing, you're probably guessing.”",
+        "Story: Show the same exercise across two sessions. Point out how reps, load and technique tell a clearer story than how exhausted you felt.",
+        "Takeaway: Track the work. Let the trend, not one workout, judge your progress.",
+        "CTA: “Save this and start logging your next session.”"
+      ],
+      "sources": []
+    }
+  ]
+}
