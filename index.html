@@ -8,41 +8,26 @@
 <title>DAYZERO | Mind, Psychology & Performance</title>
 <style>
 :root{--bg:#0d1117;--panel:#151b24;--panel2:#19212c;--line:#293342;--text:#edf2f8;--muted:#9aa8b8;--blue:#79a9ff;--green:#8bd3b0}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:radial-gradient(ellipse at 85% -10%,#1d2d45 0,transparent 36%),var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.wrap{max-width:760px;margin:auto;padding:24px 18px 56px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;gap:12px}
-.brand{font-size:13px;letter-spacing:.24em;font-weight:800}.brand span{color:var(--blue)}
-.date{font-size:11px;color:var(--muted);text-align:right}
+.wrap{max-width:760px;margin:auto;padding:24px 18px 56px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;gap:12px}
+.brand{font-size:13px;letter-spacing:.24em;font-weight:800}.brand span{color:var(--blue)}.date{font-size:11px;color:var(--muted);text-align:right}
 .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-weight:700}
 h1{font-size:clamp(30px,7vw,44px);line-height:1.08;letter-spacing:-.04em;margin:8px 0 10px}
-.intro{color:var(--muted);max-width:560px;margin:0 0 24px}
-.status{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:12px;margin-bottom:24px}
+.intro{color:var(--muted);max-width:560px;margin:0 0 24px}.status{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:12px;margin-bottom:24px}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px #8bd3b055;flex:none}
-.nav{display:flex;gap:8px;overflow:auto;margin:0 0 16px;padding-bottom:5px;scrollbar-width:none}
-.nav::-webkit-scrollbar{display:none}
+.nav{display:flex;gap:8px;overflow:auto;margin:0 0 16px;padding-bottom:5px;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
 .nav button{border:1px solid var(--line);background:#121923;color:var(--muted);padding:8px 12px;border-radius:30px;font-size:11px;white-space:nowrap;cursor:pointer}
 .nav button.active{background:#203652;color:#d9e8ff;border-color:#42628c}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0;scroll-margin-top:16px}
-.card.wide{grid-column:1/-1}
-.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-.num{font-size:10px;color:var(--muted);letter-spacing:.1em}
-.tag{font-size:10px;color:#b8d1ff;border:1px solid #3a5275;border-radius:20px;padding:3px 8px;white-space:nowrap}
-h2{font-size:17px;letter-spacing:-.02em;margin:0 0 7px}
-p{margin:0;color:var(--muted);font-size:13px}
-.detail{margin-top:12px;border-top:1px solid var(--line);padding-top:11px}
-.detail p+p{margin-top:8px}
-summary{cursor:pointer;list-style:none;font-size:12px;color:#c8d6e8}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"＋";float:right;color:var(--blue)}
-details[open] summary:after{content:"−"}
-a{color:#a9c8ff;text-decoration:none;border-bottom:1px solid #456184}
-a:hover{color:#dce9ff}
-.source{font-size:11px!important;margin-top:10px!important;color:#8395aa!important}
-.source a{margin-right:8px}
-.kicker{color:#dce8f7;font-weight:650}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0;scroll-margin-top:16px}
+.card.wide{grid-column:1/-1}.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.num{font-size:10px;color:var(--muted);letter-spacing:.1em}.tag{font-size:10px;color:#b8d1ff;border:1px solid #3a5275;border-radius:20px;padding:3px 8px;white-space:nowrap}
+h2{font-size:17px;letter-spacing:-.02em;margin:0 0 7px}p{margin:0;color:var(--muted);font-size:13px}
+.detail{margin-top:12px;border-top:1px solid var(--line);padding-top:11px}.detail p+p{margin-top:8px}
+summary{cursor:pointer;list-style:none;font-size:12px;color:#c8d6e8}summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";float:right;color:var(--blue)}details[open] summary:after{content:"−"}
+a{color:#a9c8ff;text-decoration:none;border-bottom:1px solid #456184}a:hover{color:#dce9ff}
+.source{font-size:11px!important;margin-top:10px!important;color:#8395aa!important}.source a{margin-right:8px}.kicker{color:#dce8f7;font-weight:650}
 .footer{margin-top:18px;color:#718095;font-size:11px;text-align:center}
 @media(max-width:520px){.wrap{padding:19px 14px 42px}.grid{grid-template-columns:1fr}.card.wide{grid-column:auto}.card{padding:15px}.top{margin-bottom:25px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -50,76 +35,76 @@ a:hover{color:#dce9ff}
 </head>
 <body>
 <main class="wrap">
-<header class="top"><div class="brand">DAY<span>ZERO</span></div><div class="date" id="today">MONDAY · 14 DEC 2026</div></header>
+<header class="top"><div class="brand">DAY<span>ZERO</span></div><div class="date" id="today">TUESDAY · 15 DEC 2026</div></header>
 <div class="eyebrow">Your personal intelligence system</div>
 <h1>Make today<br>count.</h1>
 <p class="intro">Five compact prompts for sharper judgement, stronger habits, better training and more original work. Read the idea, then run the experiment.</p>
-<div class="status"><i class="dot"></i><span>Monday edition · Evidence first, action next</span></div>
+<div class="status"><i class="dot"></i><span>Tuesday edition · Evidence first, action next</span></div>
 <nav class="nav" aria-label="Dashboard sections">
 <button class="active" data-target="mind">Mind</button><button data-target="psych">Psychology</button><button data-target="edge">Intellect</button><button data-target="fitness">Fitness</button><button data-target="creator">Creator</button>
 </nav>
 <section class="grid">
 <article class="card" id="mind">
-<div class="cardhead"><span class="num">01 / MIND & PHILOSOPHY</span><span class="tag">Agency</span></div>
-<h2>Own the response, not the weather</h2>
-<p>Stoic practice starts by separating what is yours to govern from what is merely yours to encounter.</p>
-<details><summary>Turn the idea into practice</summary><div class="detail">
-<p><span class="kicker">The distinction:</span> Your preparation, attention, effort and next decision are yours. Other people's reactions, yesterday's outcome and the timing of events are not fully yours.</p>
-<p><span class="kicker">The trap:</span> “I control the result” creates needless anxiety. “Nothing is in my control” creates passivity. The useful middle is responsibility for your inputs without pretending to command every output.</p>
-<p><span class="kicker">Two-column reset:</span> Write the situation in one line. Under it, list “my move” and “not mine to command”. Choose one action from the first column and stop spending energy trying to negotiate with the second.</p>
-<p><span class="kicker">Today's question:</span> Where are you confusing influence with control?</p>
-<p class="source">Further reading: <a href="https://classics.mit.edu/Epictetus/enchiridion.html" target="_blank" rel="noopener">Epictetus, Enchiridion</a></p>
+<div class="cardhead"><span class="num">01 / MIND & PHILOSOPHY</span><span class="tag">Epistemic humility</span></div>
+<h2>Hold convictions firmly. Hold certainty lightly.</h2>
+<p>Intellectual humility is not indecision. It is the discipline of matching confidence to the quality of your evidence.</p>
+<details><summary>Try the belief audit</summary><div class="detail">
+<p><span class="kicker">The distinction:</span> You can care deeply about a conclusion while remaining open to the possibility that it is incomplete or wrong. Confidence is useful; immunity to correction is not.</p>
+<p><span class="kicker">A practical audit:</span> Write one belief you feel strongly about. Note the strongest evidence for it, the strongest reasonable objection, and what observation would make you revise it.</p>
+<p><span class="kicker">The discipline:</span> Steelman the opposing view before rejecting it. Describe it in terms its thoughtful supporter would recognise. If you cannot, you may be arguing with a caricature.</p>
+<p><span class="kicker">Today's question:</span> What would change your mind, and have you honestly looked for it?</p>
+<p class="source">Further reading: <a href="https://plato.stanford.edu/entries/intellectual-humility/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy · Intellectual Humility</a></p>
 </div></details>
 </article>
 <article class="card" id="psych">
-<div class="cardhead"><span class="num">02 / PSYCHOLOGY</span><span class="tag">Behaviour change</span></div>
-<h2>Motivation is only phase one</h2>
-<p>A 2026 review by Voelkel, Milkman and Duckworth organises behaviour change into motivation, follow-through and durable habit formation.</p>
-<details><summary>Use the three-phase map</summary><div class="detail">
-<p><span class="kicker">1. Build motivation:</span> Make the outcome personally meaningful. A vague “get fit” is weaker than “be able to perform ten clean pull-ups”.</p>
-<p><span class="kicker">2. Engineer follow-through:</span> Decide when, where and how the action happens. Reduce friction, prepare the environment and write an if-then plan: “If I finish dinner, then I pack tomorrow's gym kit.”</p>
-<p><span class="kicker">3. Make it durable:</span> Repeat in a stable context, review obstacles and design a minimum version for difficult days. Consistency is easier when the habit has a floor, not just an ideal.</p>
-<p><span class="kicker">Evidence note:</span> This is a research synthesis, not a guarantee that one technique works equally for everyone. The review draws especially on stronger behavioural evidence, including randomised trials with objective outcomes.</p>
-<p class="source">Source: <a href="https://doi.org/10.1146/annurev-psych-031626-111545" target="_blank" rel="noopener">Annual Review of Psychology, posted 7 Aug 2026</a></p>
+<div class="cardhead"><span class="num">02 / PSYCHOLOGY</span><span class="tag">Attention & body image</span></div>
+<h2>Change the feed, not just the screen time</h2>
+<p>A December 2026 randomised trial examined digital-detox and mindfulness approaches to Instagram use and body-image outcomes.</p>
+<details><summary>What to take from it</summary><div class="detail">
+<p><span class="kicker">The useful question:</span> Reducing minutes online and changing how you interpret what you see are different interventions. A break may reduce exposure, but comparison habits can travel with you when you return.</p>
+<p><span class="kicker">Try this for seven days:</span> Mute accounts that reliably trigger appearance comparison. Keep accounts that teach a skill, provide genuine connection or make you curious. When comparison appears, label it as a mental event rather than a verdict about your body.</p>
+<p><span class="kicker">Track:</span> Before and after scrolling, rate your mood and body satisfaction from 1–5. Also note what kind of content you saw. Look for patterns, not a single day's score.</p>
+<p><span class="kicker">Evidence boundary:</span> The paper is a published randomised controlled trial, but one study does not establish a universal solution. Effects may depend on the intervention, participants and context.</p>
+<p class="source">Research: <a href="https://pubmed.ncbi.nlm.nih.gov/42892278/" target="_blank" rel="noopener">Kelkar et al., Body Image, December 2026</a> · <a href="https://doi.org/10.1016/j.bodyim.2026.102209" target="_blank" rel="noopener">DOI</a></p>
 </div></details>
 </article>
 <article class="card" id="edge">
-<div class="cardhead"><span class="num">03 / INTELLECTUAL EDGE</span><span class="tag">Decision science</span></div>
-<h2>Think in base rates before stories</h2>
-<p>A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations.</p>
-<details><summary>Run a quick forecast</summary><div class="detail">
-<p><span class="kicker">The model:</span> Start with the reference class. Before judging this particular project, candidate, investment or plan, ask what usually happens to similar cases.</p>
-<p><span class="kicker">Example:</span> A launch is behind schedule and the team says a final sprint will recover it. First ask: in comparable launches, how often does a late recovery actually happen? Then adjust for what is genuinely different here.</p>
-<p><span class="kicker">Three-step check:</span> (1) Name the reference class. (2) Estimate the outside-view probability. (3) List the specific evidence that should move your estimate up or down.</p>
-<p><span class="kicker">Calibration drill:</span> Make one prediction today with a probability, such as 70%. Record the outcome later. Over many forecasts, check whether events assigned 70% probability happen roughly seven times in ten.</p>
-<p><span class="kicker">Remember:</span> A base rate is a starting point, not a verdict. Good judgement combines the outside view with relevant case-specific evidence.</p>
-<p class="source">Further reading: <a href="https://www.lesswrong.com/tag/outside-view" target="_blank" rel="noopener">Outside view and reference classes</a></p>
+<div class="cardhead"><span class="num">03 / INTELLECTUAL EDGE</span><span class="tag">Systems thinking</span></div>
+<h2>Look for the second-order effect</h2>
+<p>A decision changes more than its immediate outcome. It also changes incentives, habits and the next decision people make.</p>
+<details><summary>Use the consequence ladder</summary><div class="detail">
+<p><span class="kicker">First order:</span> What happens immediately if this action succeeds? Example: a team adds a daily status meeting and visibility improves.</p>
+<p><span class="kicker">Second order:</span> What behaviour does that create? People may spend more time preparing updates and less time doing the work.</p>
+<p><span class="kicker">Third order:</span> What system does that produce over time? The organisation may begin rewarding visible busyness over actual outcomes.</p>
+<p><span class="kicker">Decision drill:</span> Before a consequential choice, write: “Then what?” at least three times. Include the likely response of other people, not just the intended effect.</p>
+<p><span class="kicker">Guardrail:</span> This is a way to surface possible consequences, not a licence to invent elaborate futures. Mark assumptions and identify which ones you can test cheaply.</p>
+<p class="source">Further reading: <a href="https://www.systemsthinking.org/" target="_blank" rel="noopener">Systems thinking resources</a></p>
 </div></details>
 </article>
 <article class="card" id="fitness">
-<div class="cardhead"><span class="num">04 / FITNESS INTELLIGENCE</span><span class="tag">2026 evidence update</span></div>
-<h2>Train hard. Failure is optional.</h2>
-<p>The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants.</p>
-<details><summary>What the evidence says</summary><div class="detail">
-<p><span class="kicker">For muscle growth:</span> Higher weekly set volumes, around 10 or more sets per muscle group, tended to support greater hypertrophy. This is a population-level finding, not a mandatory starting target for every lifter.</p>
-<p><span class="kicker">For strength:</span> Heavier loads (80%+ of one-repetition maximum), full range of motion, 2–3 sets and training at least twice weekly were among the variables associated with stronger gains.</p>
-<p><span class="kicker">Important correction:</span> Taking every set to momentary failure did not consistently improve outcomes. Near-failure work can provide a strong stimulus without making every set a survival test.</p>
-<p><span class="kicker">Apply it:</span> Choose a manageable weekly volume, keep technique repeatable and log load, reps and sets. Add work gradually only when recovery and performance support it. If a movement causes sharp pain, stop and modify it.</p>
-<p><span class="kicker">Evidence boundary:</span> The review's search data ran through October 2024, even though the position stand was published in 2026. Treat its conclusions as a broad synthesis, not a claim that every programming detail is settled.</p>
-<p class="source">Primary source: <a href="https://pubmed.ncbi.nlm.nih.gov/41843416/" target="_blank" rel="noopener">ACSM Position Stand, published 1 Apr 2026</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/" target="_blank" rel="noopener">Free full text</a></p>
+<div class="cardhead"><span class="num">04 / FITNESS INTELLIGENCE</span><span class="tag">Training autoregulation</span></div>
+<h2>Let today's performance inform today's load</h2>
+<p>A 2026 systematic review and network meta-analysis compared autoregulated resistance-training methods with fixed percentage-based loading for lower-body strength and power.</p>
+<details><summary>Turn the evidence into a session</summary><div class="detail">
+<p><span class="kicker">What was compared:</span> Methods included velocity-based training, autoregulatory progressive resistance exercise, RPE/repetitions-in-reserve approaches, variable resistance and fixed percentage-based training.</p>
+<p><span class="kicker">What it suggests:</span> Several autoregulated approaches ranked favourably for particular lower-body outcomes. Rankings in a network meta-analysis are not proof that one method is best for every lifter or every exercise.</p>
+<p><span class="kicker">Practical use:</span> Keep your planned exercise and rep range, but use a target effort. If the warm-up feels unusually heavy, reduce the working load modestly; if it moves well, progress within your programmed range. Log load, reps and estimated reps in reserve.</p>
+<p><span class="kicker">Do not overreact:</span> One unusually good or bad session is noise. Look at several weeks of performance, technique and recovery before changing the programme.</p>
+<p><span class="kicker">Evidence boundary:</span> The review focuses on lower-body strength and explosive power in healthy, active people. Do not assume the same rankings transfer directly to hypertrophy or every training population.</p>
+<p class="source">Research: <a href="https://pubmed.ncbi.nlm.nih.gov/42454076/" target="_blank" rel="noopener">2026 systematic review and network meta-analysis</a></p>
 </div></details>
 </article>
 <article class="card wide" id="creator">
-<div class="cardhead"><span class="num">05 / CREATOR CORNER</span><span class="tag">Platform update · Dec 2026</span></div>
-<h2>Originality and disclosure are now distribution decisions</h2>
-<p>Two platform signals matter if you publish short-form video: Meta's updated AI transparency approach and YouTube's renewed emphasis on original Shorts.</p>
-<details open><summary>Build today's creator play</summary><div class="detail">
-<p><span class="kicker">Instagram / Facebook:</span> Meta announced on 2 December 2026 that it will begin making some undisclosed realistic AI-generated content, and in some cases profiles posting it, ineligible for recommendations. Creators may be notified when reach is limited and can self-disclose or request a review where appropriate.</p>
-<p><span class="kicker">YouTube Shorts:</span> TeamYouTube said on 1 October 2026 that recommendation systems would further prioritise original content and reduce distribution of reuploads that add little or no original value. Commentary, storytelling or a genuinely distinctive edit matters more than cosmetic changes.</p>
-<p><span class="kicker">Your production rule:</span> Use AI as a production tool, not a substitute for a point of view. If a realistic scene, person or event has been meaningfully generated or altered, check the platform's current disclosure requirements before publishing. A label is not a substitute for rights, consent or factual accuracy.</p>
-<p><span class="kicker">Today's reel blueprint:</span> “Three things I stopped doing to make my training more productive.” Open with the mistake, show one concrete example, explain the evidence-based correction, then give viewers one action to test. Film original demonstrations and add your own explanation rather than stitching together recycled clips.</p>
-<p><span class="kicker">30-minute execution:</span> 5 min outline; 10 min film three short takes; 10 min edit for clarity; 5 min verify claims, rights and disclosures. Judge the result by whether the viewer learns something, not by how many effects you used.</p>
-<p class="source">Platform sources: <a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/" target="_blank" rel="noopener">Meta update, 2 Dec 2026</a> · <a href="https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en-IN" target="_blank" rel="noopener">YouTube, 1 Oct 2026</a> · <a href="https://support.google.com/youtube/answer/14328491?hl=en-IN" target="_blank" rel="noopener">YouTube AI disclosure guidance</a></p>
+<div class="cardhead"><span class="num">05 / CREATOR CORNER</span><span class="tag">YouTube · 9 Dec 2026</span></div>
+<h2>One thumbnail does not speak to every viewer</h2>
+<p>YouTube's December creator coverage describes dynamic thumbnails: up to three options can be served to different audience segments, with the system selecting what performs best for each group.</p>
+<details open><summary>Build a smarter packaging test</summary><div class="detail">
+<p><span class="kicker">The update:</span> YouTube's Creator Insider interview published in December 2026 describes dynamic thumbnails as going beyond a conventional one-winner A/B test. Different audience segments may respond to different visual promises.</p>
+<p><span class="kicker">Make three genuinely different options:</span> (1) Outcome-led: show the result. (2) Problem-led: show the mistake or obstacle. (3) Curiosity-led: show an unusual detail that the video actually explains.</p>
+<p><span class="kicker">Keep the promise honest:</span> The opening seconds must deliver what the thumbnail suggests. A strong click followed by a mismatch can damage trust and retention.</p>
+<p><span class="kicker">For Instagram creators in India:</span> Meta's 16 November update explains that recommendations in India are shaped by Recommendation Guidelines and user feedback such as “Not interested”. Make content valuable to the intended audience and avoid assuming that reach is controlled by a single secret trick.</p>
+<p><span class="kicker">Today's 25-minute lab:</span> Write three thumbnail concepts for one existing video. Ask five people what each one promises before showing them the video. If their interpretations differ from the actual content, rewrite the packaging.</p>
+<p class="source">Platform sources: <a href="https://blog.youtube/creator-and-artist-stories/creator-insider-paddy-galloway-youtube-ab-testing-ask-studio/" target="_blank" rel="noopener">YouTube Insider · Dynamic thumbnails, December 2026</a> · <a href="https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/" target="_blank" rel="noopener">Meta · Instagram recommendations in India, 16 Nov 2026</a></p>
 </div></details>
 </article>
 </section>
