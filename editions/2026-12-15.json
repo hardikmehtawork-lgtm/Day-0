@@ -130,5 +130,77 @@
         }
       ]
     }
-  ]
+  ],
+  "previousPublishedEdition": {
+    "kind": "previously-published-edition-snapshot",
+    "commit": "3b1f323faae0ef8d3c2a9535028b103898e121e0",
+    "commitDate": "2026-12-15T06:34:22+05:30",
+    "sections": [
+      {
+        "id": "mind",
+        "legacyHtml": "<article class=\"card\" id=\"mind\">\n<div class=\"cardhead\"><span class=\"num\">01 / MIND & PHILOSOPHY</span><span class=\"tag\">Epistemic humility</span></div>\n<h2>Hold convictions firmly. Hold certainty lightly.</h2>\n<p>Intellectual humility is not indecision. It is the discipline of matching confidence to the quality of your evidence.</p>\n<details><summary>Try the belief audit</summary><div class=\"detail\">\n<p><span class=\"kicker\">The distinction:</span> You can care deeply about a conclusion while remaining open to the possibility that it is incomplete or wrong. Confidence is useful; immunity to correction is not.</p>\n<p><span class=\"kicker\">A practical audit:</span> Write one belief you feel strongly about. Note the strongest evidence for it, the strongest reasonable objection, and what observation would make you revise it.</p>\n<p><span class=\"kicker\">The discipline:</span> Steelman the opposing view before rejecting it. Describe it in terms its thoughtful supporter would recognise. If you cannot, you may be arguing with a caricature.</p>\n<p><span class=\"kicker\">Today's question:</span> What would change your mind, and have you honestly looked for it?</p>\n<p class=\"source\">Further reading: <a href=\"https://plato.stanford.edu/entries/intellectual-humility/\" target=\"_blank\" rel=\"noopener\">Stanford Encyclopedia of Philosophy · Intellectual Humility</a></p>\n</div></details>\n</article>",
+        "sourceLinks": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Intellectual Humility",
+            "url": "https://plato.stanford.edu/entries/intellectual-humility/",
+            "type": "Link preserved from original published HTML"
+          }
+        ]
+      },
+      {
+        "id": "psych",
+        "legacyHtml": "<article class=\"card\" id=\"psych\">\n<div class=\"cardhead\"><span class=\"num\">02 / PSYCHOLOGY</span><span class=\"tag\">Attention & body image</span></div>\n<h2>Change the feed, not just the screen time</h2>\n<p>A December 2026 randomised trial examined digital-detox and mindfulness approaches to Instagram use and body-image outcomes.</p>\n<details><summary>What to take from it</summary><div class=\"detail\">\n<p><span class=\"kicker\">The useful question:</span> Reducing minutes online and changing how you interpret what you see are different interventions. A break may reduce exposure, but comparison habits can travel with you when you return.</p>\n<p><span class=\"kicker\">Try this for seven days:</span> Mute accounts that reliably trigger appearance comparison. Keep accounts that teach a skill, provide genuine connection or make you curious. When comparison appears, label it as a mental event rather than a verdict about your body.</p>\n<p><span class=\"kicker\">Track:</span> Before and after scrolling, rate your mood and body satisfaction from 1–5. Also note what kind of content you saw. Look for patterns, not a single day's score.</p>\n<p><span class=\"kicker\">Evidence boundary:</span> The paper is a published randomised controlled trial, but one study does not establish a universal solution. Effects may depend on the intervention, participants and context.</p>\n<p class=\"source\">Research: <a href=\"https://pubmed.ncbi.nlm.nih.gov/42892278/\" target=\"_blank\" rel=\"noopener\">Kelkar et al., Body Image, December 2026</a> · <a href=\"https://doi.org/10.1016/j.bodyim.2026.102209\" target=\"_blank\" rel=\"noopener\">DOI</a></p>\n</div></details>\n</article>",
+        "sourceLinks": [
+          {
+            "title": "Kelkar et al., Body Image, December 2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42892278/",
+            "type": "Link preserved from original published HTML"
+          },
+          {
+            "title": "DOI",
+            "url": "https://doi.org/10.1016/j.bodyim.2026.102209",
+            "type": "Link preserved from original published HTML"
+          }
+        ]
+      },
+      {
+        "id": "edge",
+        "legacyHtml": "<article class=\"card\" id=\"edge\">\n<div class=\"cardhead\"><span class=\"num\">03 / INTELLECTUAL EDGE</span><span class=\"tag\">Systems thinking</span></div>\n<h2>Look for the second-order effect</h2>\n<p>A decision changes more than its immediate outcome. It also changes incentives, habits and the next decision people make.</p>\n<details><summary>Use the consequence ladder</summary><div class=\"detail\">\n<p><span class=\"kicker\">First order:</span> What happens immediately if this action succeeds? Example: a team adds a daily status meeting and visibility improves.</p>\n<p><span class=\"kicker\">Second order:</span> What behaviour does that create? People may spend more time preparing updates and less time doing the work.</p>\n<p><span class=\"kicker\">Third order:</span> What system does that produce over time? The organisation may begin rewarding visible busyness over actual outcomes.</p>\n<p><span class=\"kicker\">Decision drill:</span> Before a consequential choice, write: “Then what?” at least three times. Include the likely response of other people, not just the intended effect.</p>\n<p><span class=\"kicker\">Guardrail:</span> This is a way to surface possible consequences, not a licence to invent elaborate futures. Mark assumptions and identify which ones you can test cheaply.</p>\n<p class=\"source\">Further reading: <a href=\"https://www.systemsthinking.org/\" target=\"_blank\" rel=\"noopener\">Systems thinking resources</a></p>\n</div></details>\n</article>",
+        "sourceLinks": [
+          {
+            "title": "Systems thinking resources",
+            "url": "https://www.systemsthinking.org/",
+            "type": "Link preserved from original published HTML"
+          }
+        ]
+      },
+      {
+        "id": "fitness",
+        "legacyHtml": "<article class=\"card\" id=\"fitness\">\n<div class=\"cardhead\"><span class=\"num\">04 / FITNESS INTELLIGENCE</span><span class=\"tag\">Training autoregulation</span></div>\n<h2>Let today's performance inform today's load</h2>\n<p>A 2026 systematic review and network meta-analysis compared autoregulated resistance-training methods with fixed percentage-based loading for lower-body strength and power.</p>\n<details><summary>Turn the evidence into a session</summary><div class=\"detail\">\n<p><span class=\"kicker\">What was compared:</span> Methods included velocity-based training, autoregulatory progressive resistance exercise, RPE/repetitions-in-reserve approaches, variable resistance and fixed percentage-based training.</p>\n<p><span class=\"kicker\">What it suggests:</span> Several autoregulated approaches ranked favourably for particular lower-body outcomes. Rankings in a network meta-analysis are not proof that one method is best for every lifter or every exercise.</p>\n<p><span class=\"kicker\">Practical use:</span> Keep your planned exercise and rep range, but use a target effort. If the warm-up feels unusually heavy, reduce the working load modestly; if it moves well, progress within your programmed range. Log load, reps and estimated reps in reserve.</p>\n<p><span class=\"kicker\">Do not overreact:</span> One unusually good or bad session is noise. Look at several weeks of performance, technique and recovery before changing the programme.</p>\n<p><span class=\"kicker\">Evidence boundary:</span> The review focuses on lower-body strength and explosive power in healthy, active people. Do not assume the same rankings transfer directly to hypertrophy or every training population.</p>\n<p class=\"source\">Research: <a href=\"https://pubmed.ncbi.nlm.nih.gov/42454076/\" target=\"_blank\" rel=\"noopener\">2026 systematic review and network meta-analysis</a></p>\n</div></details>\n</article>",
+        "sourceLinks": [
+          {
+            "title": "2026 systematic review and network meta-analysis",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42454076/",
+            "type": "Link preserved from original published HTML"
+          }
+        ]
+      },
+      {
+        "id": "creator",
+        "legacyHtml": "<article class=\"card wide\" id=\"creator\">\n<div class=\"cardhead\"><span class=\"num\">05 / CREATOR CORNER</span><span class=\"tag\">YouTube · 9 Dec 2026</span></div>\n<h2>One thumbnail does not speak to every viewer</h2>\n<p>YouTube's December creator coverage describes dynamic thumbnails: up to three options can be served to different audience segments, with the system selecting what performs best for each group.</p>\n<details open><summary>Build a smarter packaging test</summary><div class=\"detail\">\n<p><span class=\"kicker\">The update:</span> YouTube's Creator Insider interview published in December 2026 describes dynamic thumbnails as going beyond a conventional one-winner A/B test. Different audience segments may respond to different visual promises.</p>\n<p><span class=\"kicker\">Make three genuinely different options:</span> (1) Outcome-led: show the result. (2) Problem-led: show the mistake or obstacle. (3) Curiosity-led: show an unusual detail that the video actually explains.</p>\n<p><span class=\"kicker\">Keep the promise honest:</span> The opening seconds must deliver what the thumbnail suggests. A strong click followed by a mismatch can damage trust and retention.</p>\n<p><span class=\"kicker\">For Instagram creators in India:</span> Meta's 16 November update explains that recommendations in India are shaped by Recommendation Guidelines and user feedback such as “Not interested”. Make content valuable to the intended audience and avoid assuming that reach is controlled by a single secret trick.</p>\n<p><span class=\"kicker\">Today's 25-minute lab:</span> Write three thumbnail concepts for one existing video. Ask five people what each one promises before showing them the video. If their interpretations differ from the actual content, rewrite the packaging.</p>\n<p class=\"source\">Platform sources: <a href=\"https://blog.youtube/creator-and-artist-stories/creator-insider-paddy-galloway-youtube-ab-testing-ask-studio/\" target=\"_blank\" rel=\"noopener\">YouTube Insider · Dynamic thumbnails, December 2026</a> · <a href=\"https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/\" target=\"_blank\" rel=\"noopener\">Meta · Instagram recommendations in India, 16 Nov 2026</a></p>\n</div></details>\n</article>",
+        "sourceLinks": [
+          {
+            "title": "YouTube Insider · Dynamic thumbnails, December 2026",
+            "url": "https://blog.youtube/creator-and-artist-stories/creator-insider-paddy-galloway-youtube-ab-testing-ask-studio/",
+            "type": "Link preserved from original published HTML"
+          },
+          {
+            "title": "Meta · Instagram recommendations in India, 16 Nov 2026",
+            "url": "https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/",
+            "type": "Link preserved from original published HTML"
+          }
+        ]
+      }
+    ]
+  }
 }
