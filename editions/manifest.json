@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "dates": [
     {
       "date": "2026-12-13",
@@ -23,8 +23,15 @@
       "label": "Forecasts & feedback",
       "summary": "Fresh research on predictive imagination, body-state and choice, learning science, an Indian resistance-training trial, and creator packaging.",
       "file": "2026-12-15.json"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Signals, Incentives & the Long Game",
+      "label": "Signals & incentives",
+      "summary": "Epistemic humility, fitness-feed comparison, calibrated collective forecasts, exercise and mood, and creator-led fitness trends.",
+      "file": "2026-12-16.json"
     }
   ],
-  "updatedAt": "2026-12-15T09:43:00+05:30",
+  "updatedAt": "2026-12-16T06:25:06+05:30",
   "archiveNote": "All recoverable published versions from the repository history are retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition."
 }
