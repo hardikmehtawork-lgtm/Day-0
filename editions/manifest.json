@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "dates": [
     {
       "date": "2026-12-13",
@@ -30,8 +30,15 @@
       "label": "Signals & incentives",
       "summary": "Epistemic humility, fitness-feed comparison, calibrated collective forecasts, exercise and mood, and creator-led fitness trends.",
       "file": "2026-12-16.json"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Agency, Attention & Evidence",
+      "label": "Agency & evidence",
+      "summary": "Striving under uncertainty, the daily mechanics of bedtime procrastination, a reality check on AI-generated workout plans, muscle architecture and the signals that shape a creator's feed.",
+      "file": "2026-12-17.json"
     }
   ],
-  "updatedAt": "2026-12-16T06:25:06+05:30",
+  "updatedAt": "2026-12-17T07:08:00+05:30",
   "archiveNote": "All recoverable published versions from the repository history are retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition."
 }
