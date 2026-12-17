@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-17T07:08:00+05:30",
+  "title": "Agency, Attention & Evidence",
+  "summary": "Striving under uncertainty, the daily mechanics of bedtime procrastination, a reality check on AI-generated workout plans, muscle architecture and the signals that shape a creator's feed.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Agency under uncertainty",
+      "title": "Commit to the pursuit. Stay honest about the uncertainty.",
+      "summary": "A new Oxford philosophy book examines striving as the pursuit of difficult long-term goals when outcomes cannot be guaranteed.",
+      "content": [
+        "The idea: Jennifer M. Morton and Sarah K. Paul’s new Oxford University Press book, Striving: The Agency and Epistemology of Uncertain Pursuits, treats striving as a distinctive form of agency: pursuing difficult, long-term ends while facing uncertainty.",
+        "The useful distinction: You can choose a direction, invest effort and revise your method without pretending you can guarantee the result. Commitment is about how seriously you pursue a goal; certainty is a claim about what you know.",
+        "Try a two-part goal: Write one outcome you want, then define the process you can actually control this week. Example: “Improve my 5K time” paired with “complete three planned sessions and log pace and effort.” Review the process even when the outcome moves slowly.",
+        "When the evidence changes, update the route rather than confusing persistence with stubbornness. A serious pursuit can include changing tactics, asking for help or deciding that the goal no longer deserves the cost.",
+        "Evidence note: This is a philosophical book and conceptual framing, not an empirical trial showing that a particular goal-setting technique improves outcomes."
+      ],
+      "sources": [
+        {
+          "title": "Striving: The Agency and Epistemology of Uncertain Pursuits",
+          "url": "https://academic.oup.com/book/63825",
+          "publishedDate": "2026-12-14",
+          "publisher": "Oxford University Press",
+          "type": "Philosophy book / conceptual treatment",
+          "accessedDate": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Daily self-regulation",
+      "title": "Bedtime procrastination is not just a willpower story",
+      "summary": "A December 2026 daily-diary analysis found that bedtime delay varied with both stable differences and day-to-day conditions.",
+      "content": [
+        "The research: A study published in Applied Psychology: Health and Well-Being analysed 30 consecutive days of diary data from 160 university students. It examined daily smartphone use, self-control, physical activity, psychological well-being and bedtime procrastination.",
+        "What stood out: The highest bedtime-procrastination levels appeared among people with lower average self-control, more bedtime procrastination the previous day, higher average problematic smartphone use and lower within-person moderate physical activity.",
+        "The practical read: Do not reduce every late night to a character flaw. Look for the combination of conditions that makes delay more likely: an unplanned evening, a highly engaging phone, low energy or a routine that has no clear stopping cue.",
+        "Run a seven-night experiment: Set a realistic “start winding down” cue, place the phone outside arm’s reach, and note whether you did moderate activity that day. Record intended bedtime and actual lights-out time. Change one friction point at a time.",
+        "Evidence boundary: This was a secondary analysis of daily diary data from undergraduates, not a randomised intervention. Associations do not prove that smartphone use or low activity caused bedtime delay, and the findings may not generalise to every age group."
+      ],
+      "sources": [
+        {
+          "title": "Understanding daily bedtime procrastination using generalized linear mixed model trees: A daily diary approach",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43096691/",
+          "publishedDate": "2026-12",
+          "publisher": "Applied Psychology: Health and Well-Being / PubMed",
+          "type": "Daily-diary observational analysis",
+          "accessedDate": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "AI literacy",
+      "title": "A polished AI workout plan is not proof of a safe one",
+      "summary": "A systematic review of 52 reports found recurring gaps in AI-generated exercise dose, progression, individualisation and safety guidance.",
+      "content": [
+        "The evidence: A systematic review published online on 1 December 2026 assessed 52 reports on large-language-model-generated exercise prescriptions and training plans. Forty-seven evaluated generated content; six examined participant-level implementation, with one report contributing to both groups.",
+        "What the review found: Models could produce recognisable programme structures and sometimes received favourable expert ratings. But common weaknesses involved exercise dose, progression, individualisation and safety. More detailed prompts improved some ratings, but not consistently.",
+        "The most important boundary: The small set of implementation studies did not establish consistent comparative benefits, sustained effectiveness or the safety of autonomous exercise prescription. The authors support further evaluation of AI drafts with professional review, not replacing qualified exercise professionals.",
+        "Use an AI plan as a draft, not an authority. Check whether it states a sensible starting dose, explains how to progress, accounts for training history and constraints, includes recovery, and flags when a qualified professional should review it.",
+        "Thinking drill: Before accepting a confident recommendation, ask what the model has not measured about the person, what assumptions it made, and what evidence would be needed to establish that the plan works in practice."
+      ],
+      "sources": [
+        {
+          "title": "Large Language Model–Generated Exercise Prescriptions and Training Plans: A Systematic Review of Content Evaluation and Implementation Evidence",
+          "url": "https://www.jssm.org/jssm-25-1078.xml-Fulltext",
+          "publishedDate": "2026-12-01",
+          "publisher": "Journal of Sports Science and Medicine",
+          "type": "Systematic review (PRISMA 2020)",
+          "accessedDate": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Muscle architecture",
+      "title": "Training changes muscle architecture, not only the scale",
+      "summary": "A December 2026 meta-analysis found small but significant average increases in muscle fascicle length and angle after exercise training.",
+      "content": [
+        "The research: A systematic review with meta-analyses included 66 trials and 2,090 participants. It examined muscle fascicle length and pennation angle, two aspects of muscle architecture measured using imaging methods.",
+        "The headline: Exercise training was associated with small, statistically significant increases in fascicle length (standardised effect g=0.45) and fascicle angle (g=0.47). Meta-regression suggested larger fascicle-length effects after resistance training than after aerobic or stretching interventions.",
+        "Why it matters: Adaptation is more complex than bodyweight or circumference. Muscle architecture helps describe how muscle structure responds to training, but these measurements are not a shortcut for predicting an individual's visible hypertrophy or strength gains.",
+        "Practical translation: Keep the fundamentals boring and measurable: progressive resistance training, appropriate weekly volume, consistent technique and enough recovery. Track performance and body measurements over time rather than trying to infer architectural changes from a mirror or one workout.",
+        "Evidence boundary: The review reported moderate heterogeneity and small-study effects; most included trials had some risk-of-bias concerns. The authors call for more high-quality trials, particularly in older adults and people with neurological conditions. Do not turn group averages into a promise for an individual."
+      ],
+      "sources": [
+        {
+          "title": "Effects of Exercise Training on Fascicle Geometry in Health and Disease: A Systematic Review With Meta-Analyses",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139663/",
+          "publishedDate": "2026-12",
+          "publisher": "Journal of Cachexia, Sarcopenia and Muscle / PubMed",
+          "type": "Systematic review and meta-analysis of 66 trials",
+          "accessedDate": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Instagram · official explainer",
+      "title": "Your feed is partly a record of the signals you send",
+      "summary": "Meta’s 9 December ReelTalk launch puts Instagram product leadership in conversation about why people see different content and how users can shape their feeds.",
+      "content": [
+        "The platform signal: Meta introduced ReelTalk on 9 December 2026, an Instagram Original video podcast in which creator Jimmy Rees speaks with Instagram’s VP of Product, Tessa Lyons, about how recommendations work and how people can make their feeds more intentional.",
+        "The useful creator lesson: Do not treat “the algorithm” as a single mysterious switch. Recommendation systems respond to a range of signals and user choices; the official explainer is a reminder that audiences shape what they see as well as what creators publish.",
+        "A practical audience lab: Pick one clear audience and one recurring problem you help them solve. Publish a useful demonstration, then pay attention to the questions, saves, shares and meaningful replies that indicate what viewers actually found valuable. Treat these as feedback, not guaranteed ranking levers.",
+        "Make your content promise specific: one skill, one correction, one next step. A beginner should be able to explain what they learned after watching, not merely remember the edit or soundtrack.",
+        "Today's 20-minute exercise: Ask three people in your intended audience what fitness question they want answered next. Turn the most repeated question into a short tutorial and invite a genuine follow-up question."
+      ],
+      "sources": [
+        {
+          "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+          "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+          "publishedDate": "2026-12-09",
+          "publisher": "Meta Newsroom",
+          "type": "Official platform explainer / creator interview",
+          "accessedDate": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
