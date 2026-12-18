@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-18T06:34:00+05:30",
+  "title": "Attention, Evidence & the Next Frame",
+  "summary": "A practical reset for attention, a five-minute mindfulness protocol, base-rate reasoning, a reality check on protein-maxxing, and the shift toward longer-form creator viewing and AI-assisted production.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Attention is a choice",
+      "title": "Protect the thing you keep spending",
+      "summary": "A Stoic-style attention audit: separate the event from the story you add to it, then decide where your next action belongs.",
+      "content": [
+        "The idea: You cannot directly command every event, reaction or outcome. You can influence what you attend to, the interpretation you test, and the next action you choose. This is a practical reading of the Stoic distinction between what is up to us and what is not, not a promise that difficult emotions disappear.",
+        "Run a three-column audit when something pulls you off course: FACT (what would a camera record?), STORY (what am I assuming?), RESPONSE (what useful action is actually available?). Keep the columns separate.",
+        "Example: FACT: a post received fewer views than expected. STORY: the idea is worthless. RESPONSE: inspect retention, opening clarity and audience fit, then test one change. The response uses evidence without letting a metric become an identity.",
+        "Today's experiment: when you catch yourself replaying an uncontrollable outcome, write one sentence for the fact and one for the next controllable action. Then stop rehearsing the argument in your head."
+      ],
+      "sources": [
+        {
+          "title": "Epictetus, Enchiridion, section 1 (public-domain translation)",
+          "url": "https://classics.mit.edu/Epictetus/epicench.html",
+          "publishedDate": "Ancient text; translation hosted by MIT Classics",
+          "publisher": "MIT Internet Classics Archive",
+          "type": "Primary philosophical text",
+          "accessedDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Mindfulness in five minutes",
+      "title": "A small attention practice beats waiting for a perfect quiet hour",
+      "summary": "UCLA Mindful director Diana Winston shared a beginner-friendly five-minute breathing practice on 16 December. Treat it as a simple practice prompt, not a clinical treatment claim.",
+      "content": [
+        "The current pointer: UCLA Health published beginner guidance on 16 December 2026. Diana Winston, director of UCLA Mindful, recommends starting with five minutes of breathing meditation and returning attention to the breath whenever the mind wanders.",
+        "Try it: sit comfortably, notice the breath at the nose or belly, and count each exhale from one to ten. When attention wanders, label it gently as “thinking” and return to the next breath. Wandering is part of the exercise, not a failed session.",
+        "Make it frictionless: attach the five minutes to an existing cue, such as after brushing your teeth or before opening your work apps. Keep the same cue for seven days before judging whether it helps.",
+        "Evidence boundary: this is practical guidance from a university mindfulness programme, not a newly published randomised trial demonstrating a particular effect size. Mindfulness is not a substitute for professional care when distress is persistent or severe."
+      ],
+      "sources": [
+        {
+          "title": "New year, less stress: UCLA expert shares simple mindfulness practices",
+          "url": "https://www.uclahealth.org/news/release/new-year-less-stress-ucla-expert-shares-simple-mindfulness",
+          "publishedDate": "2026-12-16",
+          "publisher": "UCLA Health",
+          "type": "Expert practice guidance",
+          "accessedDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Think in base rates",
+      "title": "Before asking “what makes this case special?”, ask “what usually happens?”",
+      "summary": "Base-rate reasoning is a defence against vivid stories and overconfident predictions. Use the outside view before building the inside-view explanation.",
+      "content": [
+        "The method: estimate the reference class first. If you are assessing a new habit, project, training plan or content format, ask how often comparable attempts succeed and what typical timelines look like.",
+        "Then adjust for genuine differences. A compelling personal story is not automatically strong evidence that your case is exceptional. Name the evidence that justifies moving away from the base rate.",
+        "A useful forecast has three parts: probability, time horizon and update trigger. Example: “I think this experiment has a 40% chance of improving saves over four weeks; I will revise that estimate after two comparable posts.”",
+        "Today's drill: make one prediction in percentage terms before seeing the outcome. Record the date, probability and what would change your mind. Calibration is built across many forecasts, not by celebrating one lucky guess.",
+        "Evidence note: this is an established decision-science technique popularised in forecasting research and practice; the exercise above is a learning prompt, not a claim about a new study published today."
+      ],
+      "sources": [
+        {
+          "title": "Superforecasting: The Art and Science of Prediction",
+          "url": "https://www.penguinrandomhouse.com/books/311699/superforecasting-by-philip-e-tetlock-and-dan-gardner/",
+          "publishedDate": "2015-09-29",
+          "publisher": "Penguin Random House",
+          "type": "Book on forecasting research and practice",
+          "accessedDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Protein without the hype",
+      "title": "More protein is not automatically better protein",
+      "summary": "A Binghamton University dietitian addressed the protein-maxxing trend on 15 December, emphasising food quality and context over marketing claims.",
+      "content": [
+        "The current pointer: Binghamton University published a dietitian Q&A on 15 December 2026 about “proteinmaxxing” and the growing number of protein-labelled snack products.",
+        "The practical lesson: check the whole nutrition label, not the front-of-pack protein claim. Look at protein source, total calories, fibre, added sugar, sodium and what the product replaces in your diet.",
+        "For resistance training, total daily protein, adequate energy, progressive training and recovery matter more than chasing the largest number on a single snack. The general adult RDA of 0.8 g/kg/day is a population baseline, not necessarily an optimised target for every active person.",
+        "Build meals around varied nutrient-dense sources such as dairy, eggs, fish, poultry, soy, beans and lentils. A protein-fortified ultra-processed snack can be convenient, but the added protein does not automatically make the product nutritionally superior.",
+        "Evidence boundary: the university article is expert commentary on nutrition principles, not a controlled trial testing a new protein dose. Individual needs can vary with age, training, energy intake and health conditions."
+      ],
+      "sources": [
+        {
+          "title": "How much protein is too much? Binghamton dietitian breaks down the ‘proteinmaxxing’ trend",
+          "url": "https://www.binghamton.edu/news/story/6654/what-is-proteinmaxxing",
+          "publishedDate": "2026-12-15",
+          "publisher": "Binghamton University",
+          "type": "Registered dietitian expert Q&A",
+          "accessedDate": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Design for the screen people use",
+      "title": "The living room is becoming a creator destination",
+      "summary": "YouTube reported more than two billion hours of Shorts watched on TVs each month, while Meta announced new AI image and video creation features on 16 December.",
+      "content": [
+        "The platform signal: YouTube's 15 December year-end update says viewers watch more than two billion hours of Shorts on TVs monthly. It also reports more than 900 million hours of podcast viewing on TVs in October 2026. These are platform-reported figures, not an independent audience audit.",
+        "What it means creatively: design for distance as well as the phone. Use readable titles, clean framing, strong visual hierarchy and audio that remains intelligible outside headphones. A vertical clip may still be watched on a large screen.",
+        "The production signal: Meta announced Muse Video 2 and Muse Image 2 on 16 December, describing video clips up to 30 seconds with synchronised audio, reference-based continuity and iterative edits. These are vendor capability claims; actual quality, availability and suitability should be tested on your own material.",
+        "Today's creator lab: cut one 20–30 second idea in two versions. Version A opens with a face and a clear spoken promise. Version B opens with a visual demonstration and on-screen context. Compare retention and saves, not just raw views.",
+        "Keep the human layer visible: use AI for drafts, variations and production assistance, but verify claims, direct the story and disclose synthetic elements where platform rules or audience expectations require it."
+      ],
+      "sources": [
+        {
+          "title": "The best of YouTube on TVs in 2026",
+          "url": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/",
+          "publishedDate": "2026-12-15",
+          "publisher": "YouTube Official Blog",
+          "type": "Platform-reported audience and product update",
+          "accessedDate": "2026-12-18"
+        },
+        {
+          "title": "Tell Your Story With New Muse Image and Video Features",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "publishedDate": "2026-12-16",
+          "publisher": "Meta Newsroom",
+          "type": "Company product announcement",
+          "accessedDate": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
