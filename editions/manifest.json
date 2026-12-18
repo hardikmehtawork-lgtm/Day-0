@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "dates": [
     {
       "date": "2026-12-13",
@@ -37,8 +37,15 @@
       "label": "Agency & evidence",
       "summary": "Striving under uncertainty, the daily mechanics of bedtime procrastination, a reality check on AI-generated workout plans, muscle architecture and the signals that shape a creator's feed.",
       "file": "2026-12-17.json"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Attention, Evidence & the Next Frame",
+      "label": "Attention & evidence",
+      "summary": "Stoic attention audit, five-minute mindfulness, base-rate reasoning, protein-label literacy and creator viewing/AI production shifts.",
+      "file": "2026-12-18.json"
     }
   ],
-  "updatedAt": "2026-12-17T07:08:00+05:30",
+  "updatedAt": "2026-12-18T06:34:00+05:30",
   "archiveNote": "All recoverable published versions from the repository history are retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition."
 }
