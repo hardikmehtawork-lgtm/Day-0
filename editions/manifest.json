@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-22",
   "dates": [
     {
       "date": "2026-12-13",
@@ -44,8 +44,15 @@
       "label": "Attention & evidence",
       "summary": "Stoic attention audit, five-minute mindfulness, base-rate reasoning, protein-label literacy and creator viewing/AI production shifts.",
       "file": "2026-12-18.json"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Agency, Sleep & the Human Signal",
+      "label": "Agency & human signals",
+      "summary": "A closer look at autonomy and choice architecture, what adolescent sleep research says about screen-time metrics, the value of deliberate reasoning, a new Indian resistance-training trial, and the rise of collaborative AI agents.",
+      "file": "2026-12-22.json"
     }
   ],
-  "updatedAt": "2026-12-18T06:34:00+05:30",
-  "archiveNote": "All recoverable published versions from the repository history are retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition."
+  "updatedAt": "2026-12-22T21:37:00+05:30",
+  "archiveNote": "All recoverable published versions from the repository history are retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition. No edition files for 2026-12-19 through 2026-12-21 were present in the inspected repository or recent Git history, so those dates are not represented as available editions."
 }

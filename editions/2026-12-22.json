@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-22T21:37:00+05:30",
+  "title": "Agency, Sleep & the Human Signal",
+  "summary": "A closer look at autonomy and choice architecture, what adolescent sleep research says about screen-time metrics, the value of deliberate reasoning, a new Indian resistance-training trial, and the rise of collaborative AI agents.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Agency over autopilot",
+      "title": "A helpful nudge should strengthen your agency, not quietly replace it",
+      "summary": "A new Cambridge philosophy essay asks whether behaviour-shaping interventions genuinely respect autonomy, and who gets to decide what counts as a better choice.",
+      "content": [
+        "The current idea: In an essay published online on 15 December 2026, philosopher Malte Dold examines the knowledge problem behind agency-focused behavioural policy. People's preferences can change with context and over time, so an outside observer may not reliably know which preference is their considered or 'true' one.",
+        "The deeper question is not simply whether a nudge changes behaviour. It is whether the person can understand the choice, examine the reasons and still identify with the decision. A system can make an option easier without necessarily making the person more autonomous.",
+        "Use the same test on your own routines. Does a reminder help you act on a priority you chose, or does it keep you reacting to someone else's urgency? Does a fitness plan teach you how to adjust, or make you dependent on instructions you cannot evaluate?",
+        "Today's experiment: Before accepting a persuasive recommendation, write down (1) what outcome it is steering you toward, (2) whose definition of 'better' it uses, and (3) whether you can freely question or change the choice. Keep the useful support; reject the hidden assumption.",
+        "Evidence boundary: This is a philosophical and normative argument about autonomy and knowledge, not an empirical trial proving that one type of nudge produces better outcomes."
+      ],
+      "sources": [
+        {
+          "title": "Individual Agency in Behavioral Public Policy: New Knowledge Problems",
+          "url": "https://www.cambridge.org/core/journals/social-philosophy-and-policy/article/abs/individual-agency-in-behavioral-public-policy-new-knowledge-problems/673E30B50AE3B51A9FF329E1ED8C01AC",
+          "publishedDate": "2026-12-15",
+          "publisher": "Cambridge University Press · Social Philosophy and Policy",
+          "type": "Peer-reviewed philosophical essay",
+          "accessedDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Look beyond screen-time totals",
+      "title": "The number of hours online may tell less than the sleep pattern around it",
+      "summary": "A December study tracked adolescents' social-media use, sleep and mood with phone logs, wearables and repeated daily assessments.",
+      "content": [
+        "The research: A paper first published on 14 December 2026 in the Journal of Child Psychology and Psychiatry studied 85 adolescents aged 12–18 over two weeks. Researchers combined smartphone-recorded social-media use, wrist actigraphy and repeated mood assessments rather than relying only on retrospective estimates.",
+        "The headline needs precision: In this sample, social-media-use duration did not significantly moderate the association between sleep disruption and mental-health symptoms. Shorter and more variable sleep duration was associated with higher overall symptom scores; the relationship was not made significantly stronger by higher social-media minutes.",
+        "This does not prove that social media is harmless, that screen habits never affect sleep, or that the same result applies to adults. The sample was small, the monitoring period was short, and a non-significant association is not proof that no effect exists.",
+        "Practical experiment: For seven days, note bedtime, wake time, how rested you feel and whether your sleep timing shifts between workdays and weekends. If you use a screen late, record what you were doing and whether it delayed lights-out. Look for your own pattern instead of treating one screen-time total as the diagnosis.",
+        "The useful distinction: measure the behaviour that may be disrupting recovery, not just the device category. Sleep regularity, timing and daytime functioning deserve attention alongside total minutes online."
+      ],
+      "sources": [
+        {
+          "title": "When 'time online' tells us little: duration of social media use does not influence sleep disruption or psychopathology in adolescents",
+          "url": "https://acamh.onlinelibrary.wiley.com/doi/10.1111/jcpp.70281",
+          "publishedDate": "2026-12-14",
+          "publisher": "Journal of Child Psychology and Psychiatry · Wiley",
+          "type": "Peer-reviewed observational study using actigraphy and objective phone-use tracking",
+          "accessedDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Reasoning under scrutiny",
+      "title": "We may trust deliberation in other people more than we trust our own instincts",
+      "summary": "A new empirical paper finds a robust preference for deliberative reasoners when people judge others tackling complex reasoning tasks, even when accuracy is held constant.",
+      "content": [
+        "The study: Matthieu Raoelison and Wim De Neys published an empirical article online on 14 December 2026 in Judgment and Decision Making. Participants evaluated fictional people who solved reasoning problems through intuition or deliberation, with high, low or unspecified accuracy.",
+        "The result: Deliberative reasoners were evaluated more positively than intuitive reasoners across the accuracy conditions. Even participants with strongly intuitive thinking tendencies showed an overall preference for deliberation in others. The study suggests a gap between how we describe our own thinking and how we judge someone else's reasoning.",
+        "Do not overread it: Participants were rating vignette-described reasoners, not making high-stakes real-world decisions. The result concerns social evaluation of reasoning styles; it does not establish that slow thinking is always more accurate or that intuition is useless.",
+        "Use a two-pass decision check: PASS 1, write your immediate answer in one sentence. PASS 2, list the strongest evidence for it, the strongest counterargument and what new fact would change your mind. If the decision is consequential, delay the final call until the second pass is complete.",
+        "Today's drill: Take one opinion you feel certain about. Explain it as if you had to persuade a fair-minded sceptic, then state the best reason your conclusion could be wrong. The goal is not to distrust every instinct; it is to know when an instinct needs an audit."
+      ],
+      "sources": [
+        {
+          "title": "Intuition for me, deliberation for thee: Even intuitive thinkers prefer deliberation in others on complex reasoning tasks",
+          "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/intuition-for-me-deliberation-for-thee-even-intuitive-thinkers-prefer-deliberation-in-others-on-complex-reasoning-tasks/ED27B62E1805C8533AEC40D37CA4B520",
+          "publishedDate": "2026-12-14",
+          "publisher": "Cambridge University Press · Judgment and Decision Making",
+          "type": "Peer-reviewed empirical article",
+          "accessedDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Training beats the shortcut",
+      "title": "In a new Indian trial, resistance training improved grip strength; extra whey did not add a clear advantage",
+      "summary": "A 12-week randomized trial in Asian Indian adults with prediabetes compared supervised resistance training, training plus whey and standard care.",
+      "content": [
+        "The research: A December 2026 open-label randomized controlled trial in The Journal of Nutritional Physiology assigned 84 Asian Indian adults with prediabetes to resistance exercise (26), resistance exercise plus whey protein (28), or standard care (30). The supervised training groups trained the whole body three times per week for 12 weeks; the whey group took 22.5 g after each session.",
+        "The clearest reported result: Handgrip strength improved significantly in the resistance-training-only group compared with standard care. The abstract reported no additional handgrip benefit from adding whey. An exploratory analysis combining the two exercise groups found improvements in several body-composition and metabolic measures, but that pooled analysis should not be confused with proof that whey caused those changes.",
+        "The practical message is not 'whey does nothing'. This trial tested a specific population, protocol and outcome set. It does reinforce that a consistent, supervised resistance-training programme is an intervention in its own right, not merely a vehicle for a supplement.",
+        "For your next training block, make the controllable basics measurable: schedule sessions you can recover from, record exercises and reps, progress loads or repetitions gradually, and build meals that meet your overall nutrition needs. Supplements can fill a gap; they cannot perform the training.",
+        "Evidence boundary: The trial was open-label, the sample was modest and the results apply most directly to adults with prediabetes in the study. It is not a prescription for every lifter or a reason to change medical care. People with prediabetes should discuss exercise and nutrition changes with their healthcare team."
+      ],
+      "sources": [
+        {
+          "title": "The effect of resistance exercise and protein supplementation compared to standard care: A randomized control trial in Asian Indians with prediabetes",
+          "url": "https://www.sciencedirect.com/science/article/pii/S3050624726000409",
+          "publishedDate": "2026-12",
+          "publisher": "The Journal of Nutritional Physiology · Elsevier",
+          "type": "Open-access randomized controlled trial",
+          "accessedDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "The collaborative agent era",
+      "title": "AI assistants are moving from solo helpers to teams that coordinate",
+      "summary": "Meta announced Muse Network on 21 December, connecting trusted users' personal agents to coordinate plans, share spaces and handle follow-ups.",
+      "content": [
+        "The platform signal: Meta announced Muse Network on 21 December 2026. The company says users can connect their Muse with the Muses of trusted people so agents can compare calendars, relay information, coordinate plans and prepare follow-ups. Shared spaces can also be used collaboratively.",
+        "Why creators should pay attention: A creator workflow rarely consists of one isolated task. Research, scripting, feedback, shoot planning, editing notes and publishing coordination involve multiple people and tools. Agent-to-agent collaboration points toward workflows where assistants coordinate the hand-offs instead of merely generating another draft.",
+        "Keep the human in charge: Meta describes controls for choosing who to connect with, what an agent may share and when approval is required. Those are the right questions to ask of any collaborative agent system. The announcement is a company description of product capabilities, not independent evidence that the feature is reliable, broadly available or suitable for sensitive work.",
+        "Today's creator lab: Map one repeatable workflow in five steps. Mark which steps are routine coordination, which require creative judgement, and which contain private or sensitive information. Delegate only the coordination steps first; keep approval on anything public-facing or consequential.",
+        "A stronger creator stack is not the one with the most agents. It is the one with clear roles, limited permissions, visible hand-offs and a human editor who owns the final result."
+      ],
+      "sources": [
+        {
+          "title": "Muse Network: Connect Your Muses and Get More Done Together",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "publishedDate": "2026-12-21",
+          "publisher": "Meta Newsroom",
+          "type": "Company product announcement",
+          "accessedDate": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
