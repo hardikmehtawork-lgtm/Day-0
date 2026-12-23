@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-23T06:34:50+05:30",
+  "title": "The First Step, the Right Dose & the Real Signal",
+  "summary": "A practical look at character built through repeated action, the reward mechanics behind procrastination, flexible planning for complex problems, diminishing returns in per-session training volume, and creator communication that earns attention before asking for a click.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Character is practised",
+      "title": "You become what your ordinary repetitions rehearse",
+      "summary": "Aristotle's account of virtue is less about declaring values and more about repeatedly practising the actions that express them.",
+      "content": [
+        "The philosophical anchor: In Book II of the Nicomachean Ethics, Aristotle argues that qualities of character are developed through habituation. We become just by doing just actions and temperate by practising temperate actions. This is an ethical framework, not a modern behavioural experiment.",
+        "The useful distinction is between identity as a claim and character as a pattern. Saying that you value patience, courage or discipline is easy. The evidence is what you repeatedly do when the action is inconvenient, unobserved or small.",
+        "Try a one-week character ledger. Choose one quality and define a visible behaviour that expresses it. Patience might mean letting someone finish before replying. Courage might mean asking the question you are avoiding. Reliability might mean closing one small promise before making another.",
+        "At night, record one instance where you practised the quality and one moment where you did not. Do not turn the exercise into self-judgement. Use the gap to design tomorrow's cue and action.",
+        "Today's question: If someone judged your values only from your repeated actions this week, what would they conclude?"
+      ],
+      "sources": [
+        {
+          "title": "Aristotle, Nicomachean Ethics, Book II",
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+          "publishedDate": "c. 350 BCE; W. D. Ross translation",
+          "publisher": "MIT Internet Classics Archive",
+          "type": "Primary philosophical text",
+          "accessedDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Make starting rewarding",
+      "title": "Procrastination is often a reward-timing problem, not a character flaw",
+      "summary": "A December 17 NYU research account describes a mathematical framework in which immediate rewards, task effort and perfectionism interact to shape delay.",
+      "content": [
+        "The research: NYU researchers Pei Yuan Zhang and Wei Ji Ma presented a mathematical account of procrastination in Psychological Review, reported by NYU via Phys.org on 17 December 2026. The framework treats delay as a sequence of daily choices between effortful progress toward a future payoff and a more immediately rewarding alternative.",
+        "The model helps explain why a task can be important yet repeatedly lose to something easier now. It also explains why perfectionism can push in opposite directions: for some people it increases delay because unfinished work feels unrewarding; for others, imagining the finished result can help them begin early.",
+        "Evidence boundary: this is a theoretical and computational framework that brings together patterns from prior studies. It is not proof that every episode of procrastination has the same cause, nor does it mean planning or motivation are irrelevant.",
+        "Practical experiment: shrink the first action until it can be completed in five minutes. Open the document and write three rough bullets; put on training shoes and complete the warm-up; record one imperfect practice take. Pair the start with a small immediate reward, such as checking off the step or taking a short break.",
+        "Track starts, not just finished outcomes, for seven days. If you repeatedly avoid the same task, ask whether the first step is unclear, effortful, emotionally uncomfortable or too far from its reward. Change the friction you can identify rather than labelling yourself lazy."
+      ],
+      "sources": [
+        {
+          "title": "What drives procrastination? New research does the math",
+          "url": "https://phys.org/news/2026-12-procrastination-math.html",
+          "publishedDate": "2026-12-17",
+          "publisher": "Phys.org, reporting research by New York University",
+          "type": "Research report on a Psychological Review theoretical model",
+          "accessedDate": "2026-12-23"
+        },
+        {
+          "title": "The temporal dynamics of work: A normative account of procrastination and its correlates, consequences, and the effects of interventions",
+          "url": "https://doi.org/10.1037/rev0000658",
+          "publishedDate": "2026-12-17",
+          "publisher": "Psychological Review · American Psychological Association",
+          "type": "Peer-reviewed theoretical article",
+          "accessedDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Plan at two levels",
+      "title": "Complex problems need a map before they need turn-by-turn directions",
+      "summary": "A Max Planck-reported study in Science describes how people shift between broad hierarchical planning and detailed flat planning as task complexity changes.",
+      "content": [
+        "The research: In a study reported by the Max Planck Society on 10 December 2026, researchers Tianyuan Teng and Peter Dayan found that participants adapted their planning strategy to task complexity. For more complex problems, people tended to choose a broad intermediate goal first, then work out the details.",
+        "This is hierarchical planning: define the destination, identify the next meaningful subgoal, then solve the local steps. Flat planning considers many details together. It can find an optimal route in simpler situations, but becomes computationally demanding as the problem grows.",
+        "The lesson is not that high-level plans are always better. Hierarchical planning can miss a detail that makes the chosen route impractical. A good plan alternates between altitude: zoom out to choose direction, zoom in to test feasibility, then zoom out again.",
+        "Use a three-layer plan for one complex task today: OUTCOME (what must be true at the end?), MILESTONES (the two or three subgoals that make it possible), NEXT ACTION (the smallest concrete step you can do now).",
+        "Before committing, run a feasibility check: does the first action actually connect to the milestone, and does the milestone connect to the outcome? If not, revise the map before adding more detail."
+      ],
+      "sources": [
+        {
+          "title": "Deciding How to Decide: People switch to big-picture thinking when problems get complex",
+          "url": "https://www.mpg.de/27135848/deciding-how-to-decide",
+          "publishedDate": "2026-12-10",
+          "publisher": "Max Planck Society, reporting research published in Science",
+          "type": "Institutional research report",
+          "accessedDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Volume has diminishing returns",
+      "title": "More sets can help, but the return from each extra set gets smaller",
+      "summary": "A systematic review published December 8 models the relationship between per-session resistance-training volume, strength and hypertrophy.",
+      "content": [
+        "The new review: Remmert and colleagues published a systematic review in Sports Medicine on 8 December 2026 examining the dose-response relationship between the number of resistance-training sets performed in a session and gains in strength and muscle size.",
+        "The authors found positive dose-response relationships for both outcomes, but the best-fit models showed diminishing returns as per-session volume increased. Their estimated points of undetectable outcome superiority were around two direct sets for strength and eleven fractional sets for hypertrophy. These are model-based estimates, not universal caps or a prescription for every muscle group.",
+        "Important caveat: the authors say data at very high per-session volumes are insufficient to determine whether additional sets eventually reduce adaptations. The fractional counting method also assigns indirect sets a value of 0.5, and the authors note that this convention is not empirically derived. Treat the estimates cautiously.",
+        "Practical application: do not keep adding sets simply because a workout feels incomplete. Track working sets by muscle group, performance across sets, technique quality and recovery between sessions. If later sets repeatedly lose reps or execution quality, consider distributing the work across another session rather than cramming it into one.",
+        "For your next block, change one variable at a time and compare performance over several weeks. The goal is productive, recoverable volume, not the largest possible number written in a workout log."
+      ],
+      "sources": [
+        {
+          "title": "Is There Too Much of a Good Thing? Meta-regressions of the Effect of Per-Session Volume on Hypertrophy and Strength: A Systematic Review",
+          "url": "https://link.springer.com/article/10.1007/s40279-026-02590-6",
+          "publishedDate": "2026-12-08",
+          "publisher": "Sports Medicine · Springer Nature",
+          "type": "Peer-reviewed systematic review and meta-regression",
+          "accessedDate": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Earn the click",
+      "title": "A call to action is not the hook. Make the post worth sharing first",
+      "summary": "Recent creator guidance from Instagram and a YouTube culture feature point toward a simple rule: the content should deliver value before it asks for attention or action.",
+      "content": [
+        "The platform signal: In a post reported on 20 December 2026, Instagram head Adam Mosseri said phrases such as 'link in bio', 'sale' and 'algorithm' are not on a secret list of words that automatically reduce reach. He cautioned instead that overly promotional posts may draw weaker audience responses.",
+        "A separate YouTube Culture & Trends feature published on 18 December highlighted creators turning cookie dough into detailed edible art, using visual transformation, process and sensory detail as the centre of short-form storytelling. This is a platform editorial example, not a universal performance study.",
+        "The shared lesson: do not make the viewer sit through a pitch before receiving a reason to care. Show a useful transformation, a surprising detail, a clear demonstration or a satisfying process. Then make the next step natural.",
+        "Creator lab: film a 20-second tutorial with four beats: (1) show the finished result, (2) identify the problem or question, (3) demonstrate one meaningful step, (4) give a concise takeaway. Add a call to action only if it genuinely extends the value.",
+        "Review the post as a stranger would: would you send it to a friend even if there were no product, follow request or link? If not, strengthen the idea before polishing the caption. Track watch time, saves and shares as separate signals rather than treating views as the whole story.",
+        "Evidence boundary: platform statements and editorial showcases offer useful clues, but they do not reveal the full ranking system or guarantee distribution. Test formats against your own audience and compare like with like."
+      ],
+      "sources": [
+        {
+          "title": "Instagram chief says adding 'link in bio' won't impact reach",
+          "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+          "publishedDate": "2026-12-20",
+          "publisher": "Social Media Today, reporting Instagram head Adam Mosseri's public explanation",
+          "type": "Platform-statement reporting",
+          "accessedDate": "2026-12-23"
+        },
+        {
+          "title": "How YouTube creators turn cookie dough into edible art",
+          "url": "https://blog.youtube/feed/",
+          "publishedDate": "2026-12-18",
+          "publisher": "YouTube Insider · Culture & Trends",
+          "type": "Platform culture and creator trend feature",
+          "accessedDate": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}
