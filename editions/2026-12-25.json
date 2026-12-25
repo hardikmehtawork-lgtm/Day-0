@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-25T06:27:25+05:30",
+  "title": "Belonging, Better Questions & Evidence That Travels",
+  "summary": "A Christmas Day field guide to protecting attention, understanding body-image context, asking better questions, choosing exercise that supports sleep, and making creator content trustworthy in an AI-shaped feed.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Choose what deserves attention",
+      "title": "Your time is finite. Spend it deliberately.",
+      "summary": "Seneca's argument about the shortness of life is less about having too little time and more about allowing it to be claimed by everything else.",
+      "content": [
+        "In On the Shortness of Life, Seneca argues that life often feels short because so much of it is surrendered to distraction, status-seeking and postponement. This is a philosophical argument, not a time-management study, but it remains a sharp prompt for examining attention.",
+        "Try an attention inventory today. Divide a blank page into three columns: chosen, required and default. Put yesterday's major activities into the column that best describes why they happened.",
+        "The revealing category is default: the time spent because a notification appeared, a feed kept going, or a task was easier to start than the important one. Do not label every leisure activity waste. Chosen rest can be valuable.",
+        "Make one small reclaim: protect a 25-minute block for something you deliberately value, and decide in advance what will be allowed to interrupt it.",
+        "Question for the day: If your calendar were a record of your priorities rather than your intentions, what would it say?"
+      ],
+      "sources": [
+        {
+          "title": "Seneca, On the Shortness of Life",
+          "url": "https://en.wikisource.org/wiki/Of_the_shortness_of_life",
+          "publishedDate": "1st century CE; public-domain philosophical text",
+          "publisher": "Wikisource",
+          "type": "Primary philosophical text",
+          "accessedDate": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Context shapes body image",
+      "title": "Body image is not just a mirror problem",
+      "summary": "A longitudinal study published 24 December examines body-image discrepancy, happiness and sports participation among Korean women in their twenties. It reports associations, not a universal causal rule.",
+      "content": [
+        "A new paper in Frontiers in Psychology, published 24 December 2026, examines associations between body-image discrepancy, happiness and leisure-time sports participation among Korean women in their twenties, including differences by religious affiliation.",
+        "The useful point is not that exercise automatically fixes body image. The study asks how perceived distance between one's actual and ideal body relates to happiness and participation in sport over time. Those relationships sit inside social and cultural contexts.",
+        "Evidence boundary: this is a population-specific longitudinal observational study. It cannot establish that changing sports participation will cause a change in happiness, and its findings should not be generalised to all genders, ages or cultures.",
+        "Practical reflection: after a workout, record one performance or function signal (reps, control, energy, mobility or consistency) alongside appearance-related thoughts. The goal is not to ban appearance goals, but to stop appearance becoming the only scorecard.",
+        "If fitness content reliably leaves you feeling worse about your body, audit the accounts you consume and the comparisons they invite. Curate toward useful instruction, realistic progress and diverse examples."
+      ],
+      "sources": [
+        {
+          "title": "Body image discrepancy, happiness, and leisure-time sports participation among Korean women in their twenties: longitudinal associations by religious affiliation",
+          "url": "https://doi.org/10.3389/fpsyg.2026.2008659",
+          "publishedDate": "2026-12-24",
+          "publisher": "Frontiers in Psychology",
+          "type": "Peer-reviewed original research; longitudinal associations",
+          "accessedDate": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Ask what would change your mind",
+      "title": "A strong opinion needs an exit condition",
+      "summary": "Turn certainty into a testable forecast by specifying what evidence would make you revise your view.",
+      "content": [
+        "A useful intellectual habit is to attach an exit condition to a confident belief. Instead of writing only what you think will happen, write what observable result would count against your prediction.",
+        "Use a compact forecast card: claim, probability, deadline, evidence to watch and what would make you update. 'This will happen' becomes 'I assign it a 70% chance by 31 March, provided these conditions hold.'",
+        "Why probabilities help: they force you to distinguish confidence from certainty and make it possible to compare predictions with outcomes later. A 70% forecast should fail sometimes; if it never does, you may be underestimating uncertainty.",
+        "Do not confuse calibration with being right about every single event. It is a pattern measured across many forecasts. One lucky prediction proves very little.",
+        "Today's drill: write one low-stakes prediction about a public event or personal project, assign a probability, and set a date to score it. Keep the original forecast unchanged when you review it."
+      ],
+      "sources": [
+        {
+          "title": "Superforecasting: The Art and Science of Prediction",
+          "url": "https://www.penguinrandomhouse.com/books/310945/superforecasting-by-philip-e-tetlock-and-dan-gardner/",
+          "publishedDate": "2015",
+          "publisher": "Penguin Random House",
+          "type": "Research-informed synthesis on probabilistic forecasting",
+          "accessedDate": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Exercise and sleep",
+      "title": "For sleep, the best workout may be the one you can repeat",
+      "summary": "A 2026 systematic review of 23 randomised trials suggests several exercise modes may improve sleep quality in middle-aged and older adults with sleep disorders. Certainty is low to moderate.",
+      "content": [
+        "A systematic review in the Journal of Exercise Science & Fitness, published 1 October 2026, pooled 23 randomised controlled trials involving 1,478 middle-aged and older adults with sleep disorders.",
+        "The pooled analyses found improvements in Pittsburgh Sleep Quality Index and Insomnia Severity Index scores with exercise, while daytime sleepiness measured by the Epworth Sleepiness Scale did not significantly change. Aerobic, mind-body and combined exercise may improve subjective sleep quality.",
+        "The authors estimated a nonlinear dose-response pattern, with the largest predicted effect near 539 MET-minutes per week within the observed range. Treat this as a model estimate from the included studies, not a universal prescription or a target every person must hit.",
+        "Evidence boundary: the review rates certainty as low to moderate, and network comparisons between exercise types are partly indirect. Participants were middle-aged and older adults with sleep disorders, so this does not establish the same effect in every population.",
+        "Practical takeaway: build a sustainable weekly mix around ability and preference. Walking, cycling, yoga or a combination may be reasonable options. Track sleep quality and daytime function over several weeks rather than judging a programme after one night."
+      ],
+      "sources": [
+        {
+          "title": "Comparative effects of exercise modalities on sleep quality in middle-aged and older adults with sleep disorders: a systematic review with pairwise, network, and dose-response meta-analyses",
+          "url": "https://doi.org/10.1016/j.jesf.2026.200526",
+          "publishedDate": "2026-10-01",
+          "publisher": "Journal of Exercise Science & Fitness",
+          "type": "Systematic review and meta-analysis of 23 RCTs; low-to-moderate certainty",
+          "accessedDate": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Trust is part of the format",
+      "title": "Make the real thing unmistakably yours",
+      "summary": "YouTube's 2026 creator announcements combine AI-assisted production, Shorts series and audience testing. Use the tools to improve craft, not to blur what is real.",
+      "content": [
+        "YouTube's Made On YouTube 2026 announcements describe conversational editing for Shorts and YouTube Create, video A/B testing with up to three cuts, and Shorts organised into seasons and episodes.",
+        "These are platform announcements and rollout plans, not a guarantee that every feature is available to every creator in every country. Check the current Studio or app interface before building a workflow around a feature.",
+        "A practical experiment: record one 30-second lesson in three openings. Version A starts with the mistake, B starts with the visible result, and C starts with a question. Keep the teaching body identical so the opening is the main variable.",
+        "If you use generated or materially altered realistic imagery, disclose it where the platform requires. YouTube's creator-protection announcements also highlight likeness detection as a way to help creators identify misuse of their face or voice.",
+        "Measure more than the first spike: compare retention, saves, useful comments and whether viewers continue to another episode. A trustworthy creator gives people a clear reason to believe the demonstration and a useful reason to return."
+      ],
+      "sources": [
+        {
+          "title": "Innovation for the YouTube Era: What's new for viewers and creators",
+          "url": "https://blog.youtube/news-and-events/innovation-youtube-era-made-on-viewers-creators/",
+          "publishedDate": "2026-09-23",
+          "publisher": "YouTube Insider",
+          "type": "Official platform product announcement; feature availability varies",
+          "accessedDate": "2026-12-25"
+        },
+        {
+          "title": "Made On YouTube 2026",
+          "url": "https://blog.youtube/madeonyoutube/",
+          "publishedDate": "2026-09-23",
+          "publisher": "YouTube",
+          "type": "Official event and feature overview",
+          "accessedDate": "2026-12-25"
+        }
+      ]
+    }
+  ]
+}
