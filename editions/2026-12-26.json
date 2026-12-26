@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-26T06:25:10+05:30",
+  "title": "Better Signals, Safer Tools & Training That Fits",
+  "summary": "A practical edition on separating impressions from evidence, reading the new professional caution around mental-health chatbots, calibrating forecasts, evaluating emerging exercise-personalisation tools, and turning creator trend forecasts into useful recurring stories.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Separate impression from judgement",
+      "title": "The event is not the story you attach to it",
+      "summary": "Stoic practice begins by noticing the gap between what happened and the interpretation that arrived immediately afterwards.",
+      "content": [
+        "Epictetus' practical distinction is simple: an impression appears, but assent is something you can examine. A delayed reply, a missed target or a critical comment is an event; 'they disrespect me', 'I am failing' or 'this always happens' is an interpretation layered on top.",
+        "This is not an instruction to suppress emotion or pretend that every situation is harmless. It is a way to create a small pause before turning an initial story into a settled conclusion.",
+        "Try the three-line check today: (1) What would a camera have recorded? (2) What meaning did I add? (3) What other explanation also fits the facts?",
+        "Then choose one response that remains sensible across more than one plausible explanation. Ask for clarification, gather missing information or wait until the emotional temperature drops.",
+        "The skill is not positive thinking. It is refusing to mistake the first interpretation for the only interpretation."
+      ],
+      "sources": [
+        {
+          "title": "Epictetus, Enchiridion, section 1",
+          "url": "https://en.wikisource.org/wiki/Enchiridion_(Epictetus)",
+          "publishedDate": "Ancient primary philosophical text",
+          "publisher": "Wikisource",
+          "type": "Primary philosophical source",
+          "accessedDate": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Use digital tools with boundaries",
+      "title": "Psychologists are adopting AI at work, but not recommending chatbots for care",
+      "summary": "The American Psychological Association's 2026 practitioner survey shows a sharp distinction between administrative use of AI and recommending AI chatbots to patients.",
+      "content": [
+        "In a survey of 1,083 licensed US psychologists conducted in September 2026, the American Psychological Association reported that 43% used AI at least monthly in their work. Common uses included writing assistance and summarising articles or data.",
+        "Yet only 4% said they had recommended AI-powered chatbots to clients in the previous 12 months. The survey records professional attitudes and reported practice; it is not a clinical trial proving that every chatbot is unsafe or that every wellness app is effective.",
+        "The practical distinction is between using software to assist a professional with bounded tasks and treating a general-purpose chatbot as a substitute for clinical judgement, a therapeutic relationship or a validated intervention.",
+        "For everyday use, keep sensitive personal or health details out of general-purpose tools unless the service's privacy and data-handling terms are appropriate. Treat confident-sounding mental-health advice as a prompt to verify, not as a diagnosis.",
+        "If a problem is persistent, worsening or affecting daily functioning, use a qualified mental-health professional rather than escalating a chatbot conversation."
+      ],
+      "sources": [
+        {
+          "title": "Licensed psychologists embrace technology in mental health care, remain wary of AI chatbots",
+          "url": "https://www.apa.org/news/press/releases/2026/12/psychologists-wary-chatbots",
+          "publishedDate": "2026-12-16",
+          "publisher": "American Psychological Association",
+          "type": "Professional survey and press release; 1,083 licensed psychologists",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "title": "Balancing innovation and caution in psychological care: 2026 Licensed Practitioner Pulse Survey",
+          "url": "https://www.apa.org/pubs/reports/practitioner/2026",
+          "publishedDate": "2026-12-16",
+          "publisher": "American Psychological Association",
+          "type": "Survey report",
+          "accessedDate": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Calibrate, do not merely predict",
+      "title": "A probability is a promise to keep score",
+      "summary": "A 2026 PNAS analysis of roughly one million resolved collective forecasts shows why probabilities are more useful when evaluated across many outcomes rather than one dramatic hit or miss.",
+      "content": [
+        "A peer-reviewed study in Proceedings of the National Academy of Sciences analysed approximately one million resolved contracts and questions across four collective forecasting platforms, twelve domains and time horizons from hours to years.",
+        "In aggregate, forecasts assigned probability p% occurred at approximately p% of the time. The authors also found systematic over- and under-estimation in some consequential areas. This is evidence about groups of forecasts, not proof that a platform can reliably settle any single question.",
+        "Use the same discipline on your own predictions. Write the claim, assign a probability, set a resolution date and specify what evidence would move the estimate.",
+        "Keep a small log of forecasts that actually resolve. Group them into probability bands: 50–59%, 60–69%, 70–79% and so on. Over time, compare the share that happened with the probabilities you assigned.",
+        "Do not judge a 90% forecast as foolish just because the 10% outcome occurred once. Calibration is visible across a collection of resolved predictions, not from one memorable result."
+      ],
+      "sources": [
+        {
+          "title": "Calibration, accuracy, and domain variation across one million collective forecasts from prediction platforms",
+          "url": "https://doi.org/10.1073/pnas.2615627123",
+          "publishedDate": "2026-10-27",
+          "publisher": "Proceedings of the National Academy of Sciences",
+          "type": "Peer-reviewed research; approximately one million resolved forecasts",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "title": "PubMed record for the PNAS study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42896054/",
+          "publishedDate": "2026-10-27",
+          "publisher": "National Library of Medicine",
+          "type": "Bibliographic and abstract record",
+          "accessedDate": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Personalisation is not proof",
+      "title": "Exercise plans may soon adapt to preferences, but validate the safety rules first",
+      "summary": "A December research release describes an exercise-personality framework that organises sessions around preferences after eligibility and symptom screening. It is a prototype, not proof of better outcomes.",
+      "content": [
+        "A research release dated 15 December describes an Exercise Personality framework developed by researchers from the National University of Singapore, Tsinghua University and collaborating institutions. It uses a structured exercise knowledge base and a WeChat mini-program to arrange sessions around user preferences.",
+        "The reported knowledge base retained 90 movements from a larger set of records. The system applies eligibility and symptom-related rules before using preference profiles to organise a session. The authors describe development outputs, not a demonstrated improvement in adherence, strength or clinical outcomes.",
+        "The preference questionnaire and its ten provisional profiles still require formal psychometric validation. The release also says the tool is not a rehabilitation or disease-treatment system, and that pain, injury or significant symptoms require appropriate professional guidance.",
+        "Practical coaching lesson: personalisation should happen after suitability checks, not instead of them. A plan can feel tailored and still be inappropriate if it ignores experience, equipment, symptoms or recovery.",
+        "For your next session, record four inputs before selecting exercises: goal, available time, equipment and current readiness. Choose movements that fit those constraints, then progress only when technique and recovery support it."
+      ],
+      "sources": [
+        {
+          "title": "Researchers Develop Exercise Personality Framework for Personalized Training",
+          "url": "https://www.miragenews.com/researchers-develop-exercise-personality-1794002/",
+          "publishedDate": "2026-12-15",
+          "publisher": "International Society for Health Data Science release carried by Mirage News",
+          "type": "Research release describing a prototype; outcomes not yet validated",
+          "accessedDate": "2026-12-26"
+        },
+        {
+          "title": "Exercise Personality framework data and implementation materials",
+          "url": "https://zenodo.org/records/21404355",
+          "publishedDate": "2026",
+          "publisher": "Zenodo",
+          "type": "Research data and implementation materials",
+          "accessedDate": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Turn discovery into a series",
+      "title": "A recurring story gives a viewer a reason to return",
+      "summary": "TikTok's 10 December 2026 Next 2027 forecast puts discovery, creator backstories and familiar references at the centre of its view of audience attention. Treat it as a platform forecast, not a universal law.",
+      "content": [
+        "TikTok published its Next 2027 forecast on 10 December under the theme 'Discovery Sets the Direction'. One of its attention signals is that a creator's backstory, recurring character or familiar reference can turn a single post into a story people want to follow.",
+        "This is a platform-authored trend forecast for marketers, not independent proof that every series will outperform standalone posts. Its value is as a hypothesis to test with your own audience and analytics.",
+        "Build a three-episode micro-series around one useful question. Episode one identifies a common mistake; episode two demonstrates a correction; episode three shows how to measure progress or decide what to try next.",
+        "Give each instalment a recognisable visual cue and a clear standalone payoff. A viewer who discovers episode two should still understand it, while a returning viewer should recognise the larger thread.",
+        "Measure more than views: compare saves, shares, meaningful comments, profile visits and returning-viewer signals where available. Keep the format only if it helps people learn or participate, not merely because a trend report recommends it."
+      ],
+      "sources": [
+        {
+          "title": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next",
+          "url": "https://newsroom.tiktok.com/tiktok-next-2027-ca?lang=en-CA",
+          "publishedDate": "2026-12-10",
+          "publisher": "TikTok Newsroom",
+          "type": "Platform trend forecast; treat as an emerging industry signal",
+          "accessedDate": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}
