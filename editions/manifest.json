@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-25",
+  "latestDate": "2026-12-26",
   "dates": [
     {
       "date": "2026-12-13",
@@ -72,8 +72,15 @@
       "label": "Belonging & better questions",
       "summary": "Seneca on deliberate attention, a new longitudinal body-image study, probabilistic forecasts with exit conditions, exercise and sleep evidence, and trustworthy AI-era creator craft.",
       "file": "2026-12-25.json"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Better Signals, Safer Tools & Training That Fits",
+      "label": "Better signals & safer tools",
+      "summary": "Stoic judgement, professional caution around mental-health chatbots, calibrated collective forecasts, an emerging exercise-personalisation framework, and creator series built around discovery.",
+      "file": "2026-12-26.json"
     }
   ],
-  "updatedAt": "2026-12-25T06:27:25+05:30",
+  "updatedAt": "2026-12-26T06:25:10+05:30",
   "archiveNote": "All recoverable published versions from repository history remain retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition. No edition files for 2026-12-19 through 2026-12-21 were present in the inspected repository or recent Git history, so those dates are not represented as available editions."
 }
