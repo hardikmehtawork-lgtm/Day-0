@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-27T06:27:12+05:30",
+  "title": "How We Decide, How We Plan & What Exercise Can Change",
+  "summary": "A research-led edition on the philosophy of evidence accumulation, the psychology of deliberation, hierarchical planning for complex problems, a randomised exercise trial in atrial fibrillation, and YouTube's India-specific multi-format creator ecosystem.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Evidence before certainty",
+      "title": "A decision is more than a gut feeling",
+      "summary": "A new philosophical account connects decision science with the way the brain accumulates evidence.",
+      "content": [
+        "A December 14 article in Philosophy Compass argues that neuroscience is becoming an important part of decision science. One influential modelling idea treats a choice as evidence accumulating until it reaches a threshold for action.",
+        "The philosophical point is not that every human decision can be reduced to a single brain equation. The author argues for integrative pluralism: different levels of explanation, from neural processes to beliefs, goals and social context, can each reveal something real about deciding.",
+        "Use this as a thinking check rather than a brain hack. Before a consequential choice, write down the evidence you have, the threshold that would make you act, and the values that determine which outcome matters.",
+        "A useful question: am I waiting for more evidence because it could change my decision, or because I am uncomfortable committing?"
+      ],
+      "sources": [
+        {
+          "title": "Decision-Making · Philosophy Compass",
+          "url": "https://doi.org/10.1111/phc3.70148",
+          "publishedDate": "2026-12-14",
+          "publisher": "Wiley",
+          "type": "Peer-reviewed conceptual article",
+          "accessedDate": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "How we judge reasoning",
+      "title": "We may trust deliberation more in other people",
+      "summary": "A December study finds a preference for deliberate reasoning when judging someone else's complex decisions, even among people who identify as intuitive thinkers.",
+      "content": [
+        "A study published online by Judgment and Decision Making on December 14 examined how people evaluate reasoners who use intuition or deliberation. When accuracy was held constant, participants tended to prefer deliberation in others on complex reasoning tasks.",
+        "The intriguing tension is that people can value their own intuitive style while expecting visible careful thought from someone else. This is a judgement about how reasoning is presented and evaluated, not proof that intuition is always wrong or that slow thinking always wins.",
+        "Practical experiment: when explaining a difficult decision, show the two or three checks you performed, the strongest counterargument you considered, and what evidence would change your mind. Make the reasoning inspectable rather than merely announcing confidence.",
+        "For everyday low-stakes choices, intuition can be efficient. Reserve the extra scrutiny for decisions where complexity, irreversibility or consequences justify the cost."
+      ],
+      "sources": [
+        {
+          "title": "Intuition for me, deliberation for thee: Even intuitive thinkers prefer deliberation in others on complex reasoning tasks",
+          "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/intuition-for-me-deliberation-for-thee-even-intuitive-thinkers-prefer-deliberation-in-others-on-complex-reasoning-tasks/ED27B62E1805C8533AEC40D37CA4B520",
+          "publishedDate": "2026-12-14",
+          "publisher": "Judgment and Decision Making / Cambridge University Press",
+          "type": "Peer-reviewed empirical article",
+          "accessedDate": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Plan at the right level",
+      "title": "Complex problems need a hierarchy, not a longer to-do list",
+      "summary": "Max Planck researchers describe how people shift between big-picture and detailed planning as task complexity changes.",
+      "content": [
+        "A December 10 report from the Max Planck Society describes research on hierarchical planning. People used broader, higher-level plans for complex tasks, then worked through smaller subtasks rather than trying to specify every detail at once.",
+        "This is a useful model for projects with dependencies. Start with the destination and major milestones; only then decide the next concrete action. Revisit the high-level plan when a local choice creates a downstream constraint.",
+        "Try the three-layer map: (1) outcome: what must be true at the end? (2) milestones: what major states must be reached? (3) next action: what can be done now with the information available?",
+        "Do not confuse hierarchy with rigid planning. A good plan preserves the destination while allowing the route to change when new information arrives."
+      ],
+      "sources": [
+        {
+          "title": "Deciding How to Decide",
+          "url": "https://www.mpg.de/27135848/deciding-how-to-decide?c=152075",
+          "publishedDate": "2026-12-10",
+          "publisher": "Max Planck Society",
+          "type": "Research institution report",
+          "accessedDate": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Exercise as clinical support",
+      "title": "A year-long exercise programme reduced atrial-fibrillation burden",
+      "summary": "A randomised trial in 295 patients found less time in atrial fibrillation with structured exercise, but did not find a significant between-group improvement in reported quality of life.",
+      "content": [
+        "The NEXAF randomised controlled trial, published in The BMJ in 2026, assigned 295 patients with non-permanent atrial fibrillation to a 12-month exercise intervention or usual care. The programme combined early supervised sessions with longer-term home exercise supported by digital monitoring.",
+        "At 12 months, the exercise group spent a mean 3.9% of monitored time in atrial fibrillation versus 7.1% in the usual-care group, a 45% relative reduction in arrhythmia burden. Peak oxygen uptake improved, but the groups did not differ significantly on the overall patient-reported quality-of-life score.",
+        "Interpretation matters: this was a structured programme in a defined patient population, not a reason for someone with a heart-rhythm condition to start unsupervised high-intensity training. Exercise planning for a diagnosed condition belongs with the treating clinical team.",
+        "General training lesson: a sustained, monitored programme can matter more than a dramatic one-off session. Consistency, suitability and follow-up are part of the intervention."
+      ],
+      "sources": [
+        {
+          "title": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial",
+          "url": "https://www.bmj.com/content/395/bmj-2026-091648",
+          "publishedDate": "2026-12-25",
+          "publisher": "The BMJ",
+          "type": "Randomised controlled trial",
+          "accessedDate": "2026-12-27"
+        },
+        {
+          "title": "Tailored exercise programme shown to reduce atrial fibrillation burden",
+          "url": "https://www.escardio.org/news/press/press-releases/tailored-exercise-programme-shown-to-reduce-atrial-fibrillation-burden/",
+          "publishedDate": "2026-08-30",
+          "publisher": "European Society of Cardiology",
+          "type": "Conference trial summary",
+          "accessedDate": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Design for multiple screens",
+      "title": "In India, one idea can travel from Shorts to the television",
+      "summary": "YouTube's December Brandcast highlights the scale of connected-TV and Shorts audiences in India, reinforcing the value of multi-format storytelling.",
+      "content": [
+        "In its December 10 Brandcast announcement, YouTube said it reaches over 120 million adults on connected TV and over 700 million monthly logged-in viewers on Shorts in India. These are platform-reported audience figures, not independent measures of creator success.",
+        "The strategic implication is to build one clear idea that can work at different viewing distances and attention spans: a short vertical discovery clip, a fuller explanation, and a clean visual demonstration that remains legible on a television screen.",
+        "Creator lab: take one useful lesson and produce three cuts. First, a 20-second hook with one visible result. Second, a 60- to 90-second explanation with context. Third, a longer demonstration with readable labels and uncluttered framing.",
+        "Use YouTube Studio's official creator updates to inspect available research and insights tools, but judge the experiment by returning viewers, meaningful watch behaviour and audience questions, not views alone. Feature availability can vary by account and region."
+      ],
+      "sources": [
+        {
+          "title": "Brandcast 2026: Welcome to the New Era of YouTube",
+          "url": "https://blog.google/intl/en-in/products/platforms/brandcast-2026-welcome-to-the-new-era-of-youtube/",
+          "publishedDate": "2026-12-10",
+          "publisher": "Google India / YouTube",
+          "type": "Official platform announcement",
+          "accessedDate": "2026-12-27"
+        },
+        {
+          "title": "GIFs in Comments, Ask Studio & Insights Updates, Levels in Live Streams & more · Creator Roundup",
+          "url": "https://www.youtube.com/watch?v=x8SiNtOEunc",
+          "publishedDate": "2026-12-11",
+          "publisher": "YouTube Creators",
+          "type": "Official creator product update",
+          "accessedDate": "2026-12-27"
+        },
+        {
+          "title": "YouTube Studio Updates: Ask Studio on Mobile, Research and Revamped Insights",
+          "url": "https://support.google.com/youtube/blog/476500653/youtube-studio-updates-ask-studio-on-mobile-research-and-revamped-insights",
+          "publishedDate": "2026-11-13",
+          "publisher": "YouTube Help / TeamYouTube",
+          "type": "Official product announcement",
+          "accessedDate": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
