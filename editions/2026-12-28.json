@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-28T06:29:01+05:30",
+  "title": "Small Cues, Better Habits & the Work Behind Influence",
+  "summary": "A practical edition on Stoic attention, the daily mechanics of bedtime procrastination, habit formation measured across semesters, a newly published postpartum exercise trial, and the changing economics of India's creator economy.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Choose what deserves attention",
+      "title": "Attention is a moral choice, not just a productivity trick",
+      "summary": "A Stoic exercise in deciding what deserves your time before the day decides for you.",
+      "content": [
+        "Stoic philosophy treats attention as part of practical judgement: notice what is within your control, examine the impression in front of you, then choose a response that fits your values. This is not a claim that external events do not matter; it is a discipline for separating the event from the judgement you add to it.",
+        "Try an attention audit today. At three points in the day, write down what pulled your attention, whether it served an important aim, and what you would deliberately choose next time.",
+        "The useful question is not simply “Was I busy?” It is “Did I give my attention to something I would still endorse tomorrow?”"
+      ],
+      "sources": [
+        {
+          "title": "Stoicism · Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/stoicism/",
+          "publishedDate": "2024-02-22",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "type": "Authoritative philosophical reference",
+          "accessedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "Why bedtime slips",
+      "title": "Bedtime procrastination changes from day to day",
+      "summary": "A December 2026 daily-diary paper treats bedtime delay as a mix of stable self-regulation and changing daily temptations.",
+      "content": [
+        "A paper indexed by PubMed in December 2026 uses a daily-diary approach to examine bedtime procrastination. Its theoretical framing separates relatively stable differences in self-regulation from day-to-day changes in competing activities and situational pull.",
+        "That distinction matters: a person may manage bedtime well on a calm day and struggle when unfinished work, stimulating media or emotional strain make staying up feel rewarding. A single label such as “poor discipline” misses the context.",
+        "Practical experiment for seven nights: set a consistent wind-down cue, write tomorrow’s first task before the cue, and move one high-friction distraction out of reach. Record bedtime and the main reason for delay. Treat this as a personal observation, not a clinical diagnosis."
+      ],
+      "sources": [
+        {
+          "title": "Understanding daily bedtime procrastination using generalized linear mixed model trees: A daily diary approach",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43096691/",
+          "publishedDate": "2026-12",
+          "publisher": "Applied Psychology: Health and Well-Being / PubMed",
+          "type": "Peer-reviewed journal article",
+          "accessedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Build the cue, not just the intention",
+      "title": "Habit formation is a daily process, not a motivation speech",
+      "summary": "A longitudinal study tracked students' intentions, actions and felt automaticity across five semesters.",
+      "content": [
+        "A December 2026 article in Educational Psychology Review reports daily data from 175 students across five semesters: 9,416 reports tracked intended behaviours, whether the behaviour happened, and how automatic it felt. Participants completed their selected behaviour on 76.1% of intended days.",
+        "The useful distinction is between doing a behaviour and having it become automatic. Repetition in a stable context can make the next action easier to initiate, but the study does not establish one universal number of days required to form a habit.",
+        "Apply the cue-action-receipt method: attach one small action to a reliable existing cue, make the action easy enough to repeat, and record completion without turning a missed day into a reason to quit. Review after two weeks and adjust the cue if follow-through is inconsistent."
+      ],
+      "sources": [
+        {
+          "title": "From Intention to Automaticity: Daily Evidence of Habit Formation in Students' Everyday Lives",
+          "url": "https://eric.ed.gov/?ff1=dtySince_2021&id=EJ1524254&pg=16&pr=on&q=student+behavior",
+          "publishedDate": "2026-12",
+          "publisher": "Educational Psychology Review / ERIC",
+          "type": "Longitudinal peer-reviewed research record",
+          "accessedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Evidence in the right population",
+      "title": "Postpartum exercise trial reports sleep and mood benefits",
+      "summary": "A randomised clinical comparison published online on 24 December studied aerobic exercise versus connective-tissue massage in postpartum women.",
+      "content": [
+        "A randomised clinical study published online on 24 December 2026 compared eight weeks of aerobic exercise training with connective-tissue massage in postpartum women. Sessions were delivered three days per week. The study assessed postpartum sleep quality, depressive symptoms and mother-infant bonding.",
+        "The reported results favoured aerobic exercise for sleep-quality and depressive-symptom scores, while mother-infant bonding did not differ between groups. This is a specific postpartum population and a comparison with one active intervention, not proof that the same programme suits everyone or replaces clinical care.",
+        "Training takeaway: exercise research should be read with the population, comparator, duration and measured outcomes in view. Postpartum activity should be individualised with appropriate medical guidance, especially when recovery, symptoms or complications affect readiness."
+      ],
+      "sources": [
+        {
+          "title": "Effects of aerobic exercise training versus connective tissue massage in postpartum women: A randomized clinical study",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/03630242.2026.2782680",
+          "publishedDate": "2026-12-24",
+          "publisher": "Taylor & Francis · Health Care for Women International",
+          "type": "Randomised clinical study",
+          "accessedDate": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Trust beats follower count",
+      "title": "India's creator economy is growing, but paid work is uneven",
+      "summary": "An ISB and Hashfame structural analysis shows a larger creator base alongside a sharp participation gap in brand campaigns.",
+      "content": [
+        "The Indian School of Business's SRITNE centre and Hashfame published a 2026 structural analysis of India's creator economy. It reports 4.12 million creators in 2025, up from 0.96 million in 2020, with non-metro creators accounting for 66% of the creator base.",
+        "The report also highlights the difference between participation and monetisation: a larger creator population does not mean paid campaigns are distributed evenly. This is a stronger strategic signal than treating follower growth as a business model.",
+        "Creator lab: define one audience problem you can solve repeatedly, publish a useful series around it, and build a direct relationship channel such as a newsletter or community. Track saves, meaningful replies and repeat viewers alongside reach. These are learning signals, not guaranteed income."
+      ],
+      "sources": [
+        {
+          "title": "India's Creator Economy: From Participation to Productivity · SRITNE x Hashfame",
+          "url": "https://prodcd.isb.edu/media/ykmjlwaj/india_creator_economy_interactive_report.html",
+          "publishedDate": "2026",
+          "publisher": "Indian School of Business · SRITNE and Hashfame",
+          "type": "Industry structural analysis",
+          "accessedDate": "2026-12-28"
+        },
+        {
+          "title": "January's resolution rush opens new revenue streams for digital creators",
+          "url": "https://economictimes.indiatimes.com/news/india/januarys-resolution-rush-opens-new-revenue-streams-for-digital-creators/articleshow/137069341.cms",
+          "publishedDate": "2026-12-26",
+          "publisher": "The Economic Times",
+          "type": "Reported industry coverage",
+          "accessedDate": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
