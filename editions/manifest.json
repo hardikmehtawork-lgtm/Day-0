@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-27",
+  "latestDate": "2026-12-28",
   "dates": [
     {
       "date": "2026-12-13",
@@ -86,8 +86,15 @@
       "label": "Decision, planning & exercise",
       "summary": "A philosophy of evidence accumulation, the psychology of deliberation, hierarchical planning, a randomised exercise trial in atrial fibrillation, and YouTube's multi-format creator ecosystem.",
       "file": "2026-12-27.json"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Small Cues, Better Habits & the Work Behind Influence",
+      "label": "Cues, habits & influence",
+      "summary": "Stoic attention, daily bedtime procrastination, longitudinal habit-formation evidence, a postpartum exercise trial, and the uneven monetisation of India's growing creator economy.",
+      "file": "2026-12-28.json"
     }
   ],
-  "updatedAt": "2026-12-27T06:27:12+05:30",
+  "updatedAt": "2026-12-28T06:29:01+05:30",
   "archiveNote": "All recoverable published versions from repository history remain retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition. No edition files for 2026-12-19 through 2026-12-21 were present in the inspected repository or recent Git history, so those dates are not represented as available editions."
 }
