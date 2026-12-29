@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Kolkata",
+  "publishedAt": "2026-12-29T06:33:00+05:30",
+  "title": "Question Better, Learn Before You Delegate & Protect the Athlete",
+  "summary": "A practical edition on Socratic examination, two fresh AI-and-learning experiments, the evidence linking sport-specific body pressure with eating pathology, and YouTube's evolving creator testing toolkit.",
+  "sections": [
+    {
+      "id": "mind",
+      "name": "Mind & Philosophy",
+      "tag": "Examine the assumption",
+      "title": "The quality of a question sets the quality of a belief",
+      "summary": "The Socratic habit is not to win an argument. It is to test whether the belief survives careful questions.",
+      "content": [
+        "Socratic examination begins by asking what a claim means, what reasons support it, and whether those reasons lead consistently to the conclusion. The point is not endless doubt; it is to replace borrowed certainty with a view you can explain and revise.",
+        "Try a three-question check today: What exactly am I claiming? What observation would count against it? Am I applying the same standard to evidence that supports and challenges my view?",
+        "Use the method on one ordinary assumption, not on a person. A good question opens the reasoning; it does not disguise an accusation."
+      ],
+      "sources": [
+        {
+          "title": "The Socratic Method · Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/socrates/",
+          "publishedDate": "2023-09-28",
+          "publisher": "Stanford Encyclopedia of Philosophy",
+          "type": "Authoritative philosophical reference",
+          "accessedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychology",
+      "tag": "AI as a thinking partner",
+      "title": "AI that challenges you may train a different habit than AI that simply answers",
+      "summary": "A 28 December randomised workshop study compared a generative assistant with a Socratic-style AI interlocutor.",
+      "content": [
+        "A randomised trial published in Frontiers in Psychology on 28 December assigned 71 undergraduate arts and design students to a two-week illustration workshop. One group used a generative assistant; the other used an AI configured to ask probing questions, challenge assumptions and request justifications.",
+        "The critical-interlocutor group scored higher on the study's overall critical-thinking disposition measure after baseline adjustment (adjusted difference 3.53 points; 95% CI 1.58 to 5.49). Differences were concentrated in open-mindedness and confidence in critical thinking. The study did not find improvements in every dimension, and it measured disposition rather than demonstrated reasoning skill or long-term transfer.",
+        "Practical experiment: before asking an AI for a solution, ask it to identify assumptions, offer the strongest counterargument and name evidence that would change the conclusion. Then write your own judgement before reading its response. Treat this as a learning technique to test, not a proven universal intervention."
+      ],
+      "sources": [
+        {
+          "title": "From generative assistant to critical interlocutor: a randomized controlled trial",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1926078/full",
+          "publishedDate": "2026-12-28",
+          "publisher": "Frontiers in Psychology",
+          "type": "Randomised controlled workshop study; n=71",
+          "accessedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Intellectual Edge",
+      "tag": "Measure learning, not assisted output",
+      "title": "The answer you produce with AI is not the same as what you can do without it",
+      "summary": "A five-wave study of 330 music students compared immediate AI access with a self-first sequence followed by AI.",
+      "content": [
+        "A study published on 28 December compared three learning conditions among 330 higher-education music students: no AI, AI available from the start, and a Self-First+AI sequence. In the latter, learners attempted the task independently for 10 minutes, saved their initial answer, then had AI available for the remaining 20 minutes.",
+        "Both AI-supported groups scored higher while working on the training task than the no-AI group. But the Self-First+AI group performed better on subsequent unaided near-transfer tasks than the immediate-access group across three waves, with a smaller advantage also reported at delayed transfer among participants who completed it.",
+        "Important limits: the comparison tests bundles of conditions, not the isolated effect of a 10-minute first attempt. The setting was music-theory learning at one university, and the authors note missing implementation records and limits in task-form validation. Do not generalise the size of the effect to every subject.",
+        "Use a self-first workflow: attempt, record your reasoning, consult AI for critique, revise, then close the tool and solve a fresh similar problem unaided. The final step checks whether learning travelled beyond the assisted answer."
+      ],
+      "sources": [
+        {
+          "title": "Self-first plus AI vs. immediate AI access in music-theory learning: unaided near transfer in a five-wave study",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2030624/full",
+          "publishedDate": "2026-12-28",
+          "publisher": "Frontiers in Psychology",
+          "type": "Five-wave three-arm study; 330 students, 276 with delayed-transfer data",
+          "accessedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness Intelligence",
+      "tag": "Performance without body pressure",
+      "title": "A sport's body ideals can become a health risk",
+      "summary": "A new systematic review found an association between sport-specific weight and shape pressure and eating pathology in competitive athletes.",
+      "content": [
+        "A systematic review and multilevel meta-analysis published in Frontiers in Psychology on 28 December included 27 reports representing 22 independent samples. Seventeen samples contributed 39 effect sizes from 4,496 athletes to the main pooled analysis.",
+        "Greater external pressure about weight and shape was associated with greater eating pathology (pooled r=0.360; 95% CI 0.265 to 0.449). Positive associations appeared for coach, teammate and sport-environment pressure. However, heterogeneity was substantial (I² about 92.9%), the prediction interval included zero, and the authors rated certainty very low. This is an association, not proof that pressure causes an eating disorder.",
+        "Practical takeaway for coaches and athletes: keep performance feedback behaviour-specific, avoid public weigh-ins or appearance-based remarks as motivational tools, and take persistent restrictive eating, distress around food or compulsive weight-control behaviours seriously. Seek qualified sports-dietetic and clinical support when concerns arise.",
+        "The findings concern competitive athletes and should not be treated as a diagnostic checklist or directly extrapolated to every recreational gym-goer."
+      ],
+      "sources": [
+        {
+          "title": "Sport-specific weight- and shape-related pressure and eating pathology among competitive athletes: a systematic review and multilevel meta-analysis",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1981017/full",
+          "publishedDate": "2026-12-28",
+          "publisher": "Frontiers in Psychology",
+          "type": "Systematic review and multilevel meta-analysis; evidence certainty rated very low",
+          "accessedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator Corner",
+      "tag": "Test the creative package",
+      "title": "Stop guessing which opening works. Design a fair test.",
+      "summary": "YouTube's 2026 creator-tool announcements put more emphasis on testing thumbnails, titles and video cuts.",
+      "content": [
+        "YouTube's Made on YouTube announcement on 23 September described expanded Studio tools for creator feedback and packaging, including dynamic thumbnails and a planned option to test up to three video cuts. A December 7 YouTube Insider interview with MrBeast's creative lead also discussed dynamic thumbnails, title testing and the importance of improving the viewer experience throughout a video.",
+        "The useful shift is from treating a thumbnail or opening as a one-time creative hunch to treating it as a hypothesis. The platform's announcement describes product capabilities and plans; it is not independent evidence that any particular test will increase reach for every channel.",
+        "Creator lab: make three genuinely different openings for one educational idea. Version A starts with the problem, B starts with the visible result, and C starts with a surprising but accurate question. Keep the core lesson and audience consistent. Compare available retention and engagement signals, then record what you learned rather than declaring a winner from a tiny sample.",
+        "Do not confuse packaging with substance. A stronger hook earns the first few seconds; a useful demonstration earns the rest."
+      ],
+      "sources": [
+        {
+          "title": "New tools to power your creation journey from start to finish",
+          "url": "https://blog.youtube/news-and-events/made-on-youtube-new-tools-power-creation-journey/",
+          "publishedDate": "2026-09-23",
+          "publisher": "YouTube Insider",
+          "type": "Official platform product announcement",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+          "url": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+          "publishedDate": "2026-12-07",
+          "publisher": "YouTube Insider",
+          "type": "Official creator interview",
+          "accessedDate": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
