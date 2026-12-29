@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-29",
   "dates": [
     {
       "date": "2026-12-13",
@@ -93,8 +93,15 @@
       "label": "Cues, habits & influence",
       "summary": "Stoic attention, daily bedtime procrastination, longitudinal habit-formation evidence, a postpartum exercise trial, and the uneven monetisation of India's growing creator economy.",
       "file": "2026-12-28.json"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Question Better, Learn Before You Delegate & Protect the Athlete",
+      "label": "Questions, learning & athlete health",
+      "summary": "Socratic examination, two fresh AI-and-learning experiments, sport-specific body-pressure evidence, and YouTube's evolving creator testing toolkit.",
+      "file": "2026-12-29.json"
     }
   ],
-  "updatedAt": "2026-12-28T06:29:01+05:30",
+  "updatedAt": "2026-12-29T06:33:00+05:30",
   "archiveNote": "All recoverable published versions from repository history remain retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition. No edition files for 2026-12-19 through 2026-12-21 were present in the inspected repository or recent Git history, so those dates are not represented as available editions."
 }
