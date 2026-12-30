@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T08:40:00+05:30",
+  "updatedAt": "2026-12-30T08:50:00+05:30",
   "timezone": "Asia/Kolkata",
-  "itemCount": 65,
+  "itemCount": 75,
   "items": [
     {
       "date": "2026-12-30",
@@ -1328,6 +1328,179 @@
           "publisher": "YouTube Insider"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "file": "2026-12-14.json",
+      "editionTitle": "Own the Response",
+      "editionSummary": "Agency, behaviour change, outside-view forecasting, resistance-training evidence and platform authenticity.",
+      "sectionId": "mind",
+      "sectionName": "Mind & Philosophy",
+      "title": "Own the response, not the weather",
+      "summary": "Stoic practice separates what is yours to govern from what is yours to encounter.",
+      "text": "Agency Own the response, not the weather Stoic practice separates what is yours to govern from what is yours to encounter. 01 / MIND & PHILOSOPHY Agency Own the response, not the weather Stoic practice starts by separating what is yours to govern from what is merely yours to encounter. Turn the idea into practice The distinction: Your preparation, attention, effort and next decision are yours. Other people's reactions, yesterday's outcome and the timing of events are not fully yours. The trap: “I control the result” creates needless anxiety. “Nothing is in my control” creates passivity. The useful middle is responsibility for your inputs without pretending to command every output. Two-column reset: Write the situation in one line. Under it, list “my move” and “not mine to command”. Choose one action from the first column and stop spending energy trying to negotiate with the second. Today's question: Where are you confusing influence with control? Further reading: Epictetus, Enchiridion Epictetus, Enchiridion",
+      "sources": [
+        {
+          "title": "Epictetus, Enchiridion",
+          "url": "https://classics.mit.edu/Epictetus/enchiridion.html",
+          "publishedDate": "",
+          "publisher": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "file": "2026-12-14.json",
+      "editionTitle": "Own the Response",
+      "editionSummary": "Agency, behaviour change, outside-view forecasting, resistance-training evidence and platform authenticity.",
+      "sectionId": "psych",
+      "sectionName": "Psychology",
+      "title": "Motivation is only phase one",
+      "summary": "A 2026 review organises behaviour change into motivation, follow-through and durable habit formation.",
+      "text": "Behaviour change Motivation is only phase one A 2026 review organises behaviour change into motivation, follow-through and durable habit formation. 02 / PSYCHOLOGY Behaviour change Motivation is only phase one A 2026 review by Voelkel, Milkman and Duckworth organises behaviour change into motivation, follow-through and durable habit formation. Use the three-phase map 1. Build motivation: Make the outcome personally meaningful. A vague “get fit” is weaker than “be able to perform ten clean pull-ups”. 2. Engineer follow-through: Decide when, where and how the action happens. Reduce friction, prepare the environment and write an if-then plan: “If I finish dinner, then I pack tomorrow's gym kit.” 3. Make it durable: Repeat in a stable context, review obstacles and design a minimum version for difficult days. Consistency is easier when the habit has a floor, not just an ideal. Evidence note: This is a research synthesis, not a guarantee that one technique works equally for everyone. The review draws especially on stronger behavioural evidence, including randomised trials with objective outcomes. Source: Annual Review of Psychology, posted 7 Aug 2026 Annual Review of Psychology, posted 7 Aug 2026",
+      "sources": [
+        {
+          "title": "Annual Review of Psychology, posted 7 Aug 2026",
+          "url": "https://doi.org/10.1146/annurev-psych-031626-111545",
+          "publishedDate": "",
+          "publisher": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "file": "2026-12-14.json",
+      "editionTitle": "Own the Response",
+      "editionSummary": "Agency, behaviour change, outside-view forecasting, resistance-training evidence and platform authenticity.",
+      "sectionId": "edge",
+      "sectionName": "Intellectual Edge",
+      "title": "Think in base rates before stories",
+      "summary": "A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations.",
+      "text": "Decision science Think in base rates before stories A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations. 03 / INTELLECTUAL EDGE Decision science Think in base rates before stories A vivid explanation can feel convincing while ignoring how often the same outcome happens in comparable situations. Run a quick forecast The model: Start with the reference class. Before judging this particular project, candidate, investment or plan, ask what usually happens to similar cases. Example: A launch is behind schedule and the team says a final sprint will recover it. First ask: in comparable launches, how often does a late recovery actually happen? Then adjust for what is genuinely different here. Three-step check: (1) Name the reference class. (2) Estimate the outside-view probability. (3) List the specific evidence that should move your estimate up or down. Calibration drill: Make one prediction today with a probability, such as 70%. Record the outcome later. Over many forecasts, check whether events assigned 70% probability happen roughly seven times in ten. Remember: A base rate is a starting point, not a verdict. Good judgement combines the outside view with relevant case-specific evidence. Further reading: Outside view and reference classes Outside view and reference classes",
+      "sources": [
+        {
+          "title": "Outside view and reference classes",
+          "url": "https://www.lesswrong.com/tag/outside-view",
+          "publishedDate": "",
+          "publisher": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "file": "2026-12-14.json",
+      "editionTitle": "Own the Response",
+      "editionSummary": "Agency, behaviour change, outside-view forecasting, resistance-training evidence and platform authenticity.",
+      "sectionId": "fitness",
+      "sectionName": "Fitness Intelligence",
+      "title": "Train hard. Failure is optional.",
+      "summary": "The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants.",
+      "text": "2026 evidence update Train hard. Failure is optional. The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants. 04 / FITNESS INTELLIGENCE 2026 evidence update Train hard. Failure is optional. The 2026 ACSM position stand synthesised 137 systematic reviews involving more than 30,000 participants. What the evidence says For muscle growth: Higher weekly set volumes, around 10 or more sets per muscle group, tended to support greater hypertrophy. This is a population-level finding, not a mandatory starting target for every lifter. For strength: Heavier loads (80%+ of one-repetition maximum), full range of motion, 2–3 sets and training at least twice weekly were among the variables associated with stronger gains. Important correction: Taking every set to momentary failure did not consistently improve outcomes. Near-failure work can provide a strong stimulus without making every set a survival test. Apply it: Choose a manageable weekly volume, keep technique repeatable and log load, reps and sets. Add work gradually only when recovery and performance support it. If a movement causes sharp pain, stop and modify it. Evidence boundary: The review's search data ran through October 2024, even though the position stand was published in 2026. Treat its conclusions as a broad synthesis, not a claim that every programming detail is settled. Primary source: ACSM Position Stand, published 1 Apr 2026 · Free full text ACSM Position Stand, published 1 Apr 2026 Free full text",
+      "sources": [
+        {
+          "title": "ACSM Position Stand, published 1 Apr 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
+          "publishedDate": "",
+          "publisher": ""
+        },
+        {
+          "title": "Free full text",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/",
+          "publishedDate": "",
+          "publisher": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "file": "2026-12-14.json",
+      "editionTitle": "Own the Response",
+      "editionSummary": "Agency, behaviour change, outside-view forecasting, resistance-training evidence and platform authenticity.",
+      "sectionId": "creator",
+      "sectionName": "Creator Corner",
+      "title": "Originality and disclosure are now distribution decisions",
+      "summary": "Meta's AI transparency approach and YouTube's renewed emphasis on original Shorts matter for short-form video.",
+      "text": "Platform update · Dec 2026 Originality and disclosure are now distribution decisions Meta's AI transparency approach and YouTube's renewed emphasis on original Shorts matter for short-form video. 05 / CREATOR CORNER Platform update · Dec 2026 Originality and disclosure are now distribution decisions Two platform signals matter if you publish short-form video: Meta's updated AI transparency approach and YouTube's renewed emphasis on original Shorts. Build today's creator play Instagram / Facebook: Meta announced on 2 December 2026 that it will begin making some undisclosed realistic AI-generated content, and in some cases profiles posting it, ineligible for recommendations. Creators may be notified when reach is limited and can self-disclose or request a review where appropriate. YouTube Shorts: TeamYouTube said on 1 October 2026 that recommendation systems would further prioritise original content and reduce distribution of reuploads that add little or no original value. Commentary, storytelling or a genuinely distinctive edit matters more than cosmetic changes. Your production rule: Use AI as a production tool, not a substitute for a point of view. If a realistic scene, person or event has been meaningfully generated or altered, check the platform's current disclosure requirements before publishing. A label is not a substitute for rights, consent or factual accuracy. Today's reel blueprint: “Three things I stopped doing to make my training more productive.” Open with the mistake, show one concrete example, explain the evidence-based correction, then give viewers one action to test. Film original demonstrations and add your own explanation rather than stitching together recycled clips. 30-minute execution: 5 min outline; 10 min film three short takes; 10 min edit for clarity; 5 min verify claims, rights and disclosures. Judge the result by whether the viewer learns something, not by how many effects you used. Platform sources: Meta update, 2 Dec 2026 · YouTube, 1 Oct 2026 · YouTube AI disclosure guidance Meta update, 2 Dec 2026 YouTube, 1 Oct 2026 YouTube AI disclosure guidance",
+      "sources": [
+        {
+          "title": "Meta update, 2 Dec 2026",
+          "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+          "publishedDate": "",
+          "publisher": ""
+        },
+        {
+          "title": "YouTube, 1 Oct 2026",
+          "url": "https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en-IN",
+          "publishedDate": "",
+          "publisher": ""
+        },
+        {
+          "title": "YouTube AI disclosure guidance",
+          "url": "https://support.google.com/youtube/answer/14328491?hl=en-IN",
+          "publishedDate": "",
+          "publisher": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "file": "2026-12-13.json",
+      "editionTitle": "The First DAYZERO Edition",
+      "editionSummary": "Original Sunday edition recovered from the first published page.",
+      "sectionId": "mind",
+      "sectionName": "Mind & Philosophy",
+      "title": "Think beyond the obvious",
+      "summary": "One philosophical concept and a small real-life experiment.",
+      "text": "Daily idea Think beyond the obvious One philosophical concept and a small real-life experiment. 01 / MIND & PHILOSOPHY Daily idea Think beyond the obvious One philosophical concept, its central idea and a small experiment to apply it in real life. Explore the concept Today's concept: The obstacle is the practice. The Stoic idea is not that every setback is good. It is that a difficulty can become material for patience, creativity or better judgement when you choose your response. In real life: A delayed project can expose a weak hand-off. A missed workout can reveal that your plan has no fallback. Try this: Write down one frustration. Separate the facts from your interpretation, then identify the next useful action within your control. Reflection: What would this situation ask you to practise?",
+      "sources": []
+    },
+    {
+      "date": "2026-12-13",
+      "file": "2026-12-13.json",
+      "editionTitle": "The First DAYZERO Edition",
+      "editionSummary": "Original Sunday edition recovered from the first published page.",
+      "sectionId": "psych",
+      "sectionName": "Psychology",
+      "title": "Read the human layer",
+      "summary": "Persuasion, cognitive biases and manipulation patterns, with an emphasis on spotting tactics and responding intelligently.",
+      "text": "People & influence Read the human layer Persuasion, cognitive biases and manipulation patterns, with an emphasis on spotting tactics and responding intelligently. 02 / PSYCHOLOGY People & influence Read the human layer Dark psychology, persuasion, cognitive biases and manipulation patterns, with an emphasis on spotting tactics and responding intelligently. Explore the psychology Today's pattern: False urgency. A person creates pressure to make you decide before you can evaluate the facts. Urgency can narrow attention and make a weak offer feel unavoidable. Watch for: “You must decide right now”, shifting explanations, or resistance to a reasonable pause. Respond: “If this is a sound decision, it will withstand a little scrutiny. Send me the details and I'll review them.” Boundary: A deadline is information, not an instruction to abandon judgement.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-13",
+      "file": "2026-12-13.json",
+      "editionTitle": "The First DAYZERO Edition",
+      "editionSummary": "Original Sunday edition recovered from the first published page.",
+      "sectionId": "edge",
+      "sectionName": "Intellectual Edge",
+      "title": "Upgrade your mental toolkit",
+      "summary": "Mental models, probability, critical thinking, memory and decision-making through practical examples.",
+      "text": "Sharper thinking Upgrade your mental toolkit Mental models, probability, critical thinking, memory and decision-making through practical examples. 03 / INTELLECTUAL EDGE Sharper thinking Upgrade your mental toolkit Mental models, probability, critical thinking, memory and decision-making, taught through practical examples. Explore the mental model Today's model: Inversion. Instead of asking only “How do I succeed?”, ask “What would almost guarantee failure?” Then remove those failure conditions. Example: To deliver a project reliably, identify what causes delays: unclear ownership, late decisions and untested dependencies. Build safeguards around them. Use it today: Before an important decision, list three ways it could go wrong and one prevention step for each. Question: What avoidable mistake is hiding in plain sight?",
+      "sources": []
+    },
+    {
+      "date": "2026-12-13",
+      "file": "2026-12-13.json",
+      "editionTitle": "The First DAYZERO Edition",
+      "editionSummary": "Original Sunday edition recovered from the first published page.",
+      "sectionId": "fitness",
+      "sectionName": "Fitness Intelligence",
+      "title": "Build a stronger system",
+      "summary": "A concise training, nutrition or recovery insight for your next workout or week.",
+      "text": "Evidence-led Build a stronger system A concise training, nutrition or recovery insight for your next workout or week. 04 / FITNESS INTELLIGENCE Evidence-led Build a stronger system A concise training, nutrition or recovery insight that you can apply to your next workout or week. Explore the science Today's principle: Progressive overload. Muscle and strength adapt when training provides a repeatable challenge and recovery supports adaptation. Progress does not mean adding weight every session. Track: Exercise, load, reps, sets and how hard the final set felt. Aim to improve one variable while keeping technique controlled. Try this: Pick one main lift this week. Keep the setup consistent and add a rep before adding load when the target range and form allow it. Reminder: Sharp pain is not a progression signal. Stop or modify the movement if pain appears.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-13",
+      "file": "2026-12-13.json",
+      "editionTitle": "The First DAYZERO Edition",
+      "editionSummary": "Original Sunday edition recovered from the first published page.",
+      "sectionId": "creator",
+      "sectionName": "Creator Corner",
+      "title": "An idea worth sharing",
+      "summary": "Today's reel concept: “Your workout log is a mirror.”",
+      "text": "When useful An idea worth sharing Today's reel concept: “Your workout log is a mirror.” 05 / CREATOR CORNER When useful An idea worth sharing Today's reel concept: “Your workout log is a mirror.” Hook: “If you can't tell whether you're progressing, you're probably guessing.” Story: Show the same exercise across two sessions. Point out how reps, load and technique tell a clearer story than how exhausted you felt. Takeaway: Track the work. Let the trend, not one workout, judge your progress. CTA: “Save this and start logging your next session.”",
+      "sources": []
     }
   ]
 }
