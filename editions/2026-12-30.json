@@ -12,7 +12,7 @@
       "title": "Practical wisdom is knowing what matters in this situation",
       "summary": "Aristotle's concept of practical wisdom, or phronesis, describes the ability to judge what a situation calls for rather than applying a rule mechanically. It matters most when a decision involves competing values, incomplete information and consequences that cannot be reduced to efficiency.",
       "content": [
-        "In the Nicomachean Ethics, Aristotle describes practical wisdom (phronesis) as the capacity to deliberate well about action and human flourishing in particular circumstances. It is different from knowing a general rule or having the technical skill to execute a task. A person can choose the most efficient means and still make a poor decision if the chosen means serve the wrong end.",
+        "In the Nicomachean Ethics, Aristotle describes practical wisdom (phronesis) as the capacity to deliberate well about action and human flourishing in particular circumstances. It is different from knowing a general rule or having the technical skill to execute a task. A person can choose the most efficient means and still make a poor decision if those means serve the wrong end.",
         "Practical wisdom depends on noticing which details matter here and now. General principles remain useful, but they cannot anticipate every conflict between obligations, people and possible consequences. Good judgement therefore requires both an understanding of broader values and close attention to the particulars of the situation.",
         "Before an important decision, make the intended outcome explicit, separate the facts of this situation from assumptions borrowed from other cases, and consider who will bear the consequences. This is not a reason to overthink routine choices; it is a way to reserve careful judgement for decisions where context genuinely changes what the right action may be."
       ],
@@ -115,5 +115,6 @@
         }
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-30T08:40:00+05:30"
 }
