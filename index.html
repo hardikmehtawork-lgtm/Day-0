@@ -116,7 +116,7 @@ var ids=['mind','psych','edge','fitness','creator'];
 var $=function(id){return document.getElementById(id);};
 var manifest=null,editions=new Map(),editionCache=new Map(),searchItems=[],searchReady=false,selected=null,month=null,searchTimer=null;
 var dlg=$('cal'),searchInput=$('archiveSearch'),searchResults=$('searchResults');
-function validDate(s){if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(s||''))return false;var d=new Date(s+'T00:00:00Z');return !isNaN(d)&&d.toISOString().slice(0,10)===s;}
+function validDate(s){if(!/^\d{4}-\d{2}-\d{2}$/.test(s||''))return false;var d=new Date(s+'T00:00:00Z');return !isNaN(d)&&d.toISOString().slice(0,10)===s;}
 function fmt(s){var p=s.split('-').map(Number);return new Date(Date.UTC(p[0],p[1]-1,p[2],12)).toLocaleDateString('en-IN',{weekday:'long',day:'2-digit',month:'long',year:'numeric',timeZone:'UTC'});}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function safeHref(s){try{var u=new URL(s,location.href);return (u.protocol==='https:'||u.protocol==='http:')?u.href:'';}catch(e){return '';}}
@@ -146,8 +146,8 @@ async function loadSearchIndex(){
  catch(e){searchItems=[];await Promise.all(manifest.dates.map(async function(row){try{makeSearchItems(await getEdition(row.date),row);}catch(ignore){}}));searchReady=searchItems.length>0;$('searchHint').textContent=searchReady?'Search is using archived editions directly.':'Archive search is unavailable. Refresh the page and try again.';}
  if(searchInput.value.trim())runSearch();
 }
-function fold(s){return String(s||'').toLocaleLowerCase('en-IN').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^\\p{L}\\p{N}\\s-]/gu,' ').replace(/\\s+/g,' ').trim();}
-function excerpt(item,tokens){var body=String(item.text||item.summary||'').replace(/\\s+/g,' ').trim(),low=fold(body),at=-1;for(var i=0;i<tokens.length;i++){var n=low.indexOf(tokens[i]);if(n>=0){at=n;break;}}if(at<0)return body.slice(0,190)+(body.length>190?'…':'');var start=Math.max(0,at-72),end=Math.min(body.length,at+150);return (start?'…':'')+body.slice(start,end)+(end<body.length?'…':'');}
+function fold(s){return String(s||'').toLocaleLowerCase('en-IN').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}\s-]/gu,' ').replace(/\s+/g,' ').trim();}
+function excerpt(item,tokens){var body=String(item.text||item.summary||'').replace(/\s+/g,' ').trim(),low=fold(body),at=-1;for(var i=0;i<tokens.length;i++){var n=low.indexOf(tokens[i]);if(n>=0){at=n;break;}}if(at<0)return body.slice(0,190)+(body.length>190?'…':'');var start=Math.max(0,at-72),end=Math.min(body.length,at+150);return (start?'…':'')+body.slice(start,end)+(end<body.length?'…':'');}
 function runSearch(){
  var query=searchInput.value.trim();$('clearSearch').hidden=!query;
  if(!query){searchResults.hidden=true;searchInput.setAttribute('aria-expanded','false');return;}
