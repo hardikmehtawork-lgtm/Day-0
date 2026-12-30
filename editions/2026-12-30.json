@@ -3,18 +3,18 @@
   "timezone": "Asia/Kolkata",
   "publishedAt": "2026-12-30T06:34:00+05:30",
   "title": "Good Judgement, Human Trust & Movement That Changes Mood",
-  "summary": "A practical edition on Aristotle's practical wisdom, a new experiment on AI speakers and perceived authenticity, the limits of AI decision support, a small exercise RCT in sedentary adults, and the gap between creator reach and repeat monetisation.",
+  "summary": "Today's edition examines how to exercise judgement when rules are not enough, why the style of a presenter can shape reactions to a message, and why faster AI-supported work is not necessarily more accurate. It also considers emerging evidence on movement and mood, alongside the difference between creator reach and repeatable paid work.",
   "sections": [
     {
       "id": "mind",
       "name": "Mind & Philosophy",
       "tag": "Choose well, not merely efficiently",
       "title": "Practical wisdom is knowing what matters in this situation",
-      "summary": "Aristotle distinguishes knowing a general rule from judging what a particular situation calls for.",
+      "summary": "Aristotle's concept of practical wisdom, or phronesis, describes the ability to judge what a situation calls for rather than applying a rule mechanically. It matters most when a decision involves competing values, incomplete information and consequences that cannot be reduced to efficiency.",
       "content": [
-        "In the Nicomachean Ethics, practical wisdom (phronesis) is not simply cleverness or technical skill. It concerns deliberating well about action and human flourishing in particular circumstances. A technically efficient choice can still be a poor choice if it serves the wrong end.",
-        "Try a three-part pause before a consequential decision: What outcome am I actually trying to protect? Which facts are specific to this situation rather than borrowed from a general rule? What would a thoughtful person who bears the consequences notice that I might be missing?",
-        "The aim is not to slow every small choice. It is to reserve careful judgement for decisions where context, competing values and consequences matter."
+        "In the Nicomachean Ethics, Aristotle describes practical wisdom (phronesis) as the capacity to deliberate well about action and human flourishing in particular circumstances. It is different from knowing a general rule or having the technical skill to execute a task. A person can choose the most efficient means and still make a poor decision if the chosen means serve the wrong end.",
+        "Practical wisdom depends on noticing which details matter here and now. General principles remain useful, but they cannot anticipate every conflict between obligations, people and possible consequences. Good judgement therefore requires both an understanding of broader values and close attention to the particulars of the situation.",
+        "Before an important decision, make the intended outcome explicit, separate the facts of this situation from assumptions borrowed from other cases, and consider who will bear the consequences. This is not a reason to overthink routine choices; it is a way to reserve careful judgement for decisions where context genuinely changes what the right action may be."
       ],
       "sources": [
         {
@@ -32,11 +32,11 @@
       "name": "Psychology",
       "tag": "Authenticity is part of the message",
       "title": "Viewers judged animated AI speakers differently, even when the message stayed the same",
-      "summary": "A newly published randomised experiment tested human speakers against two styles of AI avatar in public-health videos.",
+      "summary": "A randomised experiment involving 903 US adults found that reactions to a public-health message varied with the style of its presenter, even though the message itself was held constant. Animated AI avatars were rated less favourably than human speakers, while realistic avatars received similar ratings on some measures; the study did not establish a difference in perceived credibility or effectiveness.",
       "content": [
-        "A JMIR AI randomised experiment, published 29 December 2026, assigned 903 US adults to watch COVID-19 vaccine videos delivered by human actors, realistic AI-generated human avatars or animated-style AI avatars. The message content was held constant while the speaker format varied.",
-        "Animated-style avatars received lower speaker-evaluation and video-likeability scores than human actors. Realistic AI avatars produced similar ratings to human speakers. The study found no significant differences between conditions in perceived credibility or perceived effectiveness. Participants nevertheless more often questioned whether realistic avatars were genuine.",
-        "This is evidence about short-term reactions to two specific health videos, not proof that realistic avatars persuade better or change health behaviour. Practical check: when evaluating a message, separate three questions: Do I like the presenter? Do I trust the information? Is the claim supported?"
+        "A study published in JMIR AI on 29 December 2026 assigned 903 US adults to watch COVID-19 vaccine videos presented by human actors, realistic AI-generated human avatars or animated-style AI avatars. Because the message content remained the same while the presenter changed, the researchers could examine how the speaker format influenced viewers' reactions.",
+        "Participants rated animated-style avatars lower than human actors on speaker evaluation and video likeability. Realistic AI avatars received similar ratings to human speakers on those measures, although viewers more often questioned whether the realistic avatars were genuine. The experiment found no significant differences between the groups in perceived credibility or perceived effectiveness.",
+        "These results describe short-term reactions to particular public-health videos. They do not show that realistic avatars are more persuasive, improve health decisions or change behaviour. The useful distinction is between liking a presenter, trusting the information and having good evidence for the claim. Those are related questions, but they are not interchangeable."
       ],
       "sources": [
         {
@@ -54,11 +54,11 @@
       "name": "Intellectual Edge",
       "tag": "Speed is not accuracy",
       "title": "AI decision support can make a task faster without making the decision better",
-      "summary": "A multicentre randomised trial in rheumatology offers a useful warning against treating time saved as proof of improved judgement.",
+      "summary": "A multicentre randomised trial found that an AI decision-support tool helped physicians assess rheumatology case vignettes more quickly, but it did not produce a statistically significant improvement in diagnostic accuracy over conventional resources alone. The result is a reminder to measure speed, correctness and confidence separately when evaluating AI assistance.",
       "content": [
-        "A randomised trial in RMD Open compared conventional diagnostic resources plus a certified large-language-model decision aid with conventional resources alone. Eighty-two physicians from seven hospitals in two countries assessed rheumatology case vignettes.",
-        "Assisted case processing was faster: 94 seconds versus 206 seconds on average. But top-one diagnostic accuracy improved by similar amounts in both groups, with no significant between-group advantage for the AI-supported group. Exploratory analyses also identified overconfidence and substantial AI over-reliance.",
-        "The study used written vignettes, not live patient care, so it cannot settle real-world clinical effectiveness. Its general lesson is still valuable: measure speed, correctness and calibration separately. For any AI-assisted workflow, sample-check outputs against an independent reference and record when the tool was wrong, not just how much time it saved."
+        "A randomised trial reported in RMD Open compared conventional diagnostic resources plus a certified large-language-model decision aid with conventional resources alone. Eighty-two physicians from seven hospitals in two countries assessed rheumatology case vignettes, allowing the researchers to compare both the time taken and the accuracy of their answers.",
+        "Physicians using the AI-supported approach completed each case in an average of 94 seconds, compared with 206 seconds in the conventional-resources group. However, diagnostic accuracy improved by similar amounts in both groups, with no statistically significant advantage for the AI-supported group. Exploratory analyses also raised concerns about overconfidence and over-reliance on the tool.",
+        "The study used written case vignettes rather than live clinical decisions, so its findings should not be treated as a verdict on real-world patient care. Its broader lesson is still practical: time saved is not proof of better judgement. In any AI-assisted workflow, evaluate output quality against an independent reference, check whether confidence matches accuracy, and record errors as carefully as efficiency gains."
       ],
       "sources": [
         {
@@ -76,11 +76,11 @@
       "name": "Fitness Intelligence",
       "tag": "Movement and mental resilience",
       "title": "An eight-week supervised activity trial found changes in mood and rumination",
-      "summary": "A small randomised trial in sedentary adults reported improvements after a supervised physical-activity programme, with important design limitations.",
+      "summary": "A small randomised trial of an eight-week supervised activity programme found improvements in depressive-symptom and rumination scores, as well as psychological resilience, among sedentary adults. The findings are promising but preliminary because the study involved only 60 participants and relied on self-reported outcomes.",
       "content": [
-        "A Frontiers in Psychology randomised controlled trial published 17 December assigned 60 sedentary adults to supervised physical activity, a cognitive-based active control or no intervention. The activity programme used brisk walking, cycling and tennis three days per week for eight weeks.",
-        "The exercise group showed lower depressive-symptom and rumination scores and higher psychological-resilience scores after the programme, with differences still present at a three-month follow-up. The sample was small, outcomes were self-reported, participants could not be blinded, and contact time and expectations were not fully matched. The authors describe the findings as preliminary.",
-        "Practical takeaway: if starting from a sedentary baseline, a repeatable mix of accessible activities may be a useful entry point. Build gradually and choose activities you can sustain. This study is not a treatment prescription for depression; persistent symptoms deserve qualified clinical support."
+        "A trial published in Frontiers in Psychology on 17 December assigned 60 sedentary adults to supervised physical activity, a cognitive-based active control or no intervention. The activity programme combined brisk walking, cycling and tennis three days a week for eight weeks, giving participants a structured way to increase movement from a sedentary baseline.",
+        "At the end of the programme, the exercise group reported lower depressive-symptom and rumination scores and higher psychological-resilience scores. Differences were still present at a three-month follow-up. These results suggest that regular movement may influence aspects of psychological wellbeing as well as physical fitness, although the study cannot establish which parts of the programme drove the changes.",
+        "The sample was small, outcomes were self-reported, participants could not be blinded, and the groups were not fully matched for contact time and expectations. The findings should therefore be treated as preliminary rather than as a treatment recommendation. For someone starting from a sedentary routine, the sensible implication is to build a manageable pattern of activity gradually; persistent mental-health symptoms warrant qualified support."
       ],
       "sources": [
         {
@@ -98,11 +98,11 @@
       "name": "Creator Corner",
       "tag": "Build a business, not just a profile",
       "title": "India's creator economy has a monetisation bottleneck, not a discovery shortage",
-      "summary": "A December industry analysis argues that creator supply and paid, repeat brand work are distributed very unevenly.",
+      "summary": "A December industry analysis suggests that India's creator economy has a much narrower base of repeat paid partnerships than its headline number of creator profiles might imply. The figures are platform-derived estimates rather than an audited census, but they highlight the difference between being discoverable and building dependable commercial demand.",
       "content": [
-        "An Economic Times contributor analysis published 28 December, based on platform-level estimates from KlugKlug, says roughly 12 million creator profiles were examined. About one million had declared at least one paid partnership over the preceding two to three years, while the contributor estimates only around 30,000–40,000 creators receive two or three campaigns annually.",
-        "These are company-derived industry estimates, not an audited census of India's creators or income. The useful distinction is between reach, occasional sponsorship and repeatable commercial demand. The article also points to execution friction: briefing, negotiation, revisions, approvals and delivery can make large-scale micro-creator campaigns difficult.",
-        "Creator lab: define one narrow audience and one recurring problem you can solve. Build a three-part series, then track saves, meaningful replies, repeat viewers and qualified enquiries alongside views. A smaller audience with a clear reason to return can be more commercially useful than broad but weakly connected reach."
+        "An Economic Times contributor analysis published on 28 December, drawing on platform-level estimates from KlugKlug, says roughly 12 million creator profiles were examined. About one million had declared at least one paid partnership over the preceding two to three years, while the contributor estimated that only around 30,000 to 40,000 creators receive two or three campaigns a year.",
+        "These figures are not an independently audited census, and they should not be read as a precise count of creator income. They do, however, point to an important distinction: audience reach, an occasional sponsorship and a repeatable stream of paid work are three different stages. The analysis also notes that briefing, negotiation, revisions, approvals and delivery create operational friction when brands work with large numbers of smaller creators.",
+        "For a creator, the practical response is to make the value of the work easier to understand and repeat. Choose a clearly defined audience, address a problem that audience encounters regularly, and develop a connected series rather than a collection of unrelated posts. Views help measure distribution, but returning viewers, meaningful replies and qualified enquiries offer a clearer signal that the audience sees a reason to come back."
       ],
       "sources": [
         {
