@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "dates": [
     {
       "date": "2026-12-13",
@@ -107,8 +107,15 @@
       "label": "Judgement & human trust",
       "summary": "Practical wisdom, audience reactions to AI presenters, the limits of AI decision support, exercise and mood, and the difference between creator reach and repeat paid work.",
       "file": "2026-12-30.json"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "A Year Is a Pattern, Not a Promise",
+      "label": "Year-end reflection",
+      "summary": "As the calendar turns, this edition asks what a good life is made of, what the evidence really says about keeping a resolution, and how to read the signals shaping fitness and creator work. Across all five subjects, the common thread is to replace dramatic declarations with clearer measures, honest interpretation and actions that can survive ordinary days.",
+      "file": "2026-12-31.json"
     }
   ],
-  "updatedAt": "2026-12-30T08:40:00+05:30",
+  "updatedAt": "2026-12-31T06:30:00+05:30",
   "archiveNote": "All recoverable published versions from repository history remain retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition. No edition files for 2026-12-19 through 2026-12-21 were present in the inspected repository or recent Git history, so those dates are not represented as available editions."
 }
