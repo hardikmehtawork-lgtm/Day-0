@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2026-12-31",
+  "latestDate": "2027-01-01",
   "dates": [
     {
       "date": "2026-12-13",
@@ -114,8 +114,15 @@
       "label": "Year-end reflection",
       "summary": "As the calendar turns, this edition asks what a good life is made of, what the evidence really says about keeping a resolution, and how to read the signals shaping fitness and creator work. Across all five subjects, the common thread is to replace dramatic declarations with clearer measures, honest interpretation and actions that can survive ordinary days.",
       "file": "2026-12-31.json"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Connection, Identity & the Systems That Shape Us",
+      "label": "Connection & digital life",
+      "summary": "The first edition of 2027 looks at how relationships shape a meaningful life, how loneliness and digital habits can reinforce one another, and why evidence must be read at the level it was collected. It also examines the pressures facing online fitness professionals, the design of digital activity programmes, and a significant change to YouTube monetisation rules taking effect in February.",
+      "file": "2027-01-01.json"
     }
   ],
-  "updatedAt": "2026-12-31T06:30:00+05:30",
+  "updatedAt": "2027-01-01T06:27:59+05:30",
   "archiveNote": "All recoverable published versions from repository history remain retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition. No edition files for 2026-12-19 through 2026-12-21 were present in the inspected repository or recent Git history, so those dates are not represented as available editions."
 }
