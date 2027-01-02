@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "latestDate": "2027-01-01",
+  "latestDate": "2027-01-02",
   "dates": [
     {
       "date": "2026-12-13",
@@ -121,8 +121,15 @@
       "label": "Connection & digital life",
       "summary": "The first edition of 2027 looks at how relationships shape a meaningful life, how loneliness and digital habits can reinforce one another, and why evidence must be read at the level it was collected. It also examines the pressures facing online fitness professionals, the design of digital activity programmes, and a significant change to YouTube monetisation rules taking effect in February.",
       "file": "2027-01-01.json"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Control, Care & the Craft of Sustainable Progress",
+      "label": "Control & sustainable progress",
+      "summary": "Today's edition examines the boundary between intention and outcome, the role of relatable stories in helping people seek care, and the value of matching support to the person rather than assuming one solution fits everyone. It then connects exercise evidence with the creator economy's shift toward repeatable formats, showing how better systems depend on understanding real human behaviour.",
+      "file": "2027-01-02.json"
     }
   ],
-  "updatedAt": "2027-01-01T06:27:59+05:30",
+  "updatedAt": "2027-01-02T06:34:24+05:30",
   "archiveNote": "All recoverable published versions from repository history remain retained. Earlier same-day versions are stored as snapshots inside their calendar-date edition. No edition files for 2026-12-19 through 2026-12-21 were present in the inspected repository or recent Git history, so those dates are not represented as available editions."
 }
